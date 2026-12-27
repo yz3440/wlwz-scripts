@@ -829,7 +829,8 @@
               "type": "line",
               "line": "老白，一只猫就把你给吓成了这样，你以后咋跑堂守夜？",
               "lineId": "ep1-s6-l9",
-              "textToMatch": "老白 一只猫就把你给吓成了这样 你以后咋跑堂守夜"
+              "textToMatch": "老白 一只猫就把你给吓成了这样 你以后咋跑堂守夜",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -841,7 +842,8 @@
               "type": "line",
               "line": "你一做饭的厨子有你啥事，做饭去！",
               "lineId": "ep1-s6-l10",
-              "textToMatch": "你一做饭的厨子有你啥事 做饭去"
+              "textToMatch": "你一做饭的厨子有你啥事 做饭去",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -853,7 +855,8 @@
               "type": "line",
               "line": "此言差矣，子曾经曰过……",
               "lineId": "ep1-s6-l11",
-              "textToMatch": "此言差矣 子曾经曰过"
+              "textToMatch": "此言差矣 子曾经曰过",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -865,7 +868,8 @@
               "type": "line",
               "line": "去，算你的帐去。",
               "lineId": "ep1-s6-l12",
-              "textToMatch": "去 算你的帐去"
+              "textToMatch": "去 算你的帐去",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -877,7 +881,8 @@
               "type": "line",
               "line": "坐下，我跟你们说啊，最近咱们镇上，可被这雌雄双煞搞得人心惶惶，心惊胆战。",
               "lineId": "ep1-s6-l13",
-              "textToMatch": "坐下 我跟你们说啊 最近咱们镇上 可被这雌雄双煞搞得人心惶惶 心惊胆战"
+              "textToMatch": "坐下 我跟你们说啊 最近咱们镇上 可被这雌雄双煞搞得人心惶惶 心惊胆战",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         }
@@ -2845,7 +2850,8 @@
               "type": "line",
               "line": "嗯？！",
               "lineId": "ep1-s24-l13",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },

@@ -612,9 +612,19 @@
             },
             {
               "type": "line",
-              "line": "中风中风，我中风——（突然）中风什么症状？",
+              "line": "中风中风，我中风——",
               "lineId": "ep2-s4-l6",
-              "textToMatch": "中风中风 我中风 突然 中风什么症状"
+              "textToMatch": "中风中风 我中风"
+            },
+            {
+              "type": "speaker-action",
+              "description": "突然"
+            },
+            {
+              "type": "line",
+              "line": "中风什么症状？",
+              "lineId": "ep2-s4-l7",
+              "textToMatch": "中风什么症状"
             }
           ]
         },
@@ -625,7 +635,7 @@
             {
               "type": "line",
               "line": "鼻歪眼斜",
-              "lineId": "ep2-s4-l7",
+              "lineId": "ep2-s4-l8",
               "textToMatch": "鼻歪眼斜"
             },
             {
@@ -636,7 +646,7 @@
             {
               "type": "line",
               "line": "，半身不遂，大小便失禁。",
-              "lineId": "ep2-s4-l8",
+              "lineId": "ep2-s4-l9",
               "textToMatch": "半身不遂 大小便失禁"
             }
           ]
@@ -648,7 +658,7 @@
             {
               "type": "line",
               "line": "这怎么装吗！不行不行，前两项还可以，后一项太难了，你换一个轻点儿的。",
-              "lineId": "ep2-s4-l9",
+              "lineId": "ep2-s4-l10",
               "textToMatch": "这怎么装吗 不行不行 前两项还可以 后一项太难了 你换一个轻点儿的"
             }
           ]
@@ -660,7 +670,7 @@
             {
               "type": "line",
               "line": "轻点儿的，那就伤风好了。",
-              "lineId": "ep2-s4-l10",
+              "lineId": "ep2-s4-l11",
               "textToMatch": "轻点儿的 那就伤风好了"
             }
           ]
@@ -672,7 +682,7 @@
             {
               "type": "line",
               "line": "伤风好，伤风……",
-              "lineId": "ep2-s4-l11",
+              "lineId": "ep2-s4-l12",
               "textToMatch": "伤风好 伤风"
             },
             {
@@ -688,7 +698,7 @@
             {
               "type": "line",
               "line": "你这也太假了吧？",
-              "lineId": "ep2-s4-l12",
+              "lineId": "ep2-s4-l13",
               "textToMatch": "你这也太假了吧"
             }
           ]
@@ -700,7 +710,7 @@
             {
               "type": "line",
               "line": "开门开门，再不开我可踹了啊！",
-              "lineId": "ep2-s4-l13",
+              "lineId": "ep2-s4-l14",
               "textToMatch": "开门开门 再不开我可踹了啊"
             }
           ]
@@ -712,7 +722,7 @@
             {
               "type": "line",
               "line": "好好！知道啦！",
-              "lineId": "ep2-s4-l14",
+              "lineId": "ep2-s4-l15",
               "textToMatch": "好好 知道啦"
             }
           ]
@@ -728,7 +738,7 @@
             {
               "type": "line",
               "line": "小贝，小贝，来来来！",
-              "lineId": "ep2-s4-l15",
+              "lineId": "ep2-s4-l16",
               "textToMatch": "小贝 小贝 来来来"
             }
           ]
@@ -740,7 +750,7 @@
             {
               "type": "line",
               "line": "你干吗呢？",
-              "lineId": "ep2-s4-l16",
+              "lineId": "ep2-s4-l17",
               "textToMatch": "你干吗呢"
             }
           ]
@@ -752,7 +762,7 @@
             {
               "type": "line",
               "line": "这样逼真一点",
-              "lineId": "ep2-s4-l17",
+              "lineId": "ep2-s4-l18",
               "textToMatch": "这样逼真一点"
             },
             {
@@ -768,7 +778,7 @@
             {
               "type": "line",
               "line": "开门，开门，我真踹了啊！我数三个数，一，二，",
-              "lineId": "ep2-s4-l18",
+              "lineId": "ep2-s4-l19",
               "textToMatch": "开门 开门 我真踹了啊 我数三个数 一 二"
             },
             {
@@ -779,7 +789,7 @@
             {
               "type": "line",
               "line": "二点五，二点八，三！",
-              "lineId": "ep2-s4-l19",
+              "lineId": "ep2-s4-l20",
               "textToMatch": "二点五 二点八 三"
             }
           ]
@@ -795,7 +805,7 @@
             {
               "type": "line",
               "line": "咋了？",
-              "lineId": "ep2-s4-l20",
+              "lineId": "ep2-s4-l21",
               "textToMatch": "咋了"
             }
           ]
@@ -807,7 +817,7 @@
             {
               "type": "line",
               "line": "咋还睡着呢？",
-              "lineId": "ep2-s4-l21",
+              "lineId": "ep2-s4-l22",
               "textToMatch": "咋还睡着呢"
             }
           ]
@@ -819,7 +829,7 @@
             {
               "type": "line",
               "line": "小郭姐姐伤风了。",
-              "lineId": "ep2-s4-l22",
+              "lineId": "ep2-s4-l23",
               "textToMatch": "小郭姐姐伤风了"
             }
           ]
@@ -831,7 +841,7 @@
             {
               "type": "line",
               "line": "小贝，姐姐没事儿，就是有点发烧而已……",
-              "lineId": "ep2-s4-l23",
+              "lineId": "ep2-s4-l24",
               "textToMatch": "小贝 姐姐没事儿 就是有点发烧而已"
             },
             {
@@ -848,7 +858,7 @@
             {
               "type": "line",
               "line": "发烧就发烧还而已？",
-              "lineId": "ep2-s4-l24",
+              "lineId": "ep2-s4-l25",
               "textToMatch": "发烧就发烧还而已"
             }
           ]
@@ -860,7 +870,7 @@
             {
               "type": "line",
               "line": "不信你摸啊……",
-              "lineId": "ep2-s4-l25",
+              "lineId": "ep2-s4-l26",
               "textToMatch": "不信你摸啊"
             },
             {
@@ -877,7 +887,7 @@
             {
               "type": "line",
               "line": "哎哟，还真是有点儿烫。",
-              "lineId": "ep2-s4-l26",
+              "lineId": "ep2-s4-l27",
               "textToMatch": "哎哟 还真是有点儿烫"
             }
           ]
@@ -889,7 +899,7 @@
             {
               "type": "line",
               "line": "我看看，这家伙脸都烧红了，头晕不晕啊？",
-              "lineId": "ep2-s4-l27",
+              "lineId": "ep2-s4-l28",
               "textToMatch": "我看看 这家伙脸都烧红了 头晕不晕啊"
             }
           ]
@@ -901,7 +911,7 @@
             {
               "type": "line",
               "line": "还好吧，就是觉得有点耳鸣，有时候还想吐",
-              "lineId": "ep2-s4-l28",
+              "lineId": "ep2-s4-l29",
               "textToMatch": "还好吧 就是觉得有点耳鸣 有时候还想吐"
             },
             {
@@ -921,7 +931,7 @@
             {
               "type": "line",
               "line": "掌柜的，不是有了吧？",
-              "lineId": "ep2-s4-l29",
+              "lineId": "ep2-s4-l30",
               "textToMatch": "掌柜的 不是有了吧"
             }
           ]
@@ -933,7 +943,7 @@
             {
               "type": "line",
               "line": "胡说啥呢！人家是黄花大闺女",
-              "lineId": "ep2-s4-l30",
+              "lineId": "ep2-s4-l31",
               "textToMatch": "胡说啥呢 人家是黄花大闺女"
             },
             {
@@ -943,7 +953,7 @@
             {
               "type": "line",
               "line": "。小郭——",
-              "lineId": "ep2-s4-l31",
+              "lineId": "ep2-s4-l32",
               "textToMatch": "小郭"
             }
           ]
@@ -955,7 +965,7 @@
             {
               "type": "line",
               "line": "我就是想多睡一会儿，可不可以啊？",
-              "lineId": "ep2-s4-l32",
+              "lineId": "ep2-s4-l33",
               "textToMatch": "我就是想多睡一会儿 可不可以啊"
             }
           ]
@@ -967,7 +977,7 @@
             {
               "type": "line",
               "line": "不可以，都烧成这样，脸都烧红了，要不看医生还不活活烧成个傻子了。来，走走走。",
-              "lineId": "ep2-s4-l33",
+              "lineId": "ep2-s4-l34",
               "textToMatch": "不可以 都烧成这样 脸都烧红了 要不看医生还不活活烧成个傻子了 来 走走走"
             }
           ]
@@ -979,7 +989,7 @@
             {
               "type": "line",
               "line": "哎哎，不用了，不用了吧……",
-              "lineId": "ep2-s4-l34",
+              "lineId": "ep2-s4-l35",
               "textToMatch": "哎哎 不用了 不用了吧"
             }
           ]
@@ -991,7 +1001,7 @@
             {
               "type": "line",
               "line": "妹子，你放心，医药费我全包了，花多少算多少我绝不含糊。",
-              "lineId": "ep2-s4-l35",
+              "lineId": "ep2-s4-l36",
               "textToMatch": "妹子 你放心 医药费我全包了 花多少算多少我绝不含糊"
             }
           ]
@@ -1003,7 +1013,7 @@
             {
               "type": "line",
               "line": "这我倒是不担心，其实，我这个病是老毛病了，平时不能受累，一受累吧就得犯病。",
-              "lineId": "ep2-s4-l36",
+              "lineId": "ep2-s4-l37",
               "textToMatch": "这我倒是不担心 其实 我这个病是老毛病了 平时不能受累 一受累吧就得犯病"
             }
           ]
@@ -1015,7 +1025,7 @@
             {
               "type": "line",
               "line": "那你咋不早说嘛！",
-              "lineId": "ep2-s4-l37",
+              "lineId": "ep2-s4-l38",
               "textToMatch": "那你咋不早说嘛"
             }
           ]
@@ -1027,7 +1037,7 @@
             {
               "type": "line",
               "line": "也不是什么大病，多休息两天，弄点好吃好喝的，也就恢复过来。",
-              "lineId": "ep2-s4-l38",
+              "lineId": "ep2-s4-l39",
               "textToMatch": "也不是什么大病 多休息两天 弄点好吃好喝的 也就恢复过来"
             }
           ]
@@ -1039,7 +1049,7 @@
             {
               "type": "line",
               "line": "那你确定不需要看大夫了？",
-              "lineId": "ep2-s4-l39",
+              "lineId": "ep2-s4-l40",
               "textToMatch": "那你确定不需要看大夫了"
             }
           ]
@@ -1051,7 +1061,7 @@
             {
               "type": "line",
               "line": "确定一定以及肯定！你放心吧，我能挺得住的",
-              "lineId": "ep2-s4-l40",
+              "lineId": "ep2-s4-l41",
               "textToMatch": "确定一定以及肯定 你放心吧 我能挺得住的"
             },
             {
@@ -1067,7 +1077,7 @@
             {
               "type": "line",
               "line": "那你好好休息啊，想吃啥，就跟姐说啊，再贵的东西我都让他们给你买去啊。",
-              "lineId": "ep2-s4-l41",
+              "lineId": "ep2-s4-l42",
               "textToMatch": "那你好好休息啊 想吃啥 就跟姐说啊 再贵的东西我都让他们给你买去啊"
             }
           ]
@@ -1079,7 +1089,7 @@
             {
               "type": "line",
               "line": "不用不用。",
-              "lineId": "ep2-s4-l42",
+              "lineId": "ep2-s4-l43",
               "textToMatch": "不用不用"
             }
           ]
@@ -1091,7 +1101,7 @@
             {
               "type": "line",
               "line": "那好",
-              "lineId": "ep2-s4-l43",
+              "lineId": "ep2-s4-l44",
               "textToMatch": "那好"
             },
             {
@@ -1101,7 +1111,7 @@
             {
               "type": "line",
               "line": "，走吧。",
-              "lineId": "ep2-s4-l44",
+              "lineId": "ep2-s4-l45",
               "textToMatch": "走吧"
             }
           ]
@@ -1113,7 +1123,7 @@
             {
               "type": "line",
               "line": "哎，要是有刚出炉的新鲜瓜子，就给我买两斤吧。",
-              "lineId": "ep2-s4-l45",
+              "lineId": "ep2-s4-l46",
               "textToMatch": "哎 要是有刚出炉的新鲜瓜子 就给我买两斤吧"
             }
           ]
@@ -1125,7 +1135,7 @@
             {
               "type": "line",
               "line": "两斤？你吃了不怕上火呀。",
-              "lineId": "ep2-s4-l46",
+              "lineId": "ep2-s4-l47",
               "textToMatch": "两斤 你吃了不怕上火呀"
             }
           ]
@@ -1137,7 +1147,7 @@
             {
               "type": "line",
               "line": "这就叫以毒攻毒，以火灭火，你快去啊",
-              "lineId": "ep2-s4-l47",
+              "lineId": "ep2-s4-l48",
               "textToMatch": "这就叫以毒攻毒 以火灭火 你快去啊"
             },
             {
@@ -1148,7 +1158,7 @@
             {
               "type": "line",
               "line": "，哎哎哎，必须是太原的薄皮瓜子，炒之前多放点儿大料，还有福州的桂皮和成都的花椒",
-              "lineId": "ep2-s4-l48",
+              "lineId": "ep2-s4-l49",
               "textToMatch": "哎哎哎 必须是太原的薄皮瓜子 炒之前多放点儿大料 还有福州的桂皮和成都的花椒"
             },
             {
@@ -1177,7 +1187,7 @@
             {
               "type": "line",
               "line": "去把壶拿来。",
-              "lineId": "ep2-s4-l49",
+              "lineId": "ep2-s4-l50",
               "textToMatch": "去把壶拿来"
             }
           ]
@@ -1189,7 +1199,7 @@
             {
               "type": "line",
               "line": "给~",
-              "lineId": "ep2-s4-l50",
+              "lineId": "ep2-s4-l51",
               "textToMatch": "给"
             }
           ]
@@ -1201,7 +1211,7 @@
             {
               "type": "line",
               "line": "是夜壶不是茶壶。",
-              "lineId": "ep2-s4-l51",
+              "lineId": "ep2-s4-l52",
               "textToMatch": "是夜壶不是茶壶"
             }
           ]
@@ -1217,7 +1227,7 @@
             {
               "type": "line",
               "line": "没关系，我挺得主挺得住！",
-              "lineId": "ep2-s4-l52",
+              "lineId": "ep2-s4-l53",
               "textToMatch": "没关系 我挺得主挺得住"
             }
           ]
@@ -1229,7 +1239,7 @@
             {
               "type": "line",
               "line": "别装啦，是我。",
-              "lineId": "ep2-s4-l53",
+              "lineId": "ep2-s4-l54",
               "textToMatch": "别装啦 是我"
             }
           ]
@@ -1245,7 +1255,7 @@
             {
               "type": "line",
               "line": "拜托你下次进来之前先敲门行不行！哎呀，赶紧关门！",
-              "lineId": "ep2-s4-l54",
+              "lineId": "ep2-s4-l55",
               "textToMatch": "拜托你下次进来之前先敲门行不行 哎呀 赶紧关门"
             }
           ]
@@ -1261,7 +1271,7 @@
             {
               "type": "line",
               "line": "小郭姐姐，你想躺到多久啊？",
-              "lineId": "ep2-s4-l55",
+              "lineId": "ep2-s4-l56",
               "textToMatch": "小郭姐姐 你想躺到多久啊"
             }
           ]
@@ -1273,7 +1283,7 @@
             {
               "type": "line",
               "line": "这个嘛，看情况吧。初步定在八九月份。",
-              "lineId": "ep2-s4-l56",
+              "lineId": "ep2-s4-l57",
               "textToMatch": "这个嘛 看情况吧 初步定在八九月份"
             }
           ]
@@ -1289,7 +1299,7 @@
             {
               "type": "line",
               "line": "八九月份？现在才二月份！",
-              "lineId": "ep2-s4-l57",
+              "lineId": "ep2-s4-l58",
               "textToMatch": "八九月份 现在才二月份"
             }
           ]
@@ -1301,7 +1311,7 @@
             {
               "type": "line",
               "line": "我现在必须要休息，你就再容我歇两天嘛，看我成天被他们呼来喝去的，从早忙到晚，连晚饭都不给吃，我容易么我！去，给倒杯热茶去啊！",
-              "lineId": "ep2-s4-l58",
+              "lineId": "ep2-s4-l59",
               "textToMatch": "我现在必须要休息 你就再容我歇两天嘛 看我成天被他们呼来喝去的 从早忙到晚 连晚饭都不给吃 我容易么我 去 给倒杯热茶去啊"
             }
           ]
@@ -1313,7 +1323,7 @@
             {
               "type": "line",
               "line": "你自己不会倒啊！",
-              "lineId": "ep2-s4-l59",
+              "lineId": "ep2-s4-l60",
               "textToMatch": "你自己不会倒啊"
             }
           ]
@@ -1325,7 +1335,7 @@
             {
               "type": "line",
               "line": "我是个病人嘛",
-              "lineId": "ep2-s4-l60",
+              "lineId": "ep2-s4-l61",
               "textToMatch": "我是个病人嘛"
             },
             {
@@ -1336,7 +1346,7 @@
             {
               "type": "line",
               "line": "！不倒算啦，",
-              "lineId": "ep2-s4-l61",
+              "lineId": "ep2-s4-l62",
               "textToMatch": "不倒算啦"
             },
             {
@@ -1346,7 +1356,7 @@
             {
               "type": "line",
               "line": "自己动手，吃喝管饱。",
-              "lineId": "ep2-s4-l62",
+              "lineId": "ep2-s4-l63",
               "textToMatch": "自己动手 吃喝管饱"
             }
           ]
@@ -1362,7 +1372,7 @@
             {
               "type": "line",
               "line": "呀",
-              "lineId": "ep2-s4-l63",
+              "lineId": "ep2-s4-l64",
               "textToMatch": "呀"
             },
             {
@@ -1373,7 +1383,7 @@
             {
               "type": "line",
               "line": "！咋起来了，躺下躺下躺下，你也是的，有啥事儿就喊一声吗，让他们帮你做嘛！还非要自己动手，",
-              "lineId": "ep2-s4-l64",
+              "lineId": "ep2-s4-l65",
               "textToMatch": "咋起来了 躺下躺下躺下 你也是的 有啥事儿就喊一声吗 让他们帮你做嘛 还非要自己动手"
             },
             {
@@ -1383,7 +1393,7 @@
             {
               "type": "line",
               "line": "还有你",
-              "lineId": "ep2-s4-l65",
+              "lineId": "ep2-s4-l66",
               "textToMatch": "还有你"
             },
             {
@@ -1393,7 +1403,7 @@
             {
               "type": "line",
               "line": "，这么大的人了，连一点眼力见都没有。",
-              "lineId": "ep2-s4-l66",
+              "lineId": "ep2-s4-l67",
               "textToMatch": "这么大的人了 连一点眼力见都没有"
             }
           ]
@@ -1405,7 +1415,7 @@
             {
               "type": "line",
               "line": "掌柜的，你不要怪小贝，她还是个孩子。",
-              "lineId": "ep2-s4-l67",
+              "lineId": "ep2-s4-l68",
               "textToMatch": "掌柜的 你不要怪小贝 她还是个孩子"
             }
           ]
@@ -1417,7 +1427,7 @@
             {
               "type": "line",
               "line": "孩子也不行，过来",
-              "lineId": "ep2-s4-l68",
+              "lineId": "ep2-s4-l69",
               "textToMatch": "孩子也不行 过来"
             },
             {
@@ -1427,7 +1437,7 @@
             {
               "type": "line",
               "line": "，你明明知道小郭姐姐身子虚，下不了地。",
-              "lineId": "ep2-s4-l69",
+              "lineId": "ep2-s4-l70",
               "textToMatch": "你明明知道小郭姐姐身子虚 下不了地"
             }
           ]
@@ -1439,7 +1449,7 @@
             {
               "type": "line",
               "line": "谁说的，刚才不是下得挺好的吗！",
-              "lineId": "ep2-s4-l70",
+              "lineId": "ep2-s4-l71",
               "textToMatch": "谁说的 刚才不是下得挺好的吗"
             },
             {
@@ -1456,7 +1466,7 @@
             {
               "type": "line",
               "line": "莫小贝，嫂子平时怎么教你的？对待病人，要像什么啊？",
-              "lineId": "ep2-s4-l71",
+              "lineId": "ep2-s4-l72",
               "textToMatch": "莫小贝 嫂子平时怎么教你的 对待病人 要像什么啊"
             }
           ]
@@ -1472,7 +1482,7 @@
             {
               "type": "line",
               "line": "对待病人要像春天一样温暖啊！",
-              "lineId": "ep2-s4-l72",
+              "lineId": "ep2-s4-l73",
               "textToMatch": "对待病人要像春天一样温暖啊"
             }
           ]
@@ -1484,7 +1494,7 @@
             {
               "type": "line",
               "line": "对啊！",
-              "lineId": "ep2-s4-l73",
+              "lineId": "ep2-s4-l74",
               "textToMatch": "对啊"
             }
           ]
@@ -1496,7 +1506,7 @@
             {
               "type": "line",
               "line": "可她不是病人",
-              "lineId": "ep2-s4-l74",
+              "lineId": "ep2-s4-l75",
               "textToMatch": "可她不是病人"
             },
             {
@@ -1513,7 +1523,7 @@
             {
               "type": "line",
               "line": "看看，看到了吧，本来没有咳嗽，也活活被你气出咳嗽了。",
-              "lineId": "ep2-s4-l75",
+              "lineId": "ep2-s4-l76",
               "textToMatch": "看看 看到了吧 本来没有咳嗽 也活活被你气出咳嗽了"
             },
             {
@@ -1523,7 +1533,7 @@
             {
               "type": "line",
               "line": "你不要紧吧？来来来。",
-              "lineId": "ep2-s4-l76",
+              "lineId": "ep2-s4-l77",
               "textToMatch": "你不要紧吧 来来来"
             }
           ]
@@ -1535,7 +1545,7 @@
             {
               "type": "line",
               "line": "既然如此，就别怪我不客气啦，",
-              "lineId": "ep2-s4-l77",
+              "lineId": "ep2-s4-l78",
               "textToMatch": "既然如此 就别怪我不客气啦"
             },
             {
@@ -1545,7 +1555,7 @@
             {
               "type": "line",
               "line": "嫂子，小郭姐姐的病……",
-              "lineId": "ep2-s4-l78",
+              "lineId": "ep2-s4-l79",
               "textToMatch": "嫂子 小郭姐姐的病"
             }
           ]
@@ -1561,7 +1571,7 @@
             {
               "type": "line",
               "line": "已经好了！",
-              "lineId": "ep2-s4-l79",
+              "lineId": "ep2-s4-l80",
               "textToMatch": "已经好了"
             }
           ]
@@ -1573,7 +1583,7 @@
             {
               "type": "line",
               "line": "啥？",
-              "lineId": "ep2-s4-l80",
+              "lineId": "ep2-s4-l81",
               "textToMatch": "啥"
             }
           ]
@@ -1585,7 +1595,7 @@
             {
               "type": "line",
               "line": "好了！",
-              "lineId": "ep2-s4-l81",
+              "lineId": "ep2-s4-l82",
               "textToMatch": "好了"
             }
           ]
@@ -1597,7 +1607,7 @@
             {
               "type": "line",
               "line": "不要担心，你的活他们已经帮你干了。",
-              "lineId": "ep2-s4-l82",
+              "lineId": "ep2-s4-l83",
               "textToMatch": "不要担心 你的活他们已经帮你干了"
             }
           ]
@@ -1609,7 +1619,7 @@
             {
               "type": "line",
               "line": "啊，那就好，那就好，咳咳……",
-              "lineId": "ep2-s4-l83",
+              "lineId": "ep2-s4-l84",
               "textToMatch": "啊 那就好 那就好 咳咳"
             }
           ]
@@ -1621,7 +1631,7 @@
             {
               "type": "line",
               "line": "安心养病啊！",
-              "lineId": "ep2-s4-l84",
+              "lineId": "ep2-s4-l85",
               "textToMatch": "安心养病啊"
             }
           ]
@@ -1633,7 +1643,7 @@
             {
               "type": "line",
               "line": "好什么好啊，她的病——",
-              "lineId": "ep2-s4-l85",
+              "lineId": "ep2-s4-l86",
               "textToMatch": "好什么好啊 她的病"
             }
           ]
@@ -1645,7 +1655,7 @@
             {
               "type": "line",
               "line": "真的好了",
-              "lineId": "ep2-s4-l86",
+              "lineId": "ep2-s4-l87",
               "textToMatch": "真的好了"
             },
             {
@@ -1655,7 +1665,7 @@
             {
               "type": "line",
               "line": "！不信你摸……",
-              "lineId": "ep2-s4-l87",
+              "lineId": "ep2-s4-l88",
               "textToMatch": "不信你摸"
             }
           ]
@@ -1671,7 +1681,7 @@
             {
               "type": "line",
               "line": "好像不烧了，还咳嗽个啥嘛？",
-              "lineId": "ep2-s4-l88",
+              "lineId": "ep2-s4-l89",
               "textToMatch": "好像不烧了 还咳嗽个啥嘛"
             }
           ]
@@ -1683,7 +1693,7 @@
             {
               "type": "line",
               "line": "我瓜子吃多了，齁着了。",
-              "lineId": "ep2-s4-l89",
+              "lineId": "ep2-s4-l90",
               "textToMatch": "我瓜子吃多了 齁着了"
             }
           ]
@@ -1695,7 +1705,7 @@
             {
               "type": "line",
               "line": "那就不要吃了嘛，你先再休息一下啊，我去通知一下他们，让他们不要干活了把活给你留着啊……",
-              "lineId": "ep2-s4-l90",
+              "lineId": "ep2-s4-l91",
               "textToMatch": "那就不要吃了嘛 你先再休息一下啊 我去通知一下他们 让他们不要干活了把活给你留着啊"
             }
           ]
@@ -1707,7 +1717,7 @@
             {
               "type": "line",
               "line": "啊？",
-              "lineId": "ep2-s4-l91",
+              "lineId": "ep2-s4-l92",
               "textToMatch": "啊"
             }
           ]
@@ -1723,7 +1733,7 @@
             {
               "type": "line",
               "line": "两斤的瓜子磕出八斤的皮，你是咋磕的。",
-              "lineId": "ep2-s4-l92",
+              "lineId": "ep2-s4-l93",
               "textToMatch": "两斤的瓜子磕出八斤的皮 你是咋磕的"
             }
           ]
@@ -1739,7 +1749,7 @@
             {
               "type": "line",
               "line": "给我留着？以为这样就能拿住我了？",
-              "lineId": "ep2-s4-l93",
+              "lineId": "ep2-s4-l94",
               "textToMatch": "给我留着 以为这样就能拿住我了"
             },
             {
@@ -1755,7 +1765,7 @@
             {
               "type": "line",
               "line": "那你想干什么？",
-              "lineId": "ep2-s4-l94",
+              "lineId": "ep2-s4-l95",
               "textToMatch": "那你想干什么"
             }
           ]
@@ -1767,7 +1777,7 @@
             {
               "type": "line",
               "line": "再找点症状喽，我警告你啊你要再敢出卖我，小心我……",
-              "lineId": "ep2-s4-l95",
+              "lineId": "ep2-s4-l96",
               "textToMatch": "再找点症状喽 我警告你啊你要再敢出卖我 小心我"
             },
             {
@@ -1787,7 +1797,7 @@
             {
               "type": "line",
               "line": "嘘嘘嘘，行了行了，你就再容我歇两天嘛就两天啊，后天一早准时上岗。",
-              "lineId": "ep2-s4-l96",
+              "lineId": "ep2-s4-l97",
               "textToMatch": "嘘嘘嘘 行了行了 你就再容我歇两天嘛就两天啊 后天一早准时上岗"
             }
           ]
@@ -1803,7 +1813,7 @@
             {
               "type": "line",
               "line": "跟我斗~",
-              "lineId": "ep2-s4-l97",
+              "lineId": "ep2-s4-l98",
               "textToMatch": "跟我斗"
             }
           ]
@@ -1815,7 +1825,7 @@
             {
               "type": "line",
               "line": "不就偷个懒吗，你至于这样吗？",
-              "lineId": "ep2-s4-l98",
+              "lineId": "ep2-s4-l99",
               "textToMatch": "不就偷个懒吗 你至于这样吗"
             }
           ]
@@ -1831,7 +1841,7 @@
             {
               "type": "line",
               "line": "敢情不是你受累呀！那么大地方都一个人扫，那么多桌子都是你一个人擦，还有锅碗瓢盆，床单被褥",
-              "lineId": "ep2-s4-l99",
+              "lineId": "ep2-s4-l100",
               "textToMatch": "敢情不是你受累呀 那么大地方都一个人扫 那么多桌子都是你一个人擦 还有锅碗瓢盆 床单被褥"
             }
           ]
@@ -1847,7 +1857,7 @@
             {
               "type": "line",
               "line": "咳咳，请进……",
-              "lineId": "ep2-s4-l100",
+              "lineId": "ep2-s4-l101",
               "textToMatch": "咳咳 请进"
             }
           ]
@@ -1863,7 +1873,7 @@
             {
               "type": "line",
               "line": "掌柜的叫你把桌椅板凳重新归置一下。",
-              "lineId": "ep2-s4-l101",
+              "lineId": "ep2-s4-l102",
               "textToMatch": "掌柜的叫你把桌椅板凳重新归置一下"
             }
           ]
@@ -1879,7 +1889,7 @@
             {
               "type": "line",
               "line": "好的，我知道了。",
-              "lineId": "ep2-s4-l102",
+              "lineId": "ep2-s4-l103",
               "textToMatch": "好的 我知道了"
             }
           ]
@@ -1891,7 +1901,7 @@
             {
               "type": "line",
               "line": "你的病不是好了吗？",
-              "lineId": "ep2-s4-l103",
+              "lineId": "ep2-s4-l104",
               "textToMatch": "你的病不是好了吗"
             }
           ]
@@ -1903,7 +1913,7 @@
             {
               "type": "line",
               "line": "是啊，好了。",
-              "lineId": "ep2-s4-l104",
+              "lineId": "ep2-s4-l105",
               "textToMatch": "是啊 好了"
             },
             {
@@ -1919,7 +1929,7 @@
             {
               "type": "line",
               "line": "这是你咳出来的？！",
-              "lineId": "ep2-s4-l105",
+              "lineId": "ep2-s4-l106",
               "textToMatch": "这是你咳出来的"
             }
           ]
@@ -1931,7 +1941,7 @@
             {
               "type": "line",
               "line": "没事儿我能挺得住，我能……咳咳……",
-              "lineId": "ep2-s4-l106",
+              "lineId": "ep2-s4-l107",
               "textToMatch": "没事儿我能挺得住 我能 咳咳"
             }
           ]
@@ -1943,7 +1953,7 @@
             {
               "type": "line",
               "line": "你确定吗？",
-              "lineId": "ep2-s4-l107",
+              "lineId": "ep2-s4-l108",
               "textToMatch": "你确定吗"
             }
           ]
@@ -1955,7 +1965,7 @@
             {
               "type": "line",
               "line": "确定一定以及肯定，咳咳咳",
-              "lineId": "ep2-s4-l108",
+              "lineId": "ep2-s4-l109",
               "textToMatch": "确定一定以及肯定 咳咳咳"
             },
             {
@@ -1971,7 +1981,7 @@
             {
               "type": "line",
               "line": "你等会儿，我这就帮你叫人去啊",
-              "lineId": "ep2-s4-l109",
+              "lineId": "ep2-s4-l110",
               "textToMatch": "你等会儿 我这就帮你叫人去啊"
             },
             {
@@ -1981,7 +1991,7 @@
             {
               "type": "line",
               "line": "……人呢，人都到哪去啦？",
-              "lineId": "ep2-s4-l110",
+              "lineId": "ep2-s4-l111",
               "textToMatch": "人呢 人都到哪去啦"
             },
             {
@@ -1998,7 +2008,7 @@
             {
               "type": "line",
               "line": "你也不怕咳死。",
-              "lineId": "ep2-s4-l111",
+              "lineId": "ep2-s4-l112",
               "textToMatch": "你也不怕咳死"
             }
           ]
@@ -2010,7 +2020,7 @@
             {
               "type": "line",
               "line": "咳死总比累死强。",
-              "lineId": "ep2-s4-l112",
+              "lineId": "ep2-s4-l113",
               "textToMatch": "咳死总比累死强"
             }
           ]
@@ -2022,7 +2032,7 @@
             {
               "type": "line",
               "line": "呆会儿大夫来了，我看你咋办。",
-              "lineId": "ep2-s4-l113",
+              "lineId": "ep2-s4-l114",
               "textToMatch": "呆会儿大夫来了 我看你咋办"
             }
           ]
@@ -7015,10 +7025,14 @@
               "textToMatch": "好 好 谢谢"
             },
             {
+              "type": "speaker-action",
+              "description": "转向小六"
+            },
+            {
               "type": "line",
-              "line": "转向小六）小六啊，你跟了我几天了，都有什么收获呀？",
+              "line": "小六啊，你跟了我几天了，都有什么收获呀？",
               "lineId": "ep2-s16-l8",
-              "textToMatch": "转向小六 小六啊 你跟了我几天了 都有什么收获呀"
+              "textToMatch": "小六啊 你跟了我几天了 都有什么收获呀"
             }
           ]
         },

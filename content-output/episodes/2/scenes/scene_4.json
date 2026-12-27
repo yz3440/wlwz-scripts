@@ -64,7 +64,15 @@
         },
         {
           "type": "line",
-          "line": "中风中风，我中风——（突然）中风什么症状？"
+          "line": "中风中风，我中风——"
+        },
+        {
+          "type": "speaker-action",
+          "description": "突然"
+        },
+        {
+          "type": "line",
+          "line": "中风什么症状？"
         }
       ]
     },
