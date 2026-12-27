@@ -1165,7 +1165,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "呀"
+              "line": "呀！"
             },
             {
               "type": "reaction",
@@ -1174,7 +1174,7 @@
             },
             {
               "type": "line",
-              "line": "！咋起来了，躺下躺下躺下，你也是的，有啥事儿就喊一声吗，让他们帮你做嘛！还非要自己动手，"
+              "line": "咋起来了，躺下躺下躺下，你也是的，有啥事儿就喊一声吗，让他们帮你做嘛！还非要自己动手，"
             },
             {
               "type": "speaker-action",
@@ -2042,8 +2042,8 @@
               "description": "大嘴眨眼"
             },
             {
-              "type": "line",
-              "line": "解穴手！"
+              "type": "speaker-action",
+              "description": "用解穴手"
             },
             {
               "type": "speaker-action",
@@ -2080,7 +2080,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "快点，快点！"
+              "line": "快点儿，快点儿！"
             }
           ]
         },
@@ -2581,7 +2581,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "你是不是烫啊"
+              "line": "你是不是烫啊？"
             },
             {
               "type": "reaction",
@@ -2590,7 +2590,7 @@
             },
             {
               "type": "line",
-              "line": "？行，我去给你弄凉水啊"
+              "line": "行，我去给你弄凉水啊。"
             },
             {
               "type": "speaker-action",
@@ -2598,7 +2598,7 @@
             },
             {
               "type": "line",
-              "line": "。哎？"
+              "line": "哎？"
             }
           ]
         },
@@ -7056,7 +7056,7 @@
         },
         {
           "type": "dialog",
-          "speaker": "李大嘴、白展堂",
+          "speaker": "李大嘴",
           "performances": [
             {
               "type": "speaker-action",
@@ -7150,14 +7150,13 @@
           "performances": [
             {
               "type": "line",
-              "line": "排山倒海"
-            },
-            {
-              "type": "reaction",
-              "reactor": "吕秀才",
-              "description": "秀才用凳子击倒老白"
+              "line": "排山倒海！"
             }
           ]
+        },
+        {
+          "type": "action",
+          "description": "秀才用凳子击倒老白"
         },
         {
           "type": "dialog",

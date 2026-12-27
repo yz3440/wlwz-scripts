@@ -1371,9 +1371,10 @@
           "performances": [
             {
               "type": "line",
-              "line": "呀",
+              "line": "呀！",
               "lineId": "ep2-s4-l64",
-              "textToMatch": "呀"
+              "textToMatch": "呀",
+              "unmatchedReason": "unsubtitled"
             },
             {
               "type": "reaction",
@@ -1382,7 +1383,7 @@
             },
             {
               "type": "line",
-              "line": "！咋起来了，躺下躺下躺下，你也是的，有啥事儿就喊一声吗，让他们帮你做嘛！还非要自己动手，",
+              "line": "咋起来了，躺下躺下躺下，你也是的，有啥事儿就喊一声吗，让他们帮你做嘛！还非要自己动手，",
               "lineId": "ep2-s4-l65",
               "textToMatch": "咋起来了 躺下躺下躺下 你也是的 有啥事儿就喊一声吗 让他们帮你做嘛 还非要自己动手"
             },
@@ -1718,7 +1719,8 @@
               "type": "line",
               "line": "啊？",
               "lineId": "ep2-s4-l92",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -2404,10 +2406,8 @@
               "description": "大嘴眨眼"
             },
             {
-              "type": "line",
-              "line": "解穴手！",
-              "lineId": "ep2-s5-l28",
-              "textToMatch": "解穴手"
+              "type": "speaker-action",
+              "description": "用解穴手"
             },
             {
               "type": "speaker-action",
@@ -2416,7 +2416,7 @@
             {
               "type": "line",
               "line": "拿着！",
-              "lineId": "ep2-s5-l29",
+              "lineId": "ep2-s5-l28",
               "textToMatch": "拿着"
             }
           ]
@@ -2448,9 +2448,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "快点，快点！",
+              "line": "快点儿，快点儿！",
               "lineId": "ep2-s6-l2",
-              "textToMatch": "快点 快点"
+              "textToMatch": "快点儿 快点儿"
             }
           ]
         },
@@ -3035,7 +3035,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "你是不是烫啊",
+              "line": "你是不是烫啊？",
               "lineId": "ep2-s7-l16",
               "textToMatch": "你是不是烫啊"
             },
@@ -3046,7 +3046,7 @@
             },
             {
               "type": "line",
-              "line": "？行，我去给你弄凉水啊",
+              "line": "行，我去给你弄凉水啊。",
               "lineId": "ep2-s7-l17",
               "textToMatch": "行 我去给你弄凉水啊"
             },
@@ -3056,9 +3056,10 @@
             },
             {
               "type": "line",
-              "line": "。哎？",
+              "line": "哎？",
               "lineId": "ep2-s7-l18",
-              "textToMatch": "哎"
+              "textToMatch": "哎",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -3762,7 +3763,8 @@
               "type": "line",
               "line": "啊？",
               "lineId": "ep2-s8-l35",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -6321,7 +6323,8 @@
               "type": "line",
               "line": "啊？",
               "lineId": "ep2-s15-l6",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -6429,7 +6432,8 @@
               "type": "line",
               "line": "哎哟！",
               "lineId": "ep2-s15-l14",
-              "textToMatch": "哎哟"
+              "textToMatch": "哎哟",
+              "unmatchedReason": "unsubtitled"
             },
             {
               "type": "speaker-action",
@@ -6661,7 +6665,8 @@
               "type": "line",
               "line": "啊？",
               "lineId": "ep2-s15-l29",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -7477,7 +7482,8 @@
               "type": "line",
               "line": "怎么了？",
               "lineId": "ep2-s16-l40",
-              "textToMatch": "怎么了"
+              "textToMatch": "怎么了",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -7682,7 +7688,8 @@
               "type": "line",
               "line": "哎呀？",
               "lineId": "ep2-s17-l10",
-              "textToMatch": "哎呀"
+              "textToMatch": "哎呀",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -8241,7 +8248,7 @@
         },
         {
           "type": "dialog",
-          "speaker": "李大嘴、白展堂",
+          "speaker": "李大嘴",
           "performances": [
             {
               "type": "speaker-action",
@@ -8251,7 +8258,8 @@
               "type": "line",
               "line": "你个禽兽！",
               "lineId": "ep2-s18-l21",
-              "textToMatch": "你个禽兽"
+              "textToMatch": "你个禽兽",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -8349,16 +8357,16 @@
           "performances": [
             {
               "type": "line",
-              "line": "排山倒海",
+              "line": "排山倒海！",
               "lineId": "ep2-s18-l28",
-              "textToMatch": "排山倒海"
-            },
-            {
-              "type": "reaction",
-              "reactor": "吕秀才",
-              "description": "秀才用凳子击倒老白"
+              "textToMatch": "排山倒海",
+              "unmatchedReason": "unsubtitled"
             }
           ]
+        },
+        {
+          "type": "action",
+          "description": "秀才用凳子击倒老白"
         },
         {
           "type": "dialog",

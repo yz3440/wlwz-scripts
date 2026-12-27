@@ -7505,7 +7505,8 @@
               "type": "line",
               "line": "就是。",
               "lineId": "ep1-s35-l10",
-              "textToMatch": "就是"
+              "textToMatch": "就是",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -7659,7 +7660,8 @@
               "type": "line",
               "line": "我早就觉得这个店子太小了，桌子就这么几张，板凳就这么几条……呀你接着说",
               "lineId": "ep1-s35-l22",
-              "textToMatch": "我早就觉得这个店子太小了 桌子就这么几张 板凳就这么几条 呀你接着说"
+              "textToMatch": "我早就觉得这个店子太小了 桌子就这么几张 板凳就这么几条 呀你接着说",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -7671,7 +7673,8 @@
               "type": "line",
               "line": "第二，这个店啊，管理太差！",
               "lineId": "ep1-s35-l23",
-              "textToMatch": "第二 这个店啊 管理太差"
+              "textToMatch": "第二 这个店啊 管理太差",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -7683,7 +7686,8 @@
               "type": "line",
               "line": "具体指谁吗？",
               "lineId": "ep1-s35-l24",
-              "textToMatch": "具体指谁吗"
+              "textToMatch": "具体指谁吗",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -7695,7 +7699,8 @@
               "type": "line",
               "line": "我不是具体指某一个人啊，大家的工作都很努力，这我也看见了，但是由于管理思维的僵化和管理办法的陈旧，使得某些重要环节严重脱节，上情下达很不通畅！",
               "lineId": "ep1-s35-l25",
-              "textToMatch": "我不是具体指某一个人啊 大家的工作都很努力 这我也看见了 但是由于管理思维的僵化和管理办法的陈旧 使得某些重要环节严重脱节 上情下达很不通畅"
+              "textToMatch": "我不是具体指某一个人啊 大家的工作都很努力 这我也看见了 但是由于管理思维的僵化和管理办法的陈旧 使得某些重要环节严重脱节 上情下达很不通畅",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -7879,7 +7884,8 @@
               "type": "line",
               "line": "你……",
               "lineId": "ep1-s35-l38",
-              "textToMatch": "你"
+              "textToMatch": "你",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -7911,7 +7917,8 @@
               "type": "line",
               "line": "冷静冷静。",
               "lineId": "ep1-s35-l40",
-              "textToMatch": "冷静冷静"
+              "textToMatch": "冷静冷静",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -7967,7 +7974,8 @@
               "type": "line",
               "line": "等等。",
               "lineId": "ep1-s35-l44",
-              "textToMatch": "等等"
+              "textToMatch": "等等",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -8125,13 +8133,14 @@
         },
         {
           "type": "dialog",
-          "speaker": "众人",
+          "speaker": "吕秀才",
           "performances": [
             {
               "type": "line",
               "line": "呸！",
               "lineId": "ep1-s35-l57",
-              "textToMatch": "呸"
+              "textToMatch": "呸",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -8289,7 +8298,8 @@
               "type": "line",
               "line": "三个帐房。",
               "lineId": "ep1-s35-l69",
-              "textToMatch": "三个帐房"
+              "textToMatch": "三个帐房",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -8486,7 +8496,8 @@
               "type": "line",
               "line": "这几天你一直在找各种借口，就是不想干活。",
               "lineId": "ep1-s36-l14",
-              "textToMatch": "这几天你一直在找各种借口 就是不想干活"
+              "textToMatch": "这几天你一直在找各种借口 就是不想干活",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },

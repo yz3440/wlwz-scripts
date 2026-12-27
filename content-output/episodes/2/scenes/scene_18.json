@@ -244,7 +244,7 @@
     },
     {
       "type": "dialog",
-      "speaker": "李大嘴、白展堂",
+      "speaker": "李大嘴",
       "performances": [
         {
           "type": "speaker-action",
@@ -338,14 +338,13 @@
       "performances": [
         {
           "type": "line",
-          "line": "排山倒海"
-        },
-        {
-          "type": "reaction",
-          "reactor": "吕秀才",
-          "description": "秀才用凳子击倒老白"
+          "line": "排山倒海！"
         }
       ]
+    },
+    {
+      "type": "action",
+      "description": "秀才用凳子击倒老白"
     },
     {
       "type": "dialog",
