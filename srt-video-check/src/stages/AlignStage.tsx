@@ -98,6 +98,9 @@ export function AlignStage({
   const [filter, setFilter] = useState<AlignFilter>("all")
   const [search, setSearch] = useState("")
   const [scriptSearch, setScriptSearch] = useState("")
+  const [onlyDvdCuts, setOnlyDvdCuts] = useState(false)
+  const [activeCutClusterIdx, setActiveCutClusterIdx] = useState(0)
+  const [focusedCutLineId, setFocusedCutLineId] = useState<string | null>(null)
   const [selectedIdx, setSelectedIdx] = useState(0)
   const [showVideo, setShowVideo] = useState(true)
   const [followVideo, setFollowVideo] = useState(true)
@@ -247,17 +250,108 @@ export function AlignStage({
     const matchedLines = lineTimestamps.size
     const taggedSubtitles = evaluated.length - untaggedCount
 
+    // Group sandwiched unmatched lines into contiguous DVD Cut? clusters with exact surrounding video gaps
+    interface DvdCutCluster {
+      id: number
+      firstLineId: string
+      sceneNumber: number
+      startOrd: number
+      endOrd: number
+      lineIds: string[]
+      isIsolated: boolean
+      previewText: string
+      prevCueIdx: number | null
+      gapStartMs: number | null
+      gapEndMs: number | null
+      gapMs: number | null
+    }
+    const dvdCutClusters: DvdCutCluster[] = []
+    const dvdCutByLine = new Map<string, DvdCutCluster>()
+    const dvdCutContextLineIds = new Set<string>()
+
+    if (minOrd !== -1 && maxMatchedOrd !== -1) {
+      let i = minOrd + 1
+      while (i < maxMatchedOrd) {
+        const ln = flatLines[i]
+        if (!lineTimestamps.has(ln.lineId)) {
+          const startOrd = i
+          const ids: string[] = []
+          while (i < maxMatchedOrd && !lineTimestamps.has(flatLines[i].lineId)) {
+            ids.push(flatLines[i].lineId)
+            i++
+          }
+          const endOrd = i - 1
+          // Find preceding & following matched line timestamps
+          let prevTs: { startMs: number; endMs: number; subs: AlignedSubtitle[] } | undefined
+          for (let p = startOrd - 1; p >= 0; p--) {
+            const candidate = lineTimestamps.get(flatLines[p].lineId)
+            if (candidate) {
+              prevTs = candidate
+              dvdCutContextLineIds.add(flatLines[p].lineId)
+              break
+            }
+          }
+          let nextTs: { startMs: number; endMs: number; subs: AlignedSubtitle[] } | undefined
+          for (let n = endOrd + 1; n < flatLines.length; n++) {
+            const candidate = lineTimestamps.get(flatLines[n].lineId)
+            if (candidate) {
+              nextTs = candidate
+              dvdCutContextLineIds.add(flatLines[n].lineId)
+              break
+            }
+          }
+          const gapStartMs = prevTs ? prevTs.endMs : null
+          const gapEndMs = nextTs ? nextTs.startMs : null
+          const gapMs =
+            gapStartMs !== null && gapEndMs !== null
+              ? Math.max(0, gapEndMs - gapStartMs)
+              : null
+          const prevSub = prevTs?.subs[prevTs.subs.length - 1]
+          const cluster: DvdCutCluster = {
+            id: dvdCutClusters.length,
+            firstLineId: ids[0],
+            sceneNumber: flatLines[startOrd].sceneNumber,
+            startOrd,
+            endOrd,
+            lineIds: ids,
+            isIsolated: ids.length === 1,
+            previewText: `${flatLines[startOrd].speaker}：${flatLines[startOrd].line}`,
+            prevCueIdx: prevSub ? prevSub.index - 1 : null,
+            gapStartMs,
+            gapEndMs,
+            gapMs,
+          }
+          dvdCutClusters.push(cluster)
+          for (const lid of ids) {
+            dvdCutByLine.set(lid, cluster)
+            dvdCutContextLineIds.add(lid)
+          }
+        } else {
+          i++
+        }
+      }
+    }
+
+    const dvdCutLineCount = dvdCutByLine.size
+    const isolatedCutCount = dvdCutClusters.filter((c) => c.isIsolated).length
+
     return {
       evaluated,
       lineTimestamps,
       minOrd,
       maxMatchedOrd,
+      dvdCutClusters,
+      dvdCutByLine,
+      dvdCutContextLineIds,
       stats: {
         schemaOk: alignment?.gate.schemaOk ?? true,
         orphanCount,
         untaggedCount,
         orderViolationCount,
         lowSimCount,
+        dvdCutLineCount,
+        dvdCutClusterCount: dvdCutClusters.length,
+        isolatedCutCount,
         srtParity: dirty ? false : (alignment?.gate.srtParity ?? false),
         taggedSubtitles,
         totalSubtitles: evaluated.length,
@@ -512,6 +606,34 @@ export function AlignStage({
     }
     toast.add({ type: "success", title: "No remaining alignment issues" })
   }, [live.evaluated, selectCue, selectedIdx])
+
+  const jumpToCutCluster = useCallback(
+    (clusterIdx: number, autoPlay = false) => {
+      const clusters = live.dvdCutClusters
+      if (clusters.length === 0) {
+        toast.add({ type: "success", title: "No DVD Cut? lines in this episode" })
+        return
+      }
+      const wrapped =
+        ((clusterIdx % clusters.length) + clusters.length) % clusters.length
+      const cluster = clusters[wrapped]
+      setActiveCutClusterIdx(wrapped)
+      setFocusedCutLineId(cluster.firstLineId)
+      if (cluster.prevCueIdx !== null) {
+        setSelectedIdx(cluster.prevCueIdx)
+      }
+      if (cluster.gapStartMs !== null) {
+        // Seek slightly before the gap so the transition into the cut is audible/visible
+        const seekMs = Math.max(0, cluster.gapStartMs - 250)
+        videoRef.current?.seekToMs(seekMs, autoPlay)
+      }
+      requestAnimationFrame(() => {
+        const el = lineRefs.current.get(cluster.firstLineId)
+        if (el) el.scrollIntoView({ block: "center", behavior: "smooth" })
+      })
+    },
+    [live.dvdCutClusters],
+  )
 
   // Keyboard shortcuts
   useEffect(() => {
@@ -990,6 +1112,19 @@ export function AlignStage({
             onClick={() => setFilter("lowSim")}
           />
           <GatePill
+            label={`DVD Cut? ${live.stats.dvdCutLineCount}${live.stats.isolatedCutCount > 0 ? ` (${live.stats.isolatedCutCount}×1)` : ""}`}
+            ok={live.stats.dvdCutLineCount === 0}
+            warn
+            title="Sandwiched unmatched screenplay lines (isolated 1-line cuts in parentheses are highest-risk for OCR drops or merged turns). Click to toggle DVD Cut filter."
+            onClick={() => {
+              const next = !onlyDvdCuts
+              setOnlyDvdCuts(next)
+              if (next && live.dvdCutClusters.length > 0) {
+                jumpToCutCluster(0, false)
+              }
+            }}
+          />
+          <GatePill
             label="Parity"
             ok={live.stats.srtParity}
             title="Stripped matched SRT matches episodes/<ep>/subtitles.srt byte-for-byte"
@@ -1024,13 +1159,98 @@ export function AlignStage({
 
         {/* Connected Screenplay Section Header */}
         <div className="flex min-h-7 shrink-0 flex-wrap items-center justify-between gap-2 border-b px-2.5 py-1">
-          <span className="text-muted-foreground text-[10px] font-medium tracking-wide uppercase">
-            Connected Screenplay · Bind Cue #{activeSub?.index ?? "—"}
-          </span>
+          <div className="flex items-center gap-2">
+            <span className="text-muted-foreground text-[10px] font-medium tracking-wide uppercase">
+              Connected Screenplay · Bind Cue #{activeSub?.index ?? "—"}
+            </span>
+            {live.dvdCutClusters.length > 0 && (
+              <div className="flex items-center gap-1">
+                <Button
+                  size="xs"
+                  variant={onlyDvdCuts ? "secondary" : "outline"}
+                  className="h-5 px-1.5 text-[10px]"
+                  title="Show only DVD Cut? clusters with 1 line of context above & below"
+                  onClick={() => setOnlyDvdCuts(!onlyDvdCuts)}
+                >
+                  {onlyDvdCuts ? "Showing Cuts" : "Filter Cuts"} (
+                  {live.dvdCutClusters.length})
+                </Button>
+                <div className="inline-flex">
+                  <Button
+                    size="xs"
+                    variant="outline"
+                    className="h-5 px-1 text-[10px]"
+                    title="Jump to previous DVD Cut? cluster & seek video to its gap"
+                    onClick={() => jumpToCutCluster(activeCutClusterIdx - 1, false)}
+                  >
+                    <Icon icon={ArrowLeft01Icon} className="size-2.5" />
+                  </Button>
+                  <Button
+                    size="xs"
+                    variant="outline"
+                    className="-ml-px h-5 px-1.5 font-mono text-[10px] tabular-nums"
+                    title="Jump to next DVD Cut? cluster & seek video to its gap"
+                    onClick={() => jumpToCutCluster(activeCutClusterIdx + 1, false)}
+                  >
+                    Cut {Math.min(activeCutClusterIdx + 1, live.dvdCutClusters.length)}/
+                    {live.dvdCutClusters.length}
+                    <Icon icon={ArrowRight01Icon} className="size-2.5" />
+                  </Button>
+                </div>
+              </div>
+            )}
+          </div>
           <span className="text-muted-foreground font-mono text-[10px] tabular-nums">
             {live.stats.matchedLines}/{live.stats.totalLines} lines timestamped
           </span>
         </div>
+
+        {/* Visual DVD Cut? Minimap Strip */}
+        {live.dvdCutClusters.length > 0 && live.stats.totalLines > 0 && (
+          <div className="bg-muted/20 flex h-6 shrink-0 items-center gap-2 border-b px-2.5">
+            <span className="text-muted-foreground shrink-0 font-mono text-[9px] uppercase">
+              Cuts Map
+            </span>
+            <div className="bg-muted relative h-2.5 flex-1 border border-border">
+              {live.dvdCutClusters.map((c, idx) => {
+                const leftPct = (c.startOrd / live.stats.totalLines) * 100
+                const widthPct = Math.max(
+                  0.8,
+                  ((c.endOrd - c.startOrd + 1) / live.stats.totalLines) * 100,
+                )
+                const isSelected = idx === activeCutClusterIdx && focusedCutLineId === c.firstLineId
+                const gapSec =
+                  c.gapMs !== null ? ` · gap +${(c.gapMs / 1000).toFixed(1)}s` : ""
+                return (
+                  <button
+                    key={c.id}
+                    type="button"
+                    style={{ left: `${leftPct}%`, width: `${widthPct}%` }}
+                    title={`S${c.sceneNumber} (${c.lineIds.length}L${c.isIsolated ? ", 1-line suspect" : ""})${gapSec}\n${c.previewText}`}
+                    onClick={() => jumpToCutCluster(idx, false)}
+                    className={cn(
+                      "absolute top-0 bottom-0 cursor-pointer transition-opacity hover:opacity-100",
+                      c.isIsolated
+                        ? "bg-destructive/85"
+                        : "bg-warning/85",
+                      isSelected && "ring-1 ring-foreground z-10 opacity-100",
+                    )}
+                  />
+                )
+              })}
+            </div>
+            <div className="text-muted-foreground hidden shrink-0 items-center gap-2 font-mono text-[9px] sm:flex">
+              <span className="inline-flex items-center gap-1">
+                <span className="bg-destructive/85 inline-block size-2" />
+                1-line ({live.stats.isolatedCutCount})
+              </span>
+              <span className="inline-flex items-center gap-1">
+                <span className="bg-warning/85 inline-block size-2" />
+                block ({live.dvdCutClusters.length - live.stats.isolatedCutCount})
+              </span>
+            </div>
+          </div>
+        )}
 
         <div className="min-h-0 flex-1 overflow-y-auto px-3 py-2">
           {alignment?.script.scenes.map((scene) => (
@@ -1038,6 +1258,10 @@ export function AlignStage({
               key={scene.sceneNumber}
               scene={scene}
               scriptSearch={scriptSearch}
+              onlyDvdCuts={onlyDvdCuts}
+              dvdCutByLine={live.dvdCutByLine}
+              dvdCutContextLineIds={live.dvdCutContextLineIds}
+              focusedCutLineId={focusedCutLineId}
               activeLineId={activeSub?.lineId ?? null}
               activeCueNumber={activeSub?.index ?? null}
               lineTimestamps={live.lineTimestamps}
@@ -1096,6 +1320,10 @@ function GatePill({
 const AlignSceneBlock = memo(function AlignSceneBlock({
   scene,
   scriptSearch,
+  onlyDvdCuts,
+  dvdCutByLine,
+  dvdCutContextLineIds,
+  focusedCutLineId,
   activeLineId,
   activeCueNumber,
   lineTimestamps,
@@ -1109,6 +1337,21 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
 }: {
   scene: EnrichedScene
   scriptSearch: string
+  onlyDvdCuts: boolean
+  dvdCutByLine: Map<
+    string,
+    {
+      id: number
+      firstLineId: string
+      lineIds: string[]
+      isIsolated: boolean
+      gapStartMs: number | null
+      gapEndMs: number | null
+      gapMs: number | null
+    }
+  >
+  dvdCutContextLineIds: Set<string>
+  focusedCutLineId: string | null
   activeLineId: string | null
   activeCueNumber: number | null
   lineTimestamps: Map<
@@ -1127,6 +1370,7 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
   const perfs = scene.performances ?? []
 
   if (scene.type === "cutscene") {
+    if (onlyDvdCuts) return null
     if (q && !scene.rawDescription.toLowerCase().includes(q)) return null
     return (
       <div className="border-border bg-muted/40 mb-2 border px-2.5 py-1.5 text-xs">
@@ -1137,6 +1381,20 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
       </div>
     )
   }
+
+  // Count DVD Cut? lines in this scene; hide entire scene when filtering cuts if none present
+  let sceneCutCount = 0
+  let sceneHasContext = false
+  for (const perf of perfs) {
+    if (perf.type !== "dialog") continue
+    for (const dp of perf.performances) {
+      if (dp.type === "line") {
+        if (dvdCutByLine.has(dp.lineId)) sceneCutCount++
+        if (dvdCutContextLineIds.has(dp.lineId)) sceneHasContext = true
+      }
+    }
+  }
+  if (onlyDvdCuts && !sceneHasContext) return null
 
   return (
     <section
@@ -1149,6 +1407,11 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
             S{scene.sceneNumber}
           </span>
           <span>{scene.rawDescription}</span>
+          {sceneCutCount > 0 && (
+            <Badge variant="warning" className="tabular-nums">
+              {sceneCutCount} cut{sceneCutCount > 1 ? "s" : ""}
+            </Badge>
+          )}
         </div>
         <span className="text-muted-foreground font-mono text-[10px] tabular-nums">
           {scene.totalLines} lines
@@ -1158,6 +1421,7 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
       <div className="flex flex-col">
         {perfs.map((perf) => {
           if (perf.type === "action") {
+            if (onlyDvdCuts) return null
             if (q && !perf.description.toLowerCase().includes(q)) return null
             return (
               <div
@@ -1173,7 +1437,7 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
             <div key={`d-${perf.perfIndex}`} className="flex flex-col">
               {perf.performances.map((dp) => {
                 if (dp.type === "speaker-action") {
-                  if (q) return null
+                  if (q || onlyDvdCuts) return null
                   return (
                     <div
                       key={`sa-${dp.dialogPerfIndex}`}
@@ -1184,7 +1448,7 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
                   )
                 }
                 if (dp.type === "reaction") {
-                  if (q) return null
+                  if (q || onlyDvdCuts) return null
                   return (
                     <div
                       key={`r-${dp.dialogPerfIndex}`}
@@ -1196,6 +1460,9 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
                 }
 
                 const linePerf = dp as DialogLinePerformance
+                if (onlyDvdCuts && !dvdCutContextLineIds.has(linePerf.lineId)) {
+                  return null
+                }
                 if (
                   q &&
                   !linePerf.line.toLowerCase().includes(q) &&
@@ -1207,9 +1474,12 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
 
                 const ts = lineTimestamps.get(linePerf.lineId)
                 const isActive = linePerf.lineId === activeLineId
+                const isFocusedCut = linePerf.lineId === focusedCutLineId
                 const ord = lineById.get(linePerf.lineId)?.orderIndex ?? -1
+                const cutCluster = dvdCutByLine.get(linePerf.lineId)
                 const sandwiched =
-                  !ts && minOrd !== -1 && ord > minOrd && ord < maxMatchedOrd
+                  Boolean(cutCluster) ||
+                  (!ts && minOrd !== -1 && ord > minOrd && ord < maxMatchedOrd)
 
                 return (
                   <div
@@ -1222,11 +1492,17 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
                       "group relative -mt-px flex items-start gap-2 border px-2 py-1.5 text-xs first:mt-0",
                       isActive
                         ? "border-foreground bg-foreground/10 z-10"
-                        : "border-border bg-background hover:bg-muted/50",
+                        : isFocusedCut
+                          ? "border-warning bg-warning/10 z-10"
+                          : sandwiched
+                            ? cutCluster?.isIsolated
+                              ? "border-destructive/40 bg-destructive/5 hover:bg-destructive/10"
+                              : "border-warning/40 bg-warning/5 hover:bg-warning/10"
+                            : "border-border bg-background hover:bg-muted/50",
                     )}
                   >
                     {/* Timestamp column */}
-                    <div className="w-24 shrink-0 pt-0.5">
+                    <div className="flex w-28 shrink-0 flex-col items-start gap-1 pt-0.5">
                       {ts ? (
                         <button
                           type="button"
@@ -1238,9 +1514,38 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
                           {msToCompactTime(ts.startMs)}
                         </button>
                       ) : sandwiched ? (
-                        <Badge variant="warning" title="Sandwiched unmatched line — verify DVD cut vs misattributed SRT">
-                          DVD Cut?
-                        </Badge>
+                        <>
+                          <Badge
+                            variant={cutCluster?.isIsolated ? "destructive" : "warning"}
+                            title={
+                              cutCluster?.isIsolated
+                                ? "Isolated 1-line unmatched entry — high risk for OCR drop, merged turn, or over-fragmented line"
+                                : `Multi-line unmatched block (${cutCluster?.lineIds.length ?? "?"} lines) — likely DVD cut`
+                            }
+                          >
+                            {cutCluster?.isIsolated ? "1-Line Cut?" : "DVD Cut?"}
+                          </Badge>
+                          {cutCluster?.gapStartMs !== null &&
+                            cutCluster?.gapStartMs !== undefined &&
+                            cutCluster.firstLineId === linePerf.lineId && (
+                              <button
+                                type="button"
+                                onClick={() =>
+                                  onSeek(Math.max(0, cutCluster.gapStartMs! - 250))
+                                }
+                                title="Play the exact video gap around this unmatched line"
+                                className="border-control bg-background hover:border-foreground hover:bg-muted inline-flex h-4 items-center gap-1 border px-1 font-mono text-[9px] tabular-nums"
+                              >
+                                <Icon icon={PlayIcon} className="size-2" />
+                                {msToCompactTime(cutCluster.gapStartMs)}
+                                {cutCluster.gapMs !== null && (
+                                  <span className="text-muted-foreground">
+                                    +{(cutCluster.gapMs / 1000).toFixed(1)}s
+                                  </span>
+                                )}
+                              </button>
+                            )}
+                        </>
                       ) : (
                         <span className="text-muted-foreground font-mono text-[10px]">
                           unmatched
