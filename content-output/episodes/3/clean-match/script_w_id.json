@@ -141,7 +141,8 @@
               "type": "line",
               "line": "嗯……",
               "lineId": "ep3-s1-l9",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled"
             },
             {
               "type": "reaction",
@@ -178,7 +179,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "吕轻侯！！",
+              "line": "吕轻侯！",
               "lineId": "ep3-s1-l12",
               "textToMatch": "吕轻侯"
             },
@@ -194,7 +195,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "不是我，我只负责接头和交货。我的上家是——",
+              "line": "不是我，我只负责接头和交货。我的上家是……",
               "lineId": "ep3-s1-l13",
               "textToMatch": "不是我 我只负责接头和交货 我的上家是"
             },
@@ -232,7 +233,7 @@
             },
             {
               "type": "line",
-              "line": "李大嘴，掌柜的有请——",
+              "line": "李大嘴，掌柜的有请……",
               "lineId": "ep3-s1-l16",
               "textToMatch": "李大嘴 掌柜的有请"
             }
@@ -248,7 +249,7 @@
             },
             {
               "type": "line",
-              "line": "来了来了来了！！哎呀妈呀，还请啥呀！又啥事您就直接吩咐呗！",
+              "line": "来了来了来了！哎呀妈呀，还请啥呀！又啥事您就直接吩咐呗！",
               "lineId": "ep3-s1-l17",
               "textToMatch": "来了来了来了 哎呀妈呀 还请啥呀 又啥事您就直接吩咐呗"
             },
@@ -323,7 +324,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "哼！！说啥呢？？",
+              "line": "哼！说啥呢？",
               "lineId": "ep3-s1-l23",
               "textToMatch": "哼 说啥呢"
             },
@@ -379,7 +380,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "什么玩意儿啊！衣裳我告诉你给我扯坏了！找点呢你！！",
+              "line": "什么玩意儿啊！衣裳我告诉你给我扯坏了！找点呢你！",
               "lineId": "ep3-s1-l28",
               "textToMatch": "什么玩意儿啊 衣裳我告诉你给我扯坏了 找点呢你"
             }
@@ -391,7 +392,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "怎么的！！",
+              "line": "怎么的！",
               "lineId": "ep3-s1-l29",
               "textToMatch": "怎么的"
             }
@@ -403,7 +404,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "松手！！有人！有人！！",
+              "line": "松手！有人！有人！",
               "lineId": "ep3-s1-l30",
               "textToMatch": "松手 有人 有人"
             }
@@ -419,7 +420,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "哪有人？？",
+              "line": "哪有人？",
               "lineId": "ep3-s1-l31",
               "textToMatch": "哪有人"
             }
@@ -431,7 +432,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "我不是人啊？！",
+              "line": "我不是人啊？",
               "lineId": "ep3-s1-l32",
               "textToMatch": "我不是人啊"
             }
@@ -475,7 +476,7 @@
             },
             {
               "type": "line",
-              "line": "你们俩刚才干什么呢？？",
+              "line": "你们俩刚才干什么呢？",
               "lineId": "ep3-s1-l36",
               "textToMatch": "你们俩刚才干什么呢"
             },
@@ -503,7 +504,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "以后别瞎闹啊！就算我认识你们，这把刀不认识！！",
+              "line": "以后别瞎闹啊！就算我认识你们，这把刀不认识！",
               "lineId": "ep3-s1-l38",
               "textToMatch": "以后别瞎闹啊 就算我认识你们 这把刀不认识"
             },
@@ -519,7 +520,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "是是是！！",
+              "line": "是是是！",
               "lineId": "ep3-s1-l39",
               "textToMatch": "是是是"
             }
@@ -531,7 +532,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "不是——",
+              "line": "不是……",
               "lineId": "ep3-s1-l40",
               "textToMatch": "不是"
             }
@@ -543,9 +544,10 @@
           "performances": [
             {
               "type": "line",
-              "line": "啊？？！",
+              "line": "啊？",
               "lineId": "ep3-s1-l41",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -555,7 +557,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "这不是真的——",
+              "line": "这不是真的……",
               "lineId": "ep3-s1-l42",
               "textToMatch": "这不是真的"
             }
@@ -569,7 +571,8 @@
               "type": "line",
               "line": "啥呀？",
               "lineId": "ep3-s1-l43",
-              "textToMatch": "啥呀"
+              "textToMatch": "啥呀",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -603,7 +606,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "白马书院——",
+              "line": "白马书院……",
               "lineId": "ep3-s1-l46",
               "textToMatch": "白马书院"
             }
@@ -679,7 +682,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "不是吧，她才上小学诶！！",
+              "line": "不是吧，她才上小学诶！",
               "lineId": "ep3-s1-l52",
               "textToMatch": "不是吧 她才上小学诶"
             }
@@ -717,9 +720,10 @@
           "performances": [
             {
               "type": "line",
-              "line": "哇～～",
+              "line": "哇……",
               "lineId": "ep3-s2-l1",
-              "textToMatch": "哇～～"
+              "textToMatch": "哇",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -745,9 +749,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "哎呀～～你就活活笨死算啦！切！",
+              "line": "哎呀……你就活活笨死算啦！切！",
               "lineId": "ep3-s2-l3",
-              "textToMatch": "哎呀～～你就活活笨死算啦 切"
+              "textToMatch": "哎呀 你就活活笨死算啦 切"
             }
           ]
         },
@@ -833,7 +837,8 @@
               "type": "line",
               "line": "呵呵呵……",
               "lineId": "ep3-s2-l9",
-              "textToMatch": "呵呵呵"
+              "textToMatch": "呵呵呵",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -867,7 +872,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "小郭姐姐你别走……嫂子……这些东西——",
+              "line": "小郭姐姐你别走……嫂子……这些东西……",
               "lineId": "ep3-s2-l12",
               "textToMatch": "小郭姐姐你别走 嫂子 这些东西"
             }
@@ -939,7 +944,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "不会吧？！你们家不是挺有钱的吗？！",
+              "line": "不会吧？你们家不是挺有钱的吗？",
               "lineId": "ep3-s2-l18",
               "textToMatch": "不会吧 你们家不是挺有钱的吗"
             }
@@ -963,7 +968,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "那你还叫苦哇？！",
+              "line": "那你还叫苦哇？",
               "lineId": "ep3-s2-l20",
               "textToMatch": "那你还叫苦哇"
             }
@@ -1163,7 +1168,8 @@
               "type": "line",
               "line": "可不咋的。",
               "lineId": "ep3-s3-l6",
-              "textToMatch": "可不咋的"
+              "textToMatch": "可不咋的",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1175,7 +1181,8 @@
               "type": "line",
               "line": "就是嘛",
               "lineId": "ep3-s3-l7",
-              "textToMatch": "就是嘛"
+              "textToMatch": "就是嘛",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1187,7 +1194,8 @@
               "type": "line",
               "line": "——得送得送，再穷不能穷教育，再苦不能苦先生。得送。",
               "lineId": "ep3-s3-l8",
-              "textToMatch": "得送得送 再穷不能穷教育 再苦不能苦先生 得送"
+              "textToMatch": "得送得送 再穷不能穷教育 再苦不能苦先生 得送",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1199,7 +1207,8 @@
               "type": "line",
               "line": "知道就好——秀才过来点一下！",
               "lineId": "ep3-s3-l9",
-              "textToMatch": "知道就好 秀才过来点一下"
+              "textToMatch": "知道就好 秀才过来点一下",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1211,7 +1220,8 @@
               "type": "line",
               "line": "那个，文房四宝一套价值四百五十文。",
               "lineId": "ep3-s3-l10",
-              "textToMatch": "那个 文房四宝一套价值四百五十文"
+              "textToMatch": "那个 文房四宝一套价值四百五十文",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1223,7 +1233,8 @@
               "type": "line",
               "line": "对。",
               "lineId": "ep3-s3-l11",
-              "textToMatch": "对"
+              "textToMatch": "对",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1233,9 +1244,10 @@
           "performances": [
             {
               "type": "line",
-              "line": "文房四宝——",
+              "line": "文房四宝……",
               "lineId": "ep3-s3-l12",
-              "textToMatch": "文房四宝"
+              "textToMatch": "文房四宝",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1247,7 +1259,8 @@
               "type": "line",
               "line": "哎呀妈呀，有这闲钱给我置办两把新菜刀多好啊！",
               "lineId": "ep3-s3-l13",
-              "textToMatch": "哎呀妈呀 有这闲钱给我置办两把新菜刀多好啊"
+              "textToMatch": "哎呀妈呀 有这闲钱给我置办两把新菜刀多好啊",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1259,7 +1272,8 @@
               "type": "line",
               "line": "汉白玉镇纸一对价值七百二十文。",
               "lineId": "ep3-s3-l14",
-              "textToMatch": "汉白玉镇纸一对价值七百二十文"
+              "textToMatch": "汉白玉镇纸一对价值七百二十文",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1271,7 +1285,8 @@
               "type": "line",
               "line": "哇！",
               "lineId": "ep3-s3-l15",
-              "textToMatch": "哇"
+              "textToMatch": "哇",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1283,7 +1298,8 @@
               "type": "line",
               "line": "哎呀，有这闲钱给我置办两身行头多好啊！",
               "lineId": "ep3-s3-l16",
-              "textToMatch": "哎呀 有这闲钱给我置办两身行头多好啊"
+              "textToMatch": "哎呀 有这闲钱给我置办两身行头多好啊",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1295,7 +1311,8 @@
               "type": "line",
               "line": "紫檀木镇纸一对价值八百文整。",
               "lineId": "ep3-s3-l17",
-              "textToMatch": "紫檀木镇纸一对价值八百文整"
+              "textToMatch": "紫檀木镇纸一对价值八百文整",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1307,7 +1324,8 @@
               "type": "line",
               "line": "哎，等等等等，刚刚不是有镇纸了吗？",
               "lineId": "ep3-s3-l18",
-              "textToMatch": "哎 等等等等 刚刚不是有镇纸了吗"
+              "textToMatch": "哎 等等等等 刚刚不是有镇纸了吗",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1319,7 +1337,8 @@
               "type": "line",
               "line": "那个是汉白玉的，这个是紫檀木的。",
               "lineId": "ep3-s3-l19",
-              "textToMatch": "那个是汉白玉的 这个是紫檀木的"
+              "textToMatch": "那个是汉白玉的 这个是紫檀木的",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1331,7 +1350,8 @@
               "type": "line",
               "line": "哦，你怎么不想着买两个金的好了。",
               "lineId": "ep3-s3-l20",
-              "textToMatch": "哦 你怎么不想着买两个金的好了"
+              "textToMatch": "哦 你怎么不想着买两个金的好了",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1343,7 +1363,8 @@
               "type": "line",
               "line": "等我有了钱一定买！",
               "lineId": "ep3-s3-l21",
-              "textToMatch": "等我有了钱一定买"
+              "textToMatch": "等我有了钱一定买",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1355,7 +1376,8 @@
               "type": "line",
               "line": "切……",
               "lineId": "ep3-s3-l22",
-              "textToMatch": "切"
+              "textToMatch": "切",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -1365,7 +1387,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "哎呀～这么些个好东西，再归置归置，再添个丫环，小贝，你就能嫁人啦！哈哈——",
+              "line": "哎呀～这么些个好东西，再归置归置，再添个丫环，小贝，你就能嫁人啦！哈哈……",
               "lineId": "ep3-s3-l23",
               "textToMatch": "哎呀～这么些个好东西 再归置归置 再添个丫环 小贝 你就能嫁人啦 哈哈"
             }
@@ -1513,7 +1535,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "我当我当——我当还不行吗？！",
+              "line": "我当我当——我当还不行吗？",
               "lineId": "ep3-s3-l35",
               "textToMatch": "我当我当 我当还不行吗"
             },
@@ -1619,7 +1641,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "啊？！",
+              "line": "啊？",
               "lineId": "ep3-s4-l7",
               "textToMatch": "啊"
             }
@@ -1643,7 +1665,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "习惯？！你还真打算让我长干啊？！",
+              "line": "习惯？你还真打算让我长干啊？",
               "lineId": "ep3-s4-l9",
               "textToMatch": "习惯 你还真打算让我长干啊"
             }
@@ -1743,9 +1765,9 @@
             },
             {
               "type": "line",
-              "line": "我去热个身——准备给大小姐捏～肩～捶～腿～！",
+              "line": "我去热个身——准备给大小姐捏～肩～捶～腿！",
               "lineId": "ep3-s4-l17",
-              "textToMatch": "我去热个身 准备给大小姐捏～肩～捶～腿～"
+              "textToMatch": "我去热个身 准备给大小姐捏～肩～捶～腿"
             }
           ]
         },
@@ -1779,7 +1801,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "我给大小姐试吃午饭去——",
+              "line": "我给大小姐试吃午饭去……",
               "lineId": "ep3-s4-l20",
               "textToMatch": "我给大小姐试吃午饭去"
             }
@@ -2001,7 +2023,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "妈呀！小贝长大了？！",
+              "line": "妈呀！小贝长大了？",
               "lineId": "ep3-s5-l1",
               "textToMatch": "妈呀 小贝长大了"
             }
@@ -2025,7 +2047,7 @@
         },
         {
           "type": "dialog",
-          "speaker": "白展堂，郭芙蓉",
+          "speaker": "白展堂、郭芙蓉",
           "performances": [
             {
               "type": "line",
@@ -2053,7 +2075,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "子啊，这是谁呀？！",
+              "line": "子啊，这是谁呀？",
               "lineId": "ep3-s5-l5",
               "textToMatch": "子啊 这是谁呀"
             }
@@ -2149,7 +2171,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "你看我干啥呀？！",
+              "line": "你看我干啥呀？",
               "lineId": "ep3-s5-l13",
               "textToMatch": "你看我干啥呀"
             }
@@ -2245,7 +2267,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "哎～路是不算远，但是这一路上要经过多少的商家，多少的住户——",
+              "line": "哎～路是不算远，但是这一路上要经过多少的商家，多少的住户……",
               "lineId": "ep3-s5-l21",
               "textToMatch": "哎～路是不算远 但是这一路上要经过多少的商家 多少的住户"
             }
@@ -2343,7 +2365,8 @@
               "type": "line",
               "line": "喂！",
               "lineId": "ep3-s5-l29",
-              "textToMatch": "喂"
+              "textToMatch": "喂",
+              "unmatchedReason": "unsubtitled"
             },
             {
               "type": "speaker-action",
@@ -2377,7 +2400,8 @@
               "type": "line",
               "line": "嗯。",
               "lineId": "ep3-s5-l32",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -2489,9 +2513,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "哎呀～～",
+              "line": "哎呀……",
               "lineId": "ep3-s6-l6",
-              "textToMatch": "哎呀～～"
+              "textToMatch": "哎呀"
             }
           ]
         },
@@ -2613,7 +2637,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "两里多地，你能让孩子自己走吗？！",
+              "line": "两里多地，你能让孩子自己走吗？",
               "lineId": "ep3-s6-l16",
               "textToMatch": "两里多地 你能让孩子自己走吗"
             }
@@ -2823,7 +2847,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "我的鱼香肉丝呢？还等着钓鱼呐？！",
+              "line": "我的鱼香肉丝呢？还等着钓鱼呐？",
               "lineId": "ep3-s7-l5",
               "textToMatch": "我的鱼香肉丝呢 还等着钓鱼呐"
             }
@@ -2847,7 +2871,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "我的鱼香肉丝呢？还等着钓鱼呐？！",
+              "line": "我的鱼香肉丝呢？还等着钓鱼呐？",
               "lineId": "ep3-s7-l7",
               "textToMatch": "我的鱼香肉丝呢 还等着钓鱼呐"
             }
@@ -2883,7 +2907,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "上上上！！马上上！你快去催去啊！",
+              "line": "上上上！马上上！你快去催去啊！",
               "lineId": "ep3-s7-l10",
               "textToMatch": "上上上 马上上 你快去催去啊"
             }
@@ -2907,7 +2931,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "说什么呢？！吃着饭呢！",
+              "line": "说什么呢？吃着饭呢！",
               "lineId": "ep3-s7-l12",
               "textToMatch": "说什么呢 吃着饭呢"
             }
@@ -2943,7 +2967,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "不要再缝了！秀才——",
+              "line": "不要再缝了！秀才……",
               "lineId": "ep3-s7-l15",
               "textToMatch": "不要再缝了 秀才"
             }
@@ -3063,7 +3087,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "二头鸡，二个脑袋的鸡，鸡精——妖怪！！",
+              "line": "二头鸡，二个脑袋的鸡，鸡精——妖怪！",
               "lineId": "ep3-s7-l25",
               "textToMatch": "二头鸡 二个脑袋的鸡 鸡精 妖怪"
             }
@@ -3179,7 +3203,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "哎哟，不好意思，我们已经打烊了，送客——",
+              "line": "哎哟，不好意思，我们已经打烊了，送客……",
               "lineId": "ep3-s7-l34",
               "textToMatch": "哎哟 不好意思 我们已经打烊了 送客"
             }
@@ -3203,9 +3227,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "呀～～！",
+              "line": "呀！",
               "lineId": "ep3-s7-l36",
-              "textToMatch": "呀～～"
+              "textToMatch": "呀"
             }
           ]
         },
@@ -3215,7 +3239,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "什么人？！",
+              "line": "什么人？",
               "lineId": "ep3-s7-l37",
               "textToMatch": "什么人"
             }
@@ -3251,9 +3275,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "嗨～……哈哈，你们咋这样打扮呀？！哈哈哈哈！",
+              "line": "嗨……哈哈，你们咋这样打扮呀？哈哈哈哈！",
               "lineId": "ep3-s7-l40",
-              "textToMatch": "嗨～ 哈哈 你们咋这样打扮呀 哈哈哈哈"
+              "textToMatch": "嗨 哈哈 你们咋这样打扮呀 哈哈哈哈"
             }
           ]
         },
@@ -3501,7 +3525,7 @@
             },
             {
               "type": "line",
-              "line": "哎呀！让你等会再说嘛！！",
+              "line": "哎呀！让你等会再说嘛！",
               "lineId": "ep3-s7-l61",
               "textToMatch": "哎呀 让你等会再说嘛"
             }
@@ -3585,7 +3609,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "师父！——",
+              "line": "师父！",
               "lineId": "ep3-s7-l68",
               "textToMatch": "师父"
             }
@@ -3610,13 +3634,13 @@
           "description": "小贝冲进自己房间，佟白等人紧随其后"
         },
         {
-          "type": "action",
-          "description": "秀才的声音"
-        },
-        {
           "type": "dialog",
-          "speaker": "",
+          "speaker": "吕秀才",
           "performances": [
+            {
+              "type": "speaker-action",
+              "description": "画外音"
+            },
             {
               "type": "line",
               "line": "小姐……",
@@ -3655,7 +3679,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "小贝！你不要上学你就永远都不要上了！！",
+              "line": "小贝！你不要上学你就永远都不要上了！",
               "lineId": "ep3-s8-l4",
               "textToMatch": "小贝 你不要上学你就永远都不要上了"
             },
@@ -3681,7 +3705,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "你这么作对得起我吗，你？！！还有我这几个伙计，啊——！",
+              "line": "你这么作对得起我吗，你？还有我这几个伙计，啊！",
               "lineId": "ep3-s8-l6",
               "textToMatch": "你这么作对得起我吗 你 还有我这几个伙计 啊"
             },
@@ -3701,7 +3725,7 @@
             },
             {
               "type": "line",
-              "line": "在江湖上哪个不是有头有脸的啊？！",
+              "line": "在江湖上哪个不是有头有脸的啊？",
               "lineId": "ep3-s8-l8",
               "textToMatch": "在江湖上哪个不是有头有脸的啊"
             }
@@ -3787,7 +3811,7 @@
             },
             {
               "type": "line",
-              "line": "你这么做你对得起他们吗你？！",
+              "line": "你这么做你对得起他们吗你？",
               "lineId": "ep3-s8-l15",
               "textToMatch": "你这么做你对得起他们吗你"
             }
@@ -3811,7 +3835,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "啊？——",
+              "line": "啊？",
               "lineId": "ep3-s8-l17",
               "textToMatch": "啊"
             }
@@ -3999,9 +4023,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "你要真是为了她好，就应该把受松开让她自己飞啊！",
+              "line": "你要真是为了她好，就应该把手松开让她自己飞啊！",
               "lineId": "ep3-s8-l32",
-              "textToMatch": "你要真是为了她好 就应该把受松开让她自己飞啊"
+              "textToMatch": "你要真是为了她好 就应该把手松开让她自己飞啊"
             }
           ]
         },
@@ -4055,9 +4079,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "泪诶～～",
+              "line": "泪诶……",
               "lineId": "ep3-s8-l36",
-              "textToMatch": "泪诶～～"
+              "textToMatch": "泪诶"
             }
           ]
         },
@@ -4179,9 +4203,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "嘶～～",
+              "line": "嘶……",
               "lineId": "ep3-s8-l46",
-              "textToMatch": "嘶～～"
+              "textToMatch": "嘶"
             }
           ]
         }
@@ -4273,7 +4297,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "你是去读书去了，要这些乱七八糟的东西干啥？！",
+              "line": "你是去读书去了，要这些乱七八糟的东西干啥？",
               "lineId": "ep3-s9-l7",
               "textToMatch": "你是去读书去了 要这些乱七八糟的东西干啥"
             }
@@ -4473,9 +4497,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "嘶嘶～～",
+              "line": "嘶嘶……",
               "lineId": "ep3-s9-l22",
-              "textToMatch": "嘶嘶～～"
+              "textToMatch": "嘶嘶"
             }
           ]
         },
@@ -4485,9 +4509,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "按照店规～扣钱扣钱～～！",
+              "line": "按照店规～扣钱扣钱！",
               "lineId": "ep3-s9-l23",
-              "textToMatch": "按照店规～扣钱扣钱～～"
+              "textToMatch": "按照店规～扣钱扣钱"
             }
           ]
         }
@@ -4522,9 +4546,9 @@
             },
             {
               "type": "line",
-              "line": "大嘴，大嘴～！",
+              "line": "大嘴，大嘴！",
               "lineId": "ep3-s11-l1",
-              "textToMatch": "大嘴 大嘴～"
+              "textToMatch": "大嘴 大嘴"
             }
           ]
         },
@@ -4606,7 +4630,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "然后呢？？",
+              "line": "然后呢？",
               "lineId": "ep3-s11-l8",
               "textToMatch": "然后呢"
             }
@@ -4834,7 +4858,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "诶！你个臭厨子老挤兑我干啥？！",
+              "line": "诶！你个臭厨子老挤兑我干啥？",
               "lineId": "ep3-s11-l27",
               "textToMatch": "诶 你个臭厨子老挤兑我干啥"
             }
@@ -4846,7 +4870,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "你给我说什么？！你叫我什么？！",
+              "line": "你给我说什么？你叫我什么？",
               "lineId": "ep3-s11-l28",
               "textToMatch": "你给我说什么 你叫我什么"
             }
@@ -4862,7 +4886,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "你再说一遍！！",
+              "line": "你再说一遍！",
               "lineId": "ep3-s11-l29",
               "textToMatch": "你再说一遍"
             }
@@ -5124,7 +5148,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "赔？呸！你赔？！我能让你赔的倾家荡产！",
+              "line": "赔？呸！你赔？我能让你赔的倾家荡产！",
               "lineId": "ep3-s12-l3",
               "textToMatch": "赔 呸 你赔 我能让你赔的倾家荡产"
             }
@@ -5176,7 +5200,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "先生……你是不是给气糊涂了……？",
+              "line": "先生……你是不是给气糊涂了？",
               "lineId": "ep3-s12-l7",
               "textToMatch": "先生 你是不是给气糊涂了"
             }
@@ -5264,9 +5288,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "啊～～",
+              "line": "啊……",
               "lineId": "ep3-s12-l14",
-              "textToMatch": "啊～～"
+              "textToMatch": "啊"
             }
           ]
         },
@@ -5312,9 +5336,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "噢～～",
+              "line": "噢……",
               "lineId": "ep3-s12-l18",
-              "textToMatch": "噢～～"
+              "textToMatch": "噢"
             }
           ]
         },
@@ -5484,7 +5508,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "没有！呃……有，有……！来来来，吃饭吃饭！",
+              "line": "没有！呃……有，有！来来来，吃饭吃饭！",
               "lineId": "ep3-s12-l32",
               "textToMatch": "没有 呃 有 有 来来来 吃饭吃饭"
             }
@@ -5523,7 +5547,7 @@
             },
             {
               "type": "line",
-              "line": "喵——！",
+              "line": "喵！",
               "lineId": "ep3-s12-l35",
               "textToMatch": "喵"
             },
@@ -5723,7 +5747,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "凭什么说我猪狗不如？！凭什么说我没人性？凭什么凭什么？凭什么？！",
+              "line": "凭什么说我猪狗不如？凭什么说我没人性？凭什么凭什么？凭什么？",
               "lineId": "ep3-s13-l1",
               "textToMatch": "凭什么说我猪狗不如 凭什么说我没人性 凭什么凭什么 凭什么"
             }
@@ -5751,9 +5775,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "哎呀～！讨厌死了！大哥你还让不让人睡了？！",
+              "line": "哎呀！讨厌死了！大哥你还让不让人睡了？",
               "lineId": "ep3-s13-l3",
-              "textToMatch": "哎呀～ 讨厌死了 大哥你还让不让人睡了"
+              "textToMatch": "哎呀 讨厌死了 大哥你还让不让人睡了"
             }
           ]
         },
@@ -5763,7 +5787,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "你还有没有点人性了，你啊？！",
+              "line": "你还有没有点人性了，你啊？",
               "lineId": "ep3-s13-l4",
               "textToMatch": "你还有没有点人性了 你啊"
             }
@@ -5803,7 +5827,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "出来！我问你，读书人那么多，有几个能中举的？！",
+              "line": "出来！我问你，读书人那么多，有几个能中举的？",
               "lineId": "ep3-s13-l7",
               "textToMatch": "出来 我问你 读书人那么多 有几个能中举的"
             }
@@ -5947,7 +5971,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "请问小姐有什么现实意义啊？！",
+              "line": "请问小姐有什么现实意义啊？",
               "lineId": "ep3-s13-l19",
               "textToMatch": "请问小姐有什么现实意义啊"
             }
@@ -5959,7 +5983,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "那你想写啥呀？！",
+              "line": "那你想写啥呀？",
               "lineId": "ep3-s13-l20",
               "textToMatch": "那你想写啥呀"
             }
@@ -5971,7 +5995,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "对呀……我能写啥呢……我连写小说的本事都没有我活着干吗呀？！子啊，让我死了吧！",
+              "line": "对呀……我能写啥呢……我连写小说的本事都没有我活着干吗呀？子啊，让我死了吧！",
               "lineId": "ep3-s13-l21",
               "textToMatch": "对呀 我能写啥呢 我连写小说的本事都没有我活着干吗呀 子啊 让我死了吧"
             }
@@ -6479,7 +6503,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "哎，哎！——你把包还我！",
+              "line": "哎，哎！你把包还我！",
               "lineId": "ep3-s14-l12",
               "textToMatch": "哎 哎 你把包还我"
             }
@@ -6551,7 +6575,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "我说又跟你没关系，你管那么多事儿干吗？！",
+              "line": "我说又跟你没关系，你管那么多事儿干吗？",
               "lineId": "ep3-s14-l18",
               "textToMatch": "我说又跟你没关系 你管那么多事儿干吗"
             }
@@ -6563,9 +6587,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "哎呀～……",
+              "line": "哎呀……",
               "lineId": "ep3-s14-l19",
-              "textToMatch": "哎呀～"
+              "textToMatch": "哎呀"
             }
           ]
         },
@@ -6587,7 +6611,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "你还真把自己当莫子了呀？！",
+              "line": "你还真把自己当莫子了呀？",
               "lineId": "ep3-s14-l21",
               "textToMatch": "你还真把自己当莫子了呀"
             }
@@ -6861,7 +6885,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "敢问莫掌门——你们派除了你还有别人吗？！",
+              "line": "敢问莫掌门——你们派除了你还有别人吗？",
               "lineId": "ep3-s15-l10",
               "textToMatch": "敢问莫掌门 你们派除了你还有别人吗"
             }
@@ -6933,7 +6957,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "凭什么呀？！",
+              "line": "凭什么呀？",
               "lineId": "ep3-s15-l16",
               "textToMatch": "凭什么呀"
             }
@@ -6973,7 +6997,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "谁，谁？！我，我？？",
+              "line": "谁，谁？我，我？",
               "lineId": "ep3-s15-l19",
               "textToMatch": "谁 谁 我 我"
             }
@@ -6997,7 +7021,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "啊？！",
+              "line": "啊？",
               "lineId": "ep3-s15-l21",
               "textToMatch": "啊"
             }
@@ -7153,7 +7177,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "掌柜的你管不管啊？！这孩子这什么乱七八糟的这是？！",
+              "line": "掌柜的你管不管啊？这孩子这什么乱七八糟的这是？",
               "lineId": "ep3-s15-l34",
               "textToMatch": "掌柜的你管不管啊 这孩子这什么乱七八糟的这是"
             }
@@ -7279,7 +7303,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "你这也叫帮规啊，啊？！",
+              "line": "你这也叫帮规啊，啊？",
               "lineId": "ep3-s16-l1",
               "textToMatch": "你这也叫帮规啊 啊"
             }
@@ -7427,7 +7451,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "朱先生啊……哎哟，您这胡子怎么刮啦？！",
+              "line": "朱先生啊……哎哟，您这胡子怎么刮啦？",
               "lineId": "ep3-s16-l13",
               "textToMatch": "朱先生啊 哎哟 您这胡子怎么刮啦"
             }
@@ -7611,7 +7635,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "还有啊？！",
+              "line": "还有啊？",
               "lineId": "ep3-s16-l28",
               "textToMatch": "还有啊"
             }
@@ -8677,7 +8701,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "没？那你这是干啥呢，你？啊？！",
+              "line": "没？那你这是干啥呢，你？啊？",
               "lineId": "ep3-s19-l6",
               "textToMatch": "没 那你这是干啥呢 你 啊"
             }
@@ -8757,7 +8781,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "啊！！扎死我了！！！",
+              "line": "啊！扎死我了！",
               "lineId": "ep3-s19-l12",
               "textToMatch": "啊 扎死我了"
             }
@@ -9005,7 +9029,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "你知道啥叫江湖吗？！",
+              "line": "你知道啥叫江湖吗？",
               "lineId": "ep3-s19-l32",
               "textToMatch": "你知道啥叫江湖吗"
             }

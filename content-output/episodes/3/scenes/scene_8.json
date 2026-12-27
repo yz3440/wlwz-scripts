@@ -10,13 +10,13 @@
       "description": "小贝冲进自己房间，佟白等人紧随其后"
     },
     {
-      "type": "action",
-      "description": "秀才的声音"
-    },
-    {
       "type": "dialog",
-      "speaker": "",
+      "speaker": "吕秀才",
       "performances": [
+        {
+          "type": "speaker-action",
+          "description": "画外音"
+        },
         {
           "type": "line",
           "line": "小姐……"
@@ -49,7 +49,7 @@
       "performances": [
         {
           "type": "line",
-          "line": "小贝！你不要上学你就永远都不要上了！！"
+          "line": "小贝！你不要上学你就永远都不要上了！"
         },
         {
           "type": "speaker-action",
@@ -71,7 +71,7 @@
       "performances": [
         {
           "type": "line",
-          "line": "你这么作对得起我吗，你？！！还有我这几个伙计，啊——！"
+          "line": "你这么作对得起我吗，你？还有我这几个伙计，啊！"
         },
         {
           "type": "speaker-action",
@@ -87,7 +87,7 @@
         },
         {
           "type": "line",
-          "line": "在江湖上哪个不是有头有脸的啊？！"
+          "line": "在江湖上哪个不是有头有脸的啊？"
         }
       ]
     },
@@ -159,7 +159,7 @@
         },
         {
           "type": "line",
-          "line": "你这么做你对得起他们吗你？！"
+          "line": "你这么做你对得起他们吗你？"
         }
       ]
     },
@@ -179,7 +179,7 @@
       "performances": [
         {
           "type": "line",
-          "line": "啊？——"
+          "line": "啊？"
         }
       ]
     },
@@ -337,7 +337,7 @@
       "performances": [
         {
           "type": "line",
-          "line": "你要真是为了她好，就应该把受松开让她自己飞啊！"
+          "line": "你要真是为了她好，就应该把手松开让她自己飞啊！"
         }
       ]
     },
@@ -385,7 +385,7 @@
       "performances": [
         {
           "type": "line",
-          "line": "泪诶～～"
+          "line": "泪诶……"
         }
       ]
     },
@@ -489,7 +489,7 @@
       "performances": [
         {
           "type": "line",
-          "line": "嘶～～"
+          "line": "嘶……"
         }
       ]
     }
