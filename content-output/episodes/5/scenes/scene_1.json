@@ -594,12 +594,27 @@
         {
           "type": "line",
           "line": "这你就别管了，哎，你们都记住了啊，这个白玉汤可不是个善茬儿。"
+        }
+      ]
+    },
+    {
+      "type": "dialog",
+      "speaker": "众人",
+      "performances": [
+        {
+          "type": "speaker-action",
+          "description": "附和"
         },
         {
-          "type": "reaction",
-          "reactor": "众人",
-          "description": "众人附和：知道知道"
-        },
+          "type": "line",
+          "line": "知道，知道。"
+        }
+      ]
+    },
+    {
+      "type": "dialog",
+      "speaker": "邢育森",
+      "performances": [
         {
           "type": "line",
           "line": "你们不知道，白玉汤除了盗窃成瘾，而且还喜欢杀人。"

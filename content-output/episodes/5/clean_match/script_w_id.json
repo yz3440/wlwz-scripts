@@ -711,16 +711,33 @@
               "line": "这你就别管了，哎，你们都记住了啊，这个白玉汤可不是个善茬儿。",
               "lineId": "ep5-s1-l56",
               "textToMatch": "这你就别管了 哎 你们都记住了啊 这个白玉汤可不是个善茬儿"
-            },
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "众人",
+          "performances": [
             {
-              "type": "reaction",
-              "reactor": "众人",
-              "description": "众人附和：知道知道"
+              "type": "speaker-action",
+              "description": "附和"
             },
             {
               "type": "line",
-              "line": "你们不知道，白玉汤除了盗窃成瘾，而且还喜欢杀人。",
+              "line": "知道，知道。",
               "lineId": "ep5-s1-l57",
+              "textToMatch": "知道 知道"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "邢育森",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你们不知道，白玉汤除了盗窃成瘾，而且还喜欢杀人。",
+              "lineId": "ep5-s1-l58",
               "textToMatch": "你们不知道 白玉汤除了盗窃成瘾 而且还喜欢杀人"
             }
           ]
@@ -732,7 +749,7 @@
             {
               "type": "line",
               "line": "杀……杀人？",
-              "lineId": "ep5-s1-l58",
+              "lineId": "ep5-s1-l59",
               "textToMatch": "杀 杀人"
             }
           ]
@@ -744,7 +761,7 @@
             {
               "type": "line",
               "line": "他每次杀人之前，都给对方留下个字条，今晚我要取你首级。",
-              "lineId": "ep5-s1-l59",
+              "lineId": "ep5-s1-l60",
               "textToMatch": "他每次杀人之前 都给对方留下个字条 今晚我要取你首级"
             }
           ]
@@ -760,7 +777,7 @@
             {
               "type": "line",
               "line": "不可能，盗亦有道，他绝不可能杀人。",
-              "lineId": "ep5-s1-l60",
+              "lineId": "ep5-s1-l61",
               "textToMatch": "不可能 盗亦有道 他绝不可能杀人"
             }
           ]
@@ -776,7 +793,7 @@
             {
               "type": "line",
               "line": "人家是盗圣啊，盗啊！",
-              "lineId": "ep5-s1-l61",
+              "lineId": "ep5-s1-l62",
               "textToMatch": "人家是盗圣啊 盗啊"
             }
           ]
@@ -788,7 +805,7 @@
             {
               "type": "line",
               "line": "你分析的也有道理。不跟你们罗嗦了，我们到下一家认人去。",
-              "lineId": "ep5-s1-l62",
+              "lineId": "ep5-s1-l63",
               "textToMatch": "你分析的也有道理 不跟你们罗嗦了 我们到下一家认人去"
             }
           ]
@@ -804,7 +821,7 @@
             {
               "type": "line",
               "line": "等等，你的裤子够肥的啊。",
-              "lineId": "ep5-s1-l63",
+              "lineId": "ep5-s1-l64",
               "textToMatch": "等等 你的裤子够肥的啊"
             }
           ]
@@ -816,7 +833,7 @@
             {
               "type": "line",
               "line": "废话，走。",
-              "lineId": "ep5-s1-l64",
+              "lineId": "ep5-s1-l65",
               "textToMatch": "废话 走"
             }
           ]
@@ -828,7 +845,7 @@
             {
               "type": "line",
               "line": "我看看去啊，哎老邢。",
-              "lineId": "ep5-s1-l65",
+              "lineId": "ep5-s1-l66",
               "textToMatch": "我看看去啊 哎老邢"
             }
           ]
@@ -844,7 +861,7 @@
             {
               "type": "line",
               "line": "客官打尖还是住店啊？",
-              "lineId": "ep5-s1-l66",
+              "lineId": "ep5-s1-l67",
               "textToMatch": "客官打尖还是住店啊"
             }
           ]
@@ -856,7 +873,7 @@
             {
               "type": "line",
               "line": "大姐，我想讨口水喝就走。",
-              "lineId": "ep5-s1-l67",
+              "lineId": "ep5-s1-l68",
               "textToMatch": "大姐 我想讨口水喝就走"
             }
           ]
@@ -868,7 +885,7 @@
             {
               "type": "line",
               "line": "没有没有，出去没水。",
-              "lineId": "ep5-s1-l68",
+              "lineId": "ep5-s1-l69",
               "textToMatch": "没有没有 出去没水"
             }
           ]
@@ -880,7 +897,7 @@
             {
               "type": "line",
               "line": "展堂，喝口水怕啥的，小气劲的，小郭去倒一口水来啊，不要放茶叶啊，",
-              "lineId": "ep5-s1-l69",
+              "lineId": "ep5-s1-l70",
               "textToMatch": "展堂 喝口水怕啥的 小气劲的 小郭去倒一口水来啊 不要放茶叶啊"
             },
             {
@@ -890,7 +907,7 @@
             {
               "type": "line",
               "line": "客官坐。",
-              "lineId": "ep5-s1-l70",
+              "lineId": "ep5-s1-l71",
               "textToMatch": "客官坐"
             }
           ]
@@ -902,7 +919,7 @@
             {
               "type": "line",
               "line": "谢谢啊。展大哥，喝口水都舍不得，那么抠。",
-              "lineId": "ep5-s1-l71",
+              "lineId": "ep5-s1-l72",
               "textToMatch": "谢谢啊 展大哥 喝口水都舍不得 那么抠"
             }
           ]
@@ -914,7 +931,7 @@
             {
               "type": "line",
               "line": "谁告诉你我姓展的。我姓白，叫白玉……",
-              "lineId": "ep5-s1-l72",
+              "lineId": "ep5-s1-l73",
               "textToMatch": "谁告诉你我姓展的 我姓白 叫白玉"
             }
           ]
@@ -926,7 +943,7 @@
             {
               "type": "line",
               "line": "白玉什么？",
-              "lineId": "ep5-s1-l73",
+              "lineId": "ep5-s1-l74",
               "textToMatch": "白玉什么"
             }
           ]
@@ -938,7 +955,7 @@
             {
               "type": "line",
               "line": "白玉展堂。",
-              "lineId": "ep5-s1-l74",
+              "lineId": "ep5-s1-l75",
               "textToMatch": "白玉展堂"
             }
           ]
@@ -954,7 +971,7 @@
             {
               "type": "line",
               "line": "水来了水来了。",
-              "lineId": "ep5-s1-l75",
+              "lineId": "ep5-s1-l76",
               "textToMatch": "水来了水来了"
             }
           ]
@@ -970,7 +987,7 @@
             {
               "type": "line",
               "line": "摔坏了你赔啊。",
-              "lineId": "ep5-s1-l76",
+              "lineId": "ep5-s1-l77",
               "textToMatch": "摔坏了你赔啊"
             }
           ]
@@ -986,7 +1003,7 @@
             {
               "type": "line",
               "line": "掌柜的，我要住店。",
-              "lineId": "ep5-s1-l77",
+              "lineId": "ep5-s1-l78",
               "textToMatch": "掌柜的 我要住店"
             }
           ]
@@ -998,7 +1015,7 @@
             {
               "type": "line",
               "line": "展堂，带客官上楼。",
-              "lineId": "ep5-s1-l78",
+              "lineId": "ep5-s1-l79",
               "textToMatch": "展堂 带客官上楼"
             }
           ]
@@ -1010,7 +1027,7 @@
             {
               "type": "line",
               "line": "好，楼上请。",
-              "lineId": "ep5-s1-l79",
+              "lineId": "ep5-s1-l80",
               "textToMatch": "好 楼上请"
             }
           ]
@@ -1026,7 +1043,7 @@
             {
               "type": "line",
               "line": "来姑娘请进，哎呀，我帮你收拾收拾屋子啊。你看这屋子脏的，来，我把被子给你叠了。",
-              "lineId": "ep5-s1-l80",
+              "lineId": "ep5-s1-l81",
               "textToMatch": "来姑娘请进 哎呀 我帮你收拾收拾屋子啊 你看这屋子脏的 来 我把被子给你叠了"
             }
           ]
@@ -1042,7 +1059,7 @@
             {
               "type": "line",
               "line": "我帮你把被铺是啊。",
-              "lineId": "ep5-s1-l81",
+              "lineId": "ep5-s1-l82",
               "textToMatch": "我帮你把被铺是啊"
             }
           ]
@@ -1058,7 +1075,7 @@
             {
               "type": "line",
               "line": "干嘛你？",
-              "lineId": "ep5-s1-l82",
+              "lineId": "ep5-s1-l83",
               "textToMatch": "干嘛你"
             }
           ]
@@ -1070,7 +1087,7 @@
             {
               "type": "line",
               "line": "真是踏破铁鞋无觅处，得来全不费功夫，坐这儿慢慢摆。白玉汤，我找你好久啦。",
-              "lineId": "ep5-s1-l83",
+              "lineId": "ep5-s1-l84",
               "textToMatch": "真是踏破铁鞋无觅处 得来全不费功夫 坐这儿慢慢摆 白玉汤 我找你好久啦"
             }
           ]
@@ -1082,7 +1099,7 @@
             {
               "type": "line",
               "line": "谁是白玉汤啊？凭什么说我是白玉汤啊？",
-              "lineId": "ep5-s1-l84",
+              "lineId": "ep5-s1-l85",
               "textToMatch": "谁是白玉汤啊 凭什么说我是白玉汤啊"
             }
           ]
@@ -1094,7 +1111,7 @@
             {
               "type": "line",
               "line": "就凭你刚才那身轻功。",
-              "lineId": "ep5-s1-l85",
+              "lineId": "ep5-s1-l86",
               "textToMatch": "就凭你刚才那身轻功"
             }
           ]
@@ -1106,7 +1123,7 @@
             {
               "type": "line",
               "line": "我哪有什么轻功啊我。",
-              "lineId": "ep5-s1-l86",
+              "lineId": "ep5-s1-l87",
               "textToMatch": "我哪有什么轻功啊我"
             }
           ]
@@ -1118,7 +1135,7 @@
             {
               "type": "line",
               "line": "你刚才扶那个人的时候，我看得清清楚楚的，你骗不到我，我跟你说。",
-              "lineId": "ep5-s1-l87",
+              "lineId": "ep5-s1-l88",
               "textToMatch": "你刚才扶那个人的时候 我看得清清楚楚的 你骗不到我 我跟你说"
             }
           ]
@@ -1130,7 +1147,7 @@
             {
               "type": "line",
               "line": "那也不能证明我就是白玉汤啊！",
-              "lineId": "ep5-s1-l88",
+              "lineId": "ep5-s1-l89",
               "textToMatch": "那也不能证明我就是白玉汤啊"
             }
           ]
@@ -1142,7 +1159,7 @@
             {
               "type": "line",
               "line": "你等一下——",
-              "lineId": "ep5-s1-l89",
+              "lineId": "ep5-s1-l90",
               "textToMatch": "你等一下"
             }
           ]
@@ -1158,7 +1175,7 @@
             {
               "type": "line",
               "line": "妈呀，妈呀。",
-              "lineId": "ep5-s1-l90",
+              "lineId": "ep5-s1-l91",
               "textToMatch": "妈呀 妈呀"
             }
           ]
@@ -1174,7 +1191,7 @@
             {
               "type": "line",
               "line": "反正你就是白玉汤，你逃不脱。",
-              "lineId": "ep5-s1-l91",
+              "lineId": "ep5-s1-l92",
               "textToMatch": "反正你就是白玉汤 你逃不脱"
             }
           ]
@@ -1186,7 +1203,7 @@
             {
               "type": "line",
               "line": "好，我认了。我就是白玉汤，你打算把我怎么处置吧。",
-              "lineId": "ep5-s1-l92",
+              "lineId": "ep5-s1-l93",
               "textToMatch": "好 我认了 我就是白玉汤 你打算把我怎么处置吧"
             }
           ]
@@ -1198,7 +1215,7 @@
             {
               "type": "line",
               "line": "你等一下啊，",
-              "lineId": "ep5-s1-l93",
+              "lineId": "ep5-s1-l94",
               "textToMatch": "你等一下啊"
             },
             {
@@ -1214,7 +1231,7 @@
             {
               "type": "line",
               "line": "四十七页，将贼擒获以后，应尽快送到附近衙门。",
-              "lineId": "ep5-s1-l94",
+              "lineId": "ep5-s1-l95",
               "textToMatch": "四十七页 将贼擒获以后 应尽快送到附近衙门"
             }
           ]
@@ -1226,7 +1243,7 @@
             {
               "type": "line",
               "line": "哎？你看过这本书了啊。",
-              "lineId": "ep5-s1-l95",
+              "lineId": "ep5-s1-l96",
               "textToMatch": "哎 你看过这本书了啊"
             }
           ]
@@ -1238,7 +1255,7 @@
             {
               "type": "line",
               "line": "废话！这本《缉盗指南》是我写的。",
-              "lineId": "ep5-s1-l96",
+              "lineId": "ep5-s1-l97",
               "textToMatch": "废话 这本《缉盗指南》是我写的"
             }
           ]
@@ -1581,9 +1598,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "恩。",
+              "line": "嗯。",
               "lineId": "ep5-s3-l16",
-              "textToMatch": "恩"
+              "textToMatch": "嗯"
             }
           ]
         },
@@ -2076,9 +2093,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "后来他追到你了没？",
+              "line": "后来她追到你了没？",
               "lineId": "ep5-s5-l3",
-              "textToMatch": "后来他追到你了没"
+              "textToMatch": "后来她追到你了没"
             }
           ]
         },
@@ -3675,9 +3692,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "恩，祝我好运吧。拜拜！",
+              "line": "嗯，祝我好运吧。拜拜！",
               "lineId": "ep5-s10-l25",
-              "textToMatch": "恩 祝我好运吧 拜拜"
+              "textToMatch": "嗯 祝我好运吧 拜拜"
             }
           ]
         }
@@ -3709,9 +3726,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "恩，你还有什么话要说吗？",
+              "line": "嗯，你还有什么话要说吗？",
               "lineId": "ep5-s11-l2",
-              "textToMatch": "恩 你还有什么话要说吗"
+              "textToMatch": "嗯 你还有什么话要说吗"
             }
           ]
         },
@@ -4738,9 +4755,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "呵呵，不好客气。白大哥，你不要因为别人对你的看法，就自暴自弃，你就是你不是别人。",
+              "line": "呵呵，不要客气。白大哥，你不要因为别人对你的看法，就自暴自弃，你就是你不是别人。",
               "lineId": "ep5-s15-l13",
-              "textToMatch": "呵呵 不好客气 白大哥 你不要因为别人对你的看法 就自暴自弃 你就是你不是别人"
+              "textToMatch": "呵呵 不要客气 白大哥 你不要因为别人对你的看法 就自暴自弃 你就是你不是别人"
             }
           ]
         },
@@ -5166,11 +5183,22 @@
               "line": "我把丑话说在前头啊，我们是盗亦有道，你不招我，我也不招你，你要敢招我，我这一掌拍下去，直接拍脑门。明白了吗？",
               "lineId": "ep5-s16-l21",
               "textToMatch": "我把丑话说在前头啊 我们是盗亦有道 你不招我 我也不招你 你要敢招我 我这一掌拍下去 直接拍脑门 明白了吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才、李大嘴",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "点头"
             },
             {
-              "type": "reaction",
-              "reactor": "吕秀才,李大嘴",
-              "description": "二人点头，连说明白"
+              "type": "line",
+              "line": "明白，明白。",
+              "lineId": "ep5-s16-l22",
+              "textToMatch": "明白 明白"
             }
           ]
         },
@@ -5181,7 +5209,7 @@
             {
               "type": "line",
               "line": "你们还要点儿啥，尽管说啊，别客气啊。",
-              "lineId": "ep5-s16-l22",
+              "lineId": "ep5-s16-l23",
               "textToMatch": "你们还要点儿啥 尽管说啊 别客气啊"
             }
           ]
@@ -5193,7 +5221,7 @@
             {
               "type": "line",
               "line": "他们俩就交给你了。我回去准备一下，天黑以后就动手。",
-              "lineId": "ep5-s16-l23",
+              "lineId": "ep5-s16-l24",
               "textToMatch": "他们俩就交给你了 我回去准备一下 天黑以后就动手"
             }
           ]
@@ -5205,7 +5233,7 @@
             {
               "type": "line",
               "line": "放心吧。",
-              "lineId": "ep5-s16-l24",
+              "lineId": "ep5-s16-l25",
               "textToMatch": "放心吧"
             }
           ]
@@ -5504,9 +5532,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "还不快去！刑捕头。那这次这个案子，你怎么查呀？",
+              "line": "还不快去！邢捕头。那这次这个案子，你怎么查呀？",
               "lineId": "ep5-s17-l22",
-              "textToMatch": "还不快去 刑捕头 那这次这个案子 你怎么查呀"
+              "textToMatch": "还不快去 邢捕头 那这次这个案子 你怎么查呀"
             }
           ]
         },
@@ -6931,20 +6959,14 @@
           "speaker": "郭芙蓉",
           "performances": [
             {
-              "type": "line",
-              "line": "好好，",
-              "lineId": "ep5-s21-l20",
-              "textToMatch": "好好"
-            },
-            {
               "type": "speaker-action",
               "description": "激动状，接过钱包"
             },
             {
               "type": "line",
-              "line": "谢谢。",
-              "lineId": "ep5-s21-l21",
-              "textToMatch": "谢谢"
+              "line": "好好，谢谢。",
+              "lineId": "ep5-s21-l20",
+              "textToMatch": "好好 谢谢"
             },
             {
               "type": "speaker-action",
@@ -6953,7 +6975,7 @@
             {
               "type": "line",
               "line": "原来是你。",
-              "lineId": "ep5-s21-l22",
+              "lineId": "ep5-s21-l21",
               "textToMatch": "原来是你"
             }
           ]
@@ -6965,7 +6987,7 @@
             {
               "type": "line",
               "line": "什么是我呀？我怎么了？",
-              "lineId": "ep5-s21-l23",
+              "lineId": "ep5-s21-l22",
               "textToMatch": "什么是我呀 我怎么了"
             }
           ]
@@ -6977,7 +6999,7 @@
             {
               "type": "line",
               "line": "你这个杀千刀的老贼！",
-              "lineId": "ep5-s21-l24",
+              "lineId": "ep5-s21-l23",
               "textToMatch": "你这个杀千刀的老贼"
             }
           ]
@@ -6989,7 +7011,7 @@
             {
               "type": "line",
               "line": "别别别，怎么回事儿你？",
-              "lineId": "ep5-s21-l25",
+              "lineId": "ep5-s21-l24",
               "textToMatch": "别别别 怎么回事儿你"
             }
           ]
@@ -7001,7 +7023,7 @@
             {
               "type": "line",
               "line": "我杀了你，白展堂。",
-              "lineId": "ep5-s21-l26",
+              "lineId": "ep5-s21-l25",
               "textToMatch": "我杀了你 白展堂"
             }
           ]
@@ -7013,7 +7035,7 @@
             {
               "type": "line",
               "line": "怎么回事儿？",
-              "lineId": "ep5-s21-l27",
+              "lineId": "ep5-s21-l26",
               "textToMatch": "怎么回事儿"
             }
           ]
@@ -7025,7 +7047,7 @@
             {
               "type": "line",
               "line": "这是我的钱包。你给我站住，别跑。",
-              "lineId": "ep5-s21-l28",
+              "lineId": "ep5-s21-l27",
               "textToMatch": "这是我的钱包 你给我站住 别跑"
             }
           ]

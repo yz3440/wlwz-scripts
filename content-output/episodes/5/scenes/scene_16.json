@@ -217,11 +217,20 @@
         {
           "type": "line",
           "line": "我把丑话说在前头啊，我们是盗亦有道，你不招我，我也不招你，你要敢招我，我这一掌拍下去，直接拍脑门。明白了吗？"
+        }
+      ]
+    },
+    {
+      "type": "dialog",
+      "speaker": "吕秀才、李大嘴",
+      "performances": [
+        {
+          "type": "speaker-action",
+          "description": "点头"
         },
         {
-          "type": "reaction",
-          "reactor": "吕秀才,李大嘴",
-          "description": "二人点头，连说明白"
+          "type": "line",
+          "line": "明白，明白。"
         }
       ]
     },

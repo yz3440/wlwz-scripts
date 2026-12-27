@@ -599,12 +599,27 @@
             {
               "type": "line",
               "line": "这你就别管了，哎，你们都记住了啊，这个白玉汤可不是个善茬儿。"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "众人",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "附和"
             },
             {
-              "type": "reaction",
-              "reactor": "众人",
-              "description": "众人附和：知道知道"
-            },
+              "type": "line",
+              "line": "知道，知道。"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "邢育森",
+          "performances": [
             {
               "type": "line",
               "line": "你们不知道，白玉汤除了盗窃成瘾，而且还喜欢杀人。"
@@ -1339,7 +1354,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "恩。"
+              "line": "嗯。"
             }
           ]
         },
@@ -1756,7 +1771,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "后来他追到你了没？"
+              "line": "后来她追到你了没？"
             }
           ]
         },
@@ -3117,7 +3132,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "恩，祝我好运吧。拜拜！"
+              "line": "嗯，祝我好运吧。拜拜！"
             }
           ]
         }
@@ -3147,7 +3162,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "恩，你还有什么话要说吗？"
+              "line": "嗯，你还有什么话要说吗？"
             }
           ]
         },
@@ -4015,7 +4030,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "呵呵，不好客气。白大哥，你不要因为别人对你的看法，就自暴自弃，你就是你不是别人。"
+              "line": "呵呵，不要客气。白大哥，你不要因为别人对你的看法，就自暴自弃，你就是你不是别人。"
             }
           ]
         },
@@ -4373,11 +4388,20 @@
             {
               "type": "line",
               "line": "我把丑话说在前头啊，我们是盗亦有道，你不招我，我也不招你，你要敢招我，我这一掌拍下去，直接拍脑门。明白了吗？"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才、李大嘴",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "点头"
             },
             {
-              "type": "reaction",
-              "reactor": "吕秀才,李大嘴",
-              "description": "二人点头，连说明白"
+              "type": "line",
+              "line": "明白，明白。"
             }
           ]
         },
@@ -4663,7 +4687,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "还不快去！刑捕头。那这次这个案子，你怎么查呀？"
+              "line": "还不快去！邢捕头。那这次这个案子，你怎么查呀？"
             }
           ]
         },
@@ -5864,16 +5888,12 @@
           "speaker": "郭芙蓉",
           "performances": [
             {
-              "type": "line",
-              "line": "好好，"
-            },
-            {
               "type": "speaker-action",
               "description": "激动状，接过钱包"
             },
             {
               "type": "line",
-              "line": "谢谢。"
+              "line": "好好，谢谢。"
             },
             {
               "type": "speaker-action",
