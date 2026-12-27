@@ -6579,7 +6579,8 @@
               "type": "line",
               "line": "蒸……",
               "lineId": "ep1-s32-l29",
-              "textToMatch": "蒸"
+              "textToMatch": "蒸",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -6702,7 +6703,8 @@
               "type": "line",
               "line": "哎，现在什么时辰了？",
               "lineId": "ep1-s33-l2",
-              "textToMatch": "哎 现在什么时辰了"
+              "textToMatch": "哎 现在什么时辰了",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -6714,7 +6716,8 @@
               "type": "line",
               "line": "再等一会就吃饭了。",
               "lineId": "ep1-s33-l3",
-              "textToMatch": "再等一会就吃饭了"
+              "textToMatch": "再等一会就吃饭了",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -6726,7 +6729,8 @@
               "type": "line",
               "line": "这么早",
               "lineId": "ep1-s33-l4",
-              "textToMatch": "这么早"
+              "textToMatch": "这么早",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -6738,7 +6742,8 @@
               "type": "line",
               "line": "午饭！",
               "lineId": "ep1-s33-l5",
-              "textToMatch": "午饭"
+              "textToMatch": "午饭",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -6750,7 +6755,8 @@
               "type": "line",
               "line": "我在家一般都是下午起。",
               "lineId": "ep1-s33-l6",
-              "textToMatch": "我在家一般都是下午起"
+              "textToMatch": "我在家一般都是下午起",
+              "unmatchedReason": "dvd_cut"
             },
             {
               "type": "speaker-action",
@@ -6865,7 +6871,8 @@
               "type": "line",
               "line": "哈哈哈……",
               "lineId": "ep1-s33-l15",
-              "textToMatch": "哈哈哈"
+              "textToMatch": "哈哈哈",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -7055,7 +7062,8 @@
               "type": "line",
               "line": "呵呵呵呵……",
               "lineId": "ep1-s33-l29",
-              "textToMatch": "呵呵呵呵"
+              "textToMatch": "呵呵呵呵",
+              "unmatchedReason": "unsubtitled"
             },
             {
               "type": "reaction",
@@ -7312,7 +7320,8 @@
               "type": "line",
               "line": "本来也没有多少——那就更加不能容忍了！",
               "lineId": "ep1-s34-l18",
-              "textToMatch": "本来也没有多少 那就更加不能容忍了"
+              "textToMatch": "本来也没有多少 那就更加不能容忍了",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -7324,7 +7333,8 @@
               "type": "line",
               "line": "对呀！",
               "lineId": "ep1-s34-l19",
-              "textToMatch": "对呀"
+              "textToMatch": "对呀",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -7489,7 +7499,7 @@
         },
         {
           "type": "dialog",
-          "speaker": "李大嘴",
+          "speaker": "吕秀才",
           "performances": [
             {
               "type": "line",
