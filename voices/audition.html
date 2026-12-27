@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>同福客栈 · 配音试听</title>
+<style>
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at 40% 0%,#243557,#090e20 70%);color:#fef6e8;margin:0;min-height:100svh;display:grid;place-items:center;font:16px/1.5 system-ui,sans-serif}
+main{width:min(94vw,800px);padding:24px 0}
+header,.controls,.title,footer{display:flex;gap:12px;align-items:center;justify-content:space-between}
+h1{font:700 clamp(24px,4vw,32px) serif;letter-spacing:.09em;margin:5px 0 14px}
+h1 b{padding:.1em .23em;background:#8c2e25;border:1px solid #ffd582;font:normal .64em serif;vertical-align:middle}
+small,time,footer{font:13px/1.5 ui-monospace,monospace;color:#b4cce3}
+#room{border:2px solid #efc982;padding:clamp(14px,3.4vw,28px);background:linear-gradient(125deg,#253b6b,#0e1737);box-shadow:inset 0 0 0 3px #0f142f,inset 0 0 0 4px #697896,5px 6px #070b19}
+button,a{font:inherit;color:inherit;cursor:pointer}
+button{background:#111e3c;border:1px solid #556996;padding:.5em .7em}
+button:hover,button:focus-visible,a:hover{border-color:#ffdc89;color:#ffdc89}
+button[aria-pressed=true]{background:#334770;border-color:#ffcf71;color:#ffe9ad;box-shadow:inset 0 -3px #ffce71}
+#tracks,#cast{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#tracks button{text-align:left;line-height:1.3}
+#tracks strong{display:block;font:700 25px monospace;margin:0 0 6px;color:#f5cb77}
+#tracks small{display:block;margin-top:4px}
+.title{margin:18px 0 3px;color:#ffde99}
+#quote{font-size:clamp(18px,3vw,24px);min-height:3em;text-shadow:2px 2px #070b19;margin:4px 0 8px}
+.controls{margin:10px 0}
+#play{background:#f6cf7d;color:#16192a;font-weight:bold;min-width:88px}
+input{flex:1;min-width:0;accent-color:#ffcd71;cursor:pointer}
+#cast button{padding:6px 0}
+#cast button.current{color:#ffdb83;background:#293d64}
+footer{margin:14px 0 0}
+a{color:#ffe4aa}
+p{margin:10px 0;color:#cedeee;font-size:14px}
+@media(max-width:590px){#tracks{grid-template-columns:1fr 1fr}#tracks strong{display:inline;font-size:19px;margin-right:9px}#tracks small{margin:1px 0}header small{display:none}.controls{gap:6px}footer{flex-wrap:wrap}#play{min-width:66px}.title{font-size:14px}time{font-size:11px}}
+</style>
+<main>
+<header><h1><b>同福</b> 配音试听</h1><small>PS1 / SPU ADPCM　·　MONO</small></header>
+<section id="room">
+<div id="tracks" aria-label="音质"></div>
+<div class="title"><span id="speaker"></span><span id="tone"></span></div>
+<div id="quote"></div>
+<div class="controls">
+<button id="play" disabled>载入中</button>
+<input type="range" id="seek" aria-label="进度" min="0" step=".001" value="0">
+<time></time>
+</div>
+<div id="cast" aria-label="跳至台词"></div>
+<footer><button id="loop" aria-pressed="false">循环本句</button><a id="download">下载 WAV</a></footer>
+</section>
+<p>点选音质开始试听。播放中按 0 / A / B / C 切换，空格暂停。点击角色可重听该句。</p>
+<small>All four use the same synthesized takes. Switch mid-line or loop one voice. 0 is the clean reference.</small>
+</main>
+<script>
+const {tracks,lines} = /*AUDITION*/null
+const $ = s => document.querySelector(s)
+const ctx = new AudioContext()
+const end = lines.at(-1).end
+const seek = $('#seek')
+seek.max = end
+let offset = 0, began = 0, playing = false, loop = false, speaker = 0
+let sources = [], ready = false
+const gains = tracks.map((t,i) => {
+  const gain = ctx.createGain()
+  gain.gain.value = i===0 ? 1 : 0
+  gain.connect(ctx.destination)
+  return gain
+})
+let buffers
+function position(){
+  if (!playing) return offset
+  const t = offset + Math.max(0,ctx.currentTime - began)
+  if (!loop) return Math.min(end,t)
+  const row = lines[speaker]
+  return row.start + (t-row.start) % (row.end-row.start)
+}
+function stop(){
+  offset = position()
+  playing = false
+  for (const s of sources) s.stop()
+  sources = []
+}
+function play(t){
+  if(!ready) return
+  ctx.resume()
+  stop()
+  offset = t >= end ? 0 : t
+  speaker = lines.findIndex(l=>offset < l.end)
+  began = ctx.currentTime + 0.012
+  sources = buffers.map((buf,i)=>{
+    const s = ctx.createBufferSource()
+    s.buffer = buf
+    s.connect(gains[i])
+    s.loop = loop
+    s.loopStart = lines[speaker].start
+    s.loopEnd = lines[speaker].end
+    s.start(began,offset)
+    return s
+  })
+  playing = true
+}
+function choose(i){
+  const t = ctx.currentTime
+  gains.forEach((g,j)=>{
+    g.gain.cancelScheduledValues(t)
+    g.gain.setValueAtTime(g.gain.value,t)
+    g.gain.linearRampToValueAtTime(i===j ? 1 : 0,t+0.014)
+    $('#tracks').children[j].ariaPressed = String(i===j)
+  })
+  $('#tone').textContent = tracks[i].color
+  $('#download').href = 'data:audio/wav;base64,'+tracks[i].audio
+  $('#download').download = tracks[i].file
+  if(!playing) play(offset)
+}
+function draw(){
+  const t = position()
+  if (playing && t>=end) stop()
+  if (!loop && t<end) speaker=lines.findIndex(l=>t < l.end)
+  const row = lines[speaker]
+  if ($('#quote').textContent !== row.text){
+    $('#speaker').textContent = row.speaker+' · 第'+row.id[2]+'回'
+    $('#quote').textContent = row.text
+    Array.from($('#cast').children).forEach((b,i)=>b.classList.toggle('current',i===speaker))
+  }
+  seek.value = t
+  $('time').textContent = t.toFixed(1)+' / '+end.toFixed(1)+'s'
+  if (ready) $('#play').textContent = playing ? '暂停' : '播放'
+  requestAnimationFrame(draw)
+}
+tracks.forEach((p,i)=>{
+  const b = document.createElement('button')
+  b.innerHTML = '<strong>'+p.key+'</strong>'+p.label+'<small>'+p.hz.toLocaleString('en-US')+' Hz</small>'
+  b.onclick = ()=>choose(i)
+  $('#tracks').append(b)
+})
+lines.forEach(l=>{
+  const b = document.createElement('button')
+  b.textContent=l.speaker
+  b.onclick=()=>play(l.start)
+  $('#cast').append(b)
+})
+$('#loop').onclick=()=>{
+  const at = position()
+  loop=!loop
+  $('#loop').ariaPressed=String(loop)
+  if(loop) play(lines[speaker].start)
+  else if (playing) play(at)
+}
+$('#play').onclick=()=>playing ? stop() : play(offset)
+seek.oninput=()=>play(Number(seek.value))
+document.onkeydown=e=>{
+  if(e.altKey || e.metaKey || e.ctrlKey || e.repeat) return
+  const i=tracks.findIndex(p=>p.key===e.key.toUpperCase())
+  if(i>=0) choose(i)
+  if(e.code==='Space'){e.preventDefault();$('#play').click()}
+}
+choose(0)
+draw()
+Promise.all(tracks.map(t=>ctx.decodeAudioData(Uint8Array.from(atob(t.audio),c=>c.charCodeAt(0)).buffer)))
+.then(decoded=>{
+  buffers=decoded
+  ready=true
+  $('#play').disabled=false
+}).catch(()=>$('#play').textContent='请下载 WAV')
+</script>
+</html>

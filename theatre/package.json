@@ -1,0 +1,26 @@
+{
+  "name": "tongfu-theatre",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "audit": "node audit.js",
+    "audit:bubbles": "node bubble-audit.js",
+    "preview:bubbles": "node bubble-preview.js --movie",
+    "review": "node review.js",
+    "highlights": "node highlights.js",
+    "episode": "node workflow.js",
+    "build": "npm test && node build.js",
+    "check": "node check.js",
+    "deploy": "npm run build && npm exec --yes --package=cf@1.4.0 -- cf deploy ./dist",
+    "smoke": "node smoke.js"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "tweakpane": "4.0.5"
+  },
+  "devDependencies": {
+    "playwright-core": "1.58.2"
+  }
+}

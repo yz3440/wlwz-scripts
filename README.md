@@ -2,6 +2,8 @@
 
 An open source effort to create a clean, structured, and timestamped version of the complete script for **武林外传** (My Own Swordsman), one of China's most beloved sitcoms.
 
+The [local 3D theatre](theatre/README.md) plays Episodes 1–10. See the [upstairs reconstruction](theatre/RECONSTRUCTION.md) and [Episodes 7–10](theatre/LATER.md) for playback, recording references, production checks and remaining limitations.
+
 ## Project Overview
 
 This project combines community-transcribed scripts with OCR-extracted subtitles from official video sources to create the most accurate and comprehensive digital archive of 武林外传's dialogue, complete with timestamps, speaker attribution, and emotional context.

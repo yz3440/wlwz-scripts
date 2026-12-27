@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>同福客栈 · 人声校听</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f1ebdf;
+      color: #352320;
+      font:
+        16px/1.6 system-ui,
+        sans-serif;
+    }
+    header {
+      background: #251d22;
+      color: #fdf0cf;
+      padding: 24px 5vw;
+      border-bottom: 4px solid #9b422d;
+    }
+    h1,
+    h2 {
+      margin: 0;
+      font-family:
+        STSong,
+        Songti SC,
+        serif;
+      letter-spacing: 0.1em;
+    }
+    h1 {
+      font-size: clamp(22px, 4vw, 32px);
+    }
+    p {
+      margin: 4px 0;
+    }
+    small,
+    header p {
+      font-size: 14px;
+    }
+    main {
+      max-width: 1120px;
+      margin: auto;
+      padding: 20px;
+    }
+    nav,
+    .row,
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background: #f1ebdf;
+      padding: 14px 0;
+      z-index: 1;
+    }
+    button,
+    input,
+    select {
+      font: inherit;
+      background: #fffaf0;
+      border: 1px solid #c8b9a7;
+      color: #352320;
+      border-radius: 5px;
+      padding: 6px 12px;
+      max-width: 100%;
+    }
+    input {
+      flex: 1;
+      min-width: 10em;
+    }
+    button,
+    select {
+      cursor: pointer;
+    }
+    button:disabled {
+      opacity: 0.45;
+      cursor: default;
+    }
+    button[data-dub],
+    button.active {
+      color: white;
+      background: #883421;
+      border-color: #883421;
+    }
+    button:hover:not(:disabled) {
+      outline: 2px solid #c39865;
+    }
+    audio {
+      width: 100%;
+      height: 38px;
+      margin-top: 10px;
+    }
+    .row {
+      justify-content: space-between;
+      border-bottom: 1px solid #cebfaa;
+      padding: 16px 0;
+    }
+    .row > div:first-child {
+      flex: 1;
+      min-width: min(100%, 300px);
+    }
+    .row p {
+      font-size: 18px;
+    }
+    small {
+      color: #715950;
+    }
+    #now {
+      color: #96422e;
+    }
+    aside {
+      padding: 18px 0 6px;
+    }
+    footer {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 30px;
+    }
+  </style>
+  <header>
+    <h1>同福客栈　人声校听</h1>
+    <p>第 1–6 回　·　单人台词　/　24 kHz 单声道　/　原声片段可能带有配乐、笑声和其他人声</p>
+  </header>
+  <main>
+    <nav>
+      <select id="speaker" aria-label="人物"></select>
+      <select id="view" aria-label="筛选">
+        <option value="dub">合成对照</option>
+        <option value="candidates">参考候选</option>
+        <option value="all">全部片段</option>
+        <option value="review">配音时长复核</option>
+      </select>
+      <input type="search" id="query" placeholder="搜索台词或编号" aria-label="搜索台词或编号" />
+      <audio controls id="player"></audio
+      ><small id="now" aria-live="polite">点选原声、合成或参考录音试听</small>
+    </nav>
+    <aside>
+      <h2 id="heading"></h2>
+      <p id="stats"></p>
+      <div id="prompt"></div>
+    </aside>
+    <div id="list"></div>
+    <footer>
+      <button id="prev">上一页</button><span id="count"></span><button id="next">下一页</button>
+    </footer>
+  </main>
+  <script>
+    const data = /* DATA */ {}
+    const $ = (id) => document.getElementById(id)
+    const labels = {
+      duration: '时长',
+      text_rate: '语速',
+      steady_background: '底噪',
+      quiet: '音量低',
+      clipping: '削波',
+      performance: '特殊表演',
+      active_boundary: '切点有声',
+      internal_gap: '中间停顿',
+      timing_review: '时间待核',
+    }
+    let page = 0
+    const size = 30
+    for (const [name, p] of Object.entries(data)) $('speaker').add(new Option(name + ' · ' + p.clips, name))
+    function stamp(ms) {
+      return (
+        Math.floor(ms / 60000) +
+        ':' +
+        String(Math.floor(ms / 1000) % 60).padStart(2, '0') +
+        '.' +
+        String(ms % 1000).padStart(3, '0')
+      )
+    }
+    function button(parent, label, path, detail) {
+      const b = document.createElement('button')
+      b.textContent = label
+      if (label === '合成') b.dataset.dub = ''
+      b.onclick = () => {
+        document.querySelector('button.active')?.classList.remove('active')
+        b.classList.add('active')
+        $('now').textContent = $('speaker').value + '　' + label + '　' + detail
+        $('player').src = path
+        $('player')
+          .play()
+          .catch(() => {
+            $('now').textContent = '无法载入 ' + path
+          })
+      }
+      parent.append(b)
+    }
+    function render() {
+      const name = $('speaker').value,
+        p = data[name],
+        v = $('view').value
+      $('heading').textContent = name
+      $('stats').textContent =
+        p.clips +
+        ' 个片段　·　' +
+        (p.seconds / 60).toFixed(1) +
+        ' 分钟　·　' +
+        p.candidates +
+        ' 个参考候选　·　' +
+        p.items.filter((r) => r.dub).length +
+        ' 条合成'
+      $('prompt').replaceChildren()
+      if (p.reference) {
+        const r = p.reference
+        button($('prompt'), '参考录音', r.audio, r.text)
+        $('prompt').append('　' + r.text)
+      }
+      const q = $('query').value.trim()
+      const items = p.items.filter(
+        (r) =>
+          (r.text.includes(q) || r.id.includes(q)) &&
+          (v === 'all' ||
+            (v === 'dub' && r.dub) ||
+            (v === 'review' && r.review) ||
+            (v === 'candidates' && r.ep !== 1 && !r.flags.length)),
+      )
+      if (v === 'candidates') items.sort((a, b) => b.rank - a.rank)
+      $('list').replaceChildren()
+      if (!items.length) $('list').textContent = '此筛选条件下没有片段。'
+      for (const r of items.slice(page * size, (page + 1) * size)) {
+        const row = document.createElement('div')
+        row.className = 'row'
+        const desc = document.createElement('div')
+        const body = document.createElement('p')
+        body.textContent = r.text
+        const info = document.createElement('small')
+        info.textContent = [
+          r.id,
+          stamp(r.start) + ' – ' + stamp(r.end),
+          r.flags.map((k) => labels[k] || k).join(' · '),
+          r.review ? '配音时长待核' : '',
+        ]
+          .filter(Boolean)
+          .join('　')
+        desc.append(info, body)
+        const actions = document.createElement('div')
+        actions.className = 'actions'
+        button(actions, '原声', r.audio, r.text)
+        if (r.dub) button(actions, '合成', r.dub, r.text)
+        if (r.ref) button(actions, '参考录音', r.ref, r.ref.split('/').pop())
+        row.append(desc, actions)
+        $('list').append(row)
+      }
+      $('count').textContent =
+        items.length + ' 条　' + (page + 1) + ' / ' + Math.max(1, Math.ceil(items.length / size))
+      $('prev').disabled = page === 0
+      $('next').disabled = (page + 1) * size >= items.length
+    }
+    function reset() {
+      page = 0
+      render()
+      window.scrollTo(0, 0)
+    }
+    $('speaker').onchange = () => {
+      const p = data[$('speaker').value]
+      $('view').value = p.items.some((r) => r.dub) ? 'dub' : p.candidates ? 'candidates' : 'all'
+      reset()
+    }
+    $('view').onchange = $('query').oninput = reset
+    $('prev').onclick = () => {
+      page--
+      render()
+      window.scrollTo(0, 0)
+    }
+    $('next').onclick = () => {
+      page++
+      render()
+      window.scrollTo(0, 0)
+    }
+    $('speaker').onchange()
+  </script>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>武林外传 · 回目总览</title>
+    <link rel="preload" href="fusion-pixel-12px-zh_hans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="library" aria-label="武林外传回目总览" hidden>
+      <div id="shelf">
+        <h1><canvas id="seriesLogo" width="300" height="98" aria-label="武林外传"></canvas></h1>
+        <div id="book">
+          <div class="row" id="tabs">
+            <button id="available" aria-pressed="true">已上演 <small></small></button>
+            <button id="all" aria-pressed="false">全部回目 <small></small></button>
+          </div>
+          <div id="lookup" hidden>
+            <input
+              id="query"
+              type="search"
+              aria-label="搜索回目"
+              placeholder="输入回数或回目中的字词"
+              autocomplete="off"
+            />
+            <output id="found" for="query"></output>
+          </div>
+          <div id="entries" class="choices" aria-label="回目列表" tabindex="0"></div>
+        </div>
+      </div>
+      <div id="notice">非官方演绎　·　AI 合成配音</div>
+      <div id="hints"><kbd>↑↓</kbd> 选回　<kbd>←→</kbd> 切换　<kbd>Enter</kbd> 确定</div>
+    </section>
+    <main class="title" hidden>
+      <canvas id="screen" aria-label="同福客栈三维舞台"></canvas>
+      <div id="labels"></div>
+      <canvas id="subpixels" aria-hidden="true"></canvas>
+      <canvas id="bubble" hidden role="img" aria-label="气泡字幕"></canvas>
+      <section id="dialogue" hidden>
+        <div id="speaker"></div>
+        <div id="caption"></div>
+      </section>
+      <div id="menu">
+        <div id="commands">
+          <div class="brand">
+            <h1><canvas id="logo" width="300" height="98" aria-label="武林外传"></canvas></h1>
+          </div>
+          <nav class="panel choices" aria-label="主菜单">
+            <div id="episodeHeading" class="brand">
+              <b></b>
+              <p></p>
+            </div>
+            <button id="play" class="chosen">开始演出</button>
+            <button id="restart" hidden>从头播放</button>
+            <button id="list">选择场次</button>
+            <button id="games">客栈擂台</button>
+            <button id="map">客栈地图</button>
+            <button id="config">演出设定</button>
+            <button id="browse">回目总览</button>
+          </nav>
+        </div>
+        <div id="progress" class="panel">
+          <div class="row"><span id="scene"></span><time></time></div>
+          <div id="track">
+            <div id="marks"></div>
+            <input aria-label="剧集进度" type="range" id="seek" step=".001" />
+          </div>
+          <div class="row">
+            <button id="prev">◀ 上一场</button><button id="home">回到标题</button
+            ><button id="next">下一场 ▶</button>
+          </div>
+        </div>
+        <div id="edition" hidden>非官方演绎　·　AI 合成配音</div>
+        <div id="keys"><kbd>↑↓</kbd> 选择　<kbd>Enter</kbd> 确定　<kbd>Esc</kbd> 返回</div>
+      </div>
+      <div id="plan" class="panel row" hidden>
+        <button id="ground">一层</button><button id="upper">二层假想图</button>
+        <button id="reset">视角复位</button><button id="back">返回</button>
+      </div>
+      <button id="pause" class="panel" hidden>Ⅱ　暂停</button>
+      <section id="match" aria-label="客栈擂台" hidden>
+        <div class="row" id="tally">
+          <div class="panel"><span id="round"></span>　<span id="score"></span></div>
+          <div class="panel"><button id="skip">跳过片段</button><button id="quit">退场</button></div>
+        </div>
+        <div id="board" class="panel" hidden>
+          <div id="badge"></div>
+          <div id="lead"></div>
+          <div id="prompt" role="status"></div>
+          <div id="answers" class="choices"></div>
+          <div id="foot" class="row">
+            <button id="replay">◀ 重看</button><button id="advance">下一题 ▶</button>
+          </div>
+        </div>
+      </section>
+      <button id="buffer" class="panel" hidden>正在载入本回配音…</button>
+      <div id="status">正在搭建客栈…</div>
+    </main>
+    <dialog id="arena" class="panel" aria-labelledby="arenaTitle">
+      <div class="row heading"><span id="arenaTitle"></span><button id="leave">返回</button></div>
+      <div class="choices">
+        <button id="reply">台词接招<span>看上句，替角色接下句</span></button>
+        <button id="recall">客栈问答<span>看片段，找出戏里的细节</span></button>
+      </div>
+      <div id="rules">每局六题，答对一题得一文。退场后回到演出原处。</div>
+    </dialog>
+    <dialog id="picker" class="panel">
+      <div class="row heading"><span id="part">第一回 · 选择场次</span><button id="close">返回</button></div>
+      <div id="chapters" class="choices"></div>
+    </dialog>
+    <dialog id="settings" class="panel">
+      <div class="row heading">演出设定<button id="done">返回</button></div>
+      <div class="choices">
+        <button id="dub" data-label="对白" aria-label="对白" hidden>合成配音</button>
+        <button id="sound" data-label="声音" aria-label="声音">开</button>
+        <button id="voicePanel" data-label="配音调音台">~　调节</button>
+        <button id="cc" data-label="字幕" aria-label="字幕">对话框</button>
+        <button id="camera" data-label="镜头" aria-label="镜头">运镜</button>
+        <button id="portrait" data-label="画幅" aria-label="画幅">横屏</button>
+        <button id="speed" data-label="速度" aria-label="速度">1×</button>
+        <button id="full" data-label="全屏" aria-label="全屏">切换</button>
+      </div>
+    </dialog>
+    <script type="module" src="boot.js"></script>
+  </body>
+</html>

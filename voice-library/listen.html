@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>同福客栈 · 角色声库</title>
+<style>
+:root{color-scheme:light;--fg:#213f37;--muted:#6e786e;--paper:#fcf9f1;--rust:#a04125;--edge:#dbdbcc}
+*{box-sizing:border-box} body{margin:0;background:#f2efe5;color:var(--fg);font:15px/1.65 system-ui,sans-serif}
+header{background:#153e35;color:white;padding:22px max(5vw,calc((100vw - 1080px)/2));border-top:6px solid #be7140}
+header div,.row,.bar,.line,.split{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header div,.split{justify-content:space-between}h1,h2,p{margin:0}h1,h2{font-family:"Songti SC",serif}h1{font-size:30px;letter-spacing:.12em}h2{font-size:28px}
+header span{font-size:13px;color:#e5e5cb}main{width:min(90%,1080px);margin:22px auto 55px}aside{padding:20px;background:var(--paper);border:1px solid var(--edge);border-radius:10px}
+small,summary,.muted{font-size:13px;color:var(--muted)}input,select,button{background:var(--paper);border:1px solid #c7cbbb;border-radius:7px;font:inherit;color:var(--fg);padding:8px 13px;max-width:100%}
+input{min-width:140px;flex:1}button,select,summary{cursor:pointer}button:hover{background:#eee8d8}button.on{color:#fff;border-color:transparent;background:var(--fg)}
+button:disabled{opacity:.45;cursor:default}strong{color:var(--rust)}.bar{margin:18px 0}.line{padding:12px 4px;border-bottom:1px solid var(--edge);flex-wrap:nowrap}.line div{flex:1;min-width:0;overflow-wrap:anywhere}.line p{font-size:16px}.line small{display:block}
+.pill{font-size:13px;padding:2px 7px;border-radius:4px;color:var(--rust);background:#f9e6d4}audio{max-width:100%;height:40px;width:350px}#playName{flex:1;min-width:150px}
+#now{position:sticky;top:0;background:#eee8d8;border-bottom:1px solid #d0c9b5;padding:12px 16px;z-index:1;border-radius:8px}.preview{margin-top:12px}.preview p{font-family:"Songti SC",serif;font-size:19px}
+@media(max-width:620px){.bar,.line,.row{gap:8px}audio,input{width:100%}input{flex-basis:100%}.line small{font-size:12px}header{padding:15px 5%}h1{font-size:24px}button{padding:7px 9px}.line .pill{display:none}#playName{font-size:13px}}
+</style>
+<header><div><h1>同福客栈 · 角色声库</h1><span id="overview"></span></div></header>
+<main>
+<aside>
+<div class="split"><div class="row"><select id="name" aria-label="角色"></select><h2 id="title"></h2></div><span id="meta"></span></div>
+<p class="muted" id="status"></p>
+<div class="preview" id="preview"></div>
+</aside>
+<div class="bar"><select id="category" aria-label="筛选录音"><option value="approved">入选参考</option><option value="candidate">初筛候选</option><option value="holdout">留出集 · 1–6</option><option value="all">全部录音</option></select><select id="episode" aria-label="集数"></select><input id="search" aria-label="台词或编号" type="search" placeholder="搜索台词、场次或片段编号"></div>
+<div class="row" id="now"><span id="playName">选择下方录音试听</span><audio id="audio" controls preload="none"></audio><button id="next">下一条</button></div>
+<div id="list"></div>
+<div class="split bar"><button id="prev">上一页</button><span class="muted" id="count"></span><button id="more">下一页</button></div>
+<details><summary>筛选方法与限制</summary><p>原声来自播出混音，可能包含音乐、笑声、其他人声或时间误差。全部录音含有未通过筛选的片段，初筛候选不等于入选参考。第 1 至 6 集全程留出，从第 7 至 80 集挑选独立参考。每个入选角色至少使用 5 集的录音，每集最多一条。合成时使用平均说话人向量，另选其中一条作为音频和文字提示。筛选由程序完成，尚未逐条人工确认。</p></details>
+</main>
+<script>
+const {library,demo,checks}=/* DATA */;
+const $=id=>document.getElementById(id), player=$('audio');
+const names=Object.keys(library), labels={prompt:'音频提示',approved:'入选参考',candidate:'初筛候选',holdout:'留出集',inventory:'仅归档'};
+let current,filtered=[],page=0,index=-1;
+const size=30;
+function el(tag,text,cls){const node=document.createElement(tag);node.textContent=text;if(cls)node.className=cls;return node}
+function button(text,func){let b=el('button',text);b.onclick=func;return b}
+function play(path,label){player.src=path;$('playName').textContent=label;player.play().catch(()=>{$('playName').textContent='无法播放，请在本地声库目录打开此页。'})}
+function cue(i){if(!filtered[i])return;index=i;const [id,ep,text]=filtered[i];play(`characters/${current}/audio/${id}.flac`,`${current} · 第 ${ep} 集　${text}`);page=Math.floor(index/size);draw()}
+function time(ms){return [Math.floor(ms/60000),Math.floor(ms/1000)%60].map(n=>String(n).padStart(2,'0')).join(':')}
+function draw(){
+ const list=$('list');list.replaceChildren();
+ filtered.slice(page*size,page*size+size).forEach(([uid,ep,text,status,a,b,flags],n)=>{
+  let i=n+page*size,entry=el('div','','line'),txt=el('div',''),btt=button(`▶ ${((b-a)/1000).toFixed(1)}s`,()=>cue(i));if(i===index)btt.className='on';
+  txt.append(el('p',text),el('small',`第 ${ep} 集　${time(a)}　${uid}　${flags}`));entry.append(btt,txt,el('span',labels[status],'pill'));list.append(entry);
+ });
+ if(!filtered.length)list.append(el('p','此筛选条件下没有录音。','muted'));
+ $('count').textContent=`${filtered.length.toLocaleString()} 条　·　第 ${page+1} / ${Math.max(1,Math.ceil(filtered.length/size))} 页`;
+ $('prev').disabled=!page;$('more').disabled=(page+1)*size>=filtered.length;$('next').disabled=index+1>=filtered.length;
+}
+function filter(){const term=$('search').value.trim(),kind=$('category').value,ep=Number($('episode').value);
+ const byClass={prompt:0,approved:1,candidate:2,holdout:3,inventory:4};
+ filtered=library[current][1].filter(([id,e,text,status])=>(!ep||ep===e)&&(text.includes(term)||id.includes(term))&&(kind==='all'||kind===status||kind==='approved'&&byClass[status]<=1||kind==='candidate'&&byClass[status]<=2));
+ if(kind==='candidate'||kind==='approved')filtered.sort((a,b)=>byClass[a[3]]-byClass[b[3]]);
+ index=-1;page=0;draw()}
+function change(){player.pause();current=$('name').value;const [m]=library[current];$('title').textContent=current;
+ $('meta').textContent=`${m.episodes.length} 集　·　${m.clips.toLocaleString()} 条　·　${m.candidates} 条候选`;
+ $('status').textContent=m.approved?`综合声线取自 ${m.approved} 集，已自动筛选。参考集数为 ${m.source_episodes.slice().sort((a,b)=>a-b).join('、')}。`:'独立集数或同一说话人的证据不足，未建立综合声线。';
+ $('episode').replaceChildren(new Option('全部集数','0'),...m.episodes.map(x=>new Option(`第 ${x} 集`,x)));
+ $('search').value='';$('category').value=m.approved?'approved':m.candidates?'candidate':'all';$('playName').textContent='选择下方录音试听';
+ const pair=demo.find(d=>d.speaker===current),preview=$('preview');preview.replaceChildren();
+ if(pair){const row=el('div','','row');row.append(el('strong','同句对比'),el('p',pair.text));
+ for(const [key,label] of [['old','旧版 · 单条参考'],['new','新版 · 综合声线']])row.append(button(label,()=>play(`demo/${current}-${key}.wav`,`${current}　${label}`)));
+ preview.append(row,el('small','旧版按剧集时长混音，新版为模型原速示例。'))}
+ filter()}
+$('overview').textContent=`全 80 集　·　${checks.labels} 个角色标签　·　${checks.clips.toLocaleString()} 条原声　·　仅限本地`;
+$('name').replaceChildren(...names.map(n=>new Option(`${n}${library[n][0].approved?'　◆':''}`,n)));
+$('name').onchange=change;$('search').oninput=filter;$('episode').onchange=$('category').onchange=filter;
+$('next').onclick=()=>cue(index+1);$('prev').onclick=()=>{page--;draw()};$('more').onclick=()=>{page++;draw()};
+change();
+</script>
+</html>

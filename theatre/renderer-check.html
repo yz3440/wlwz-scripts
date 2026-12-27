@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>PS1 raster checks</title>
+  <style>
+    body {
+      background: #101121;
+      color: #ffeac7;
+      font: 18px monospace;
+      margin: 4vw;
+    }
+    canvas {
+      width: min(36vw, 320px);
+      image-rendering: pixelated;
+      margin-right: 1em;
+    }
+    pre {
+      white-space: pre-wrap;
+    }
+  </style>
+  <h1>Raster checks</h1>
+  <p>Left shows the WebGL default. Right shows the theatre shader. Look for the change in stripe width.</p>
+  <canvas width="64" height="64"></canvas
+  ><canvas width="64" height="64"></canvas>
+  <pre id="results">Testing…</pre>
+  <script type="module" src="renderer-check.js"></script>
+</html>
