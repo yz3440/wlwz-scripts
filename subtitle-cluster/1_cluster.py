@@ -11,15 +11,18 @@ def read_tsv(file_path):
     Reads a TSV file and returns a list of dictionaries.
     Each dictionary contains keys: 'frame', 'text', 'confidence', and 'time'.
     """
-    # Increase CSV field size limit to handle large fields
-    csv.field_size_limit(5000000)
-
     rows = []
     with open(file_path, encoding="utf-8") as f:
-        reader = csv.DictReader(
-            f, delimiter="\t", fieldnames=["frame", "text", "confidence", "time"]
-        )
-        for row in reader:
+        for line in f:
+            parts = line.rstrip("\r\n").split("\t")
+            if len(parts) < 4:
+                continue
+            row = {
+                "frame": parts[0],
+                "text": parts[1],
+                "confidence": parts[2],
+                "time": parts[3],
+            }
             try:
                 row["frame"] = int(row["frame"])
             except Exception:
