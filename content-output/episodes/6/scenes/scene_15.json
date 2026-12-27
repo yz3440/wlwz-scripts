@@ -7,7 +7,17 @@
   "performances": [
     {
       "type": "action",
-      "description": "众人安慰李大嘴：行了，别哭了啊"
+      "description": "众人安慰李大嘴"
+    },
+    {
+      "type": "dialog",
+      "speaker": "佟湘玉",
+      "performances": [
+        {
+          "type": "line",
+          "line": "行了，别哭了啊。"
+        }
+      ]
     },
     {
       "type": "dialog",
@@ -193,7 +203,7 @@
       "performances": [
         {
           "type": "line",
-          "line": "恩，哪怕你是个女的——女的？"
+          "line": "嗯，哪怕你是个女的——女的？"
         }
       ]
     },

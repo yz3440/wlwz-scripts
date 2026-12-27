@@ -110,40 +110,12 @@
       "speaker": "白展堂",
       "performances": [
         {
-          "type": "line",
-          "line": "丑！我刚才从背后点的穴，一看正脸，妈呀，吓的腿都软了。老邢，你说这人啊，"
-        },
-        {
           "type": "speaker-action",
-          "description": "看小郭"
+          "description": "依次看小郭、掌柜、秀才、大嘴"
         },
         {
           "type": "line",
-          "line": "有疯死的，"
-        },
-        {
-          "type": "speaker-action",
-          "description": "看掌柜"
-        },
-        {
-          "type": "line",
-          "line": "有抠死的，"
-        },
-        {
-          "type": "speaker-action",
-          "description": "看秀才"
-        },
-        {
-          "type": "line",
-          "line": "有酸死的"
-        },
-        {
-          "type": "speaker-action",
-          "description": "看大嘴"
-        },
-        {
-          "type": "line",
-          "line": "还有撑死的，你说我要活活被丑膈应死的，这名声传出去，以后还怎么在江湖上混啊。"
+          "line": "丑！我刚才从背后点的穴，一看正脸，妈呀，吓的腿都软了。老邢，你说这人啊，有疯死的，有抠死的，有酸死的，还有撑死的，你说我要活活被丑膈应死的，这名声传出去，以后还怎么在江湖上混啊。"
         }
       ]
     },
@@ -271,7 +243,7 @@
     },
     {
       "type": "dialog",
-      "speaker": "怪 声",
+      "speaker": "怪声",
       "performances": [
         {
           "type": "line",
@@ -285,7 +257,7 @@
     },
     {
       "type": "dialog",
-      "speaker": "怪 声",
+      "speaker": "怪声",
       "performances": [
         {
           "type": "line",
