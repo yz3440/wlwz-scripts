@@ -3698,9 +3698,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "你放过她！",
+              "line": "你放开她！",
               "lineId": "ep1-s25-l34",
-              "textToMatch": "你放过她"
+              "textToMatch": "你放开她"
             }
           ]
         },
@@ -5690,7 +5690,8 @@
               "type": "line",
               "line": "谁不让你吃饭了，这不给你留馒头了么？",
               "lineId": "ep1-s31-l27",
-              "textToMatch": "谁不让你吃饭了 这不给你留馒头了么"
+              "textToMatch": "谁不让你吃饭了 这不给你留馒头了么",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -5702,7 +5703,8 @@
               "type": "line",
               "line": "我不爱吃馒头嘛",
               "lineId": "ep1-s31-l28",
-              "textToMatch": "我不爱吃馒头嘛"
+              "textToMatch": "我不爱吃馒头嘛",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -5714,7 +5716,8 @@
               "type": "line",
               "line": "切……",
               "lineId": "ep1-s31-l29",
-              "textToMatch": "切"
+              "textToMatch": "切",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -5726,7 +5729,8 @@
               "type": "line",
               "line": "那，我这还有半碗米饭。",
               "lineId": "ep1-s31-l30",
-              "textToMatch": "那 我这还有半碗米饭"
+              "textToMatch": "那 我这还有半碗米饭",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -5938,7 +5942,8 @@
               "type": "line",
               "line": "也没有白吃的早餐。",
               "lineId": "ep1-s31-l46",
-              "textToMatch": "也没有白吃的早餐"
+              "textToMatch": "也没有白吃的早餐",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -5950,7 +5955,8 @@
               "type": "line",
               "line": "也没有白吃的晚餐。",
               "lineId": "ep1-s31-l47",
-              "textToMatch": "也没有白吃的晚餐"
+              "textToMatch": "也没有白吃的晚餐",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -5962,7 +5968,8 @@
               "type": "line",
               "line": "也没有白吃的夜宵。",
               "lineId": "ep1-s31-l48",
-              "textToMatch": "也没有白吃的夜宵"
+              "textToMatch": "也没有白吃的夜宵",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -5974,7 +5981,8 @@
               "type": "line",
               "line": "也没有白吃的零食。",
               "lineId": "ep1-s31-l49",
-              "textToMatch": "也没有白吃的零食"
+              "textToMatch": "也没有白吃的零食",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -6024,7 +6032,8 @@
               "type": "line",
               "line": "打杂还需要工作思路？",
               "lineId": "ep1-s31-l53",
-              "textToMatch": "打杂还需要工作思路"
+              "textToMatch": "打杂还需要工作思路",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -6036,7 +6045,8 @@
               "type": "line",
               "line": "那当然了，三百六十五行，行行出状元，磨刀还不误砍柴工呢。",
               "lineId": "ep1-s31-l54",
-              "textToMatch": "那当然了 三百六十五行 行行出状元 磨刀还不误砍柴工呢"
+              "textToMatch": "那当然了 三百六十五行 行行出状元 磨刀还不误砍柴工呢",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
