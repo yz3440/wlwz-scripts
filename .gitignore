@@ -25,3 +25,8 @@ Thumbs.db
 
 /video/*.webm
 /content-output/episodes/*/frames
+
+# Studio frontend build & dependencies
+srt-video-check/node_modules/
+srt-video-check/dist/
+srt-video-check/.vite/
