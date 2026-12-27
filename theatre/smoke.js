@@ -192,7 +192,10 @@ try {
     await page.waitForSelector('#answers button')
     assert.equal(await page.isVisible('#bubble'), false)
     const [first] = rounds(data, 'reply')
-    assert.ok(Math.abs(Number(await page.inputValue('#seek')) - first.stop) < 0.01)
+    await page.waitForFunction(
+      (stop) => Math.abs(Number(document.querySelector('#seek').value) - stop) < 0.01,
+      first.stop,
+    )
     await page.keyboard.press('1')
     await click('replay')
     await page.waitForSelector('#advance')
@@ -202,7 +205,11 @@ try {
     await click('recall')
     await click('skip')
     await page.waitForSelector('#answers button')
-    assert.ok(Math.abs(Number(await page.inputValue('#seek')) - rounds(data, 'recall')[0].stop) < 0.01)
+    // Skip updates the answer board immediately. The slider is written on the next frame.
+    await page.waitForFunction(
+      (stop) => Math.abs(Number(document.querySelector('#seek').value) - stop) < 0.01,
+      rounds(data, 'recall')[0].stop,
+    )
     await click('quit')
     await page.waitForFunction((t) => document.querySelector('#seek').value === t, resume)
     assert.deepEqual(
@@ -227,6 +234,23 @@ try {
     await page.waitForSelector('#restart')
     if (ep === 6) assert.equal(await page.locator('#cc').textContent(), '气泡')
     assert.equal(await page.inputValue('#seek'), resume)
+    if (data.start === 0) {
+      for (const [query, expected] of [
+        ['&at=', resume],
+        ['&at=%20', resume],
+        ['&at=bad', resume],
+        ['&at=-1', resume],
+        ['&at=99999', resume],
+        ['&at=0', '0'],
+        ['&at=1001.92', '1001.92'],
+        ['', resume],
+      ]) {
+        await page.goto(new URL('/?ep=' + ep + query, base).href)
+        await page.waitForSelector('main:not([hidden]) #status[hidden]', { state: 'attached' })
+        await page.waitForFunction((t) => document.querySelector('#seek').value === t, expected)
+        assert.equal(await page.isVisible('#restart'), expected !== '0')
+      }
+    }
     assert.deepEqual(errors, [])
     await page.close()
     console.log(

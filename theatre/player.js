@@ -102,7 +102,9 @@ const post = new T.Scene(),
 const print = printMaterial(target)
 post.add(new T.Mesh(new T.PlaneGeometry(2, 2), print))
 // A review link can cue a beat without changing the saved position until playback.
-const requestedTime = Number(new URLSearchParams(location.search).get('at'))
+// An absent query parameter must not override the bookmark of a recording starting at zero.
+const reviewTime = new URLSearchParams(location.search).get('at')?.trim()
+const requestedTime = /^\d+(?:\.\d+)?$/.test(reviewTime) ? Number(reviewTime) : NaN
 let t = requestedTime >= start && requestedTime < end ? requestedTime : bookmark(episode),
   sc = scenes[0],
   playing = false,
