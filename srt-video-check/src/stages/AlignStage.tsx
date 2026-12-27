@@ -62,9 +62,9 @@ interface FlatLineRef {
   orderIndex: number
 }
 
-function shortLineId(lid: string | null): string {
+function formatLineId(lid: string | null): string {
   if (!lid) return "—"
-  return lid.replace(/^ep\d+-/, "")
+  return lid
 }
 
 export function AlignStage({
@@ -578,7 +578,7 @@ export function AlignStage({
       type: "info",
       title: `Split cue #${activeSub.index} for two speakers`,
       description: nextLineId
-        ? `Second half linked to [${shortLineId(nextLineId)}]`
+        ? `Second half linked to [${formatLineId(nextLineId)}]`
         : undefined,
     })
   }
@@ -726,7 +726,7 @@ export function AlignStage({
       toast.add({
         type: "success",
         title: `Auto-split cue #${sugg.cueNumber}`,
-        description: `${sugg.leftText} [${shortLineId(sugg.leftLineId)}] + ${sugg.rightText} [${shortLineId(sugg.rightLineId)}]`,
+        description: `${sugg.leftText} [${formatLineId(sugg.leftLineId)}] + ${sugg.rightText} [${formatLineId(sugg.rightLineId)}]`,
       })
     },
     [],
@@ -1013,7 +1013,7 @@ export function AlignStage({
                       </span>
                       <span className="truncate font-mono">
                         {item.speaker ? `${item.speaker} ` : ""}
-                        {shortLineId(item.lineId)}
+                        {formatLineId(item.lineId)}
                       </span>
                     </>
                   }
@@ -1841,7 +1841,7 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
                         <span className="font-semibold">{perf.speaker}：</span>
                         <span className="leading-relaxed">{linePerf.line}</span>
                         <span className="text-muted-foreground font-mono text-[10px]">
-                          [{shortLineId(linePerf.lineId)}]
+                          [{formatLineId(linePerf.lineId)}]
                         </span>
                       </div>
 

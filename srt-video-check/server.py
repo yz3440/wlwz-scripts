@@ -1271,11 +1271,44 @@ def list_episodes():
 
         matched_srt_count = 0
         tagged_srt_count = 0
+        missing_srt_tags = 0
+        total_script_lines = 0
+        unmatched_untagged_lines = 0
+        unsubtitled_lines = 0
+        dvd_cut_lines = 0
         if has_matched:
             with open(matched_srt_path, encoding="utf-8") as mf:
                 m_subs = parse_srt_text(mf.read(), parse_tags=True)
             matched_srt_count = len(m_subs)
-            tagged_srt_count = sum(1 for x in m_subs if x.get("lineId"))
+            matched_line_ids = set()
+            for x in m_subs:
+                lid = x.get("lineId")
+                if lid:
+                    tagged_srt_count += 1
+                    matched_line_ids.add(lid)
+            missing_srt_tags = matched_srt_count - tagged_srt_count
+
+            swid_path = os.path.join(cm_dir, "script_w_id.json")
+            if os.path.exists(swid_path):
+                with open(swid_path, encoding="utf-8") as swf:
+                    swid_data = json.load(swf)
+                for sc in swid_data.get("scenes", []):
+                    for perf in sc.get("performances", []):
+                        if perf.get("type") != "dialog":
+                            continue
+                        for c in perf.get("performances", []):
+                            if c.get("type") != "line":
+                                continue
+                            total_script_lines += 1
+                            lid = c.get("lineId")
+                            if lid not in matched_line_ids:
+                                reason = c.get("unmatchedReason")
+                                if reason == "unsubtitled":
+                                    unsubtitled_lines += 1
+                                elif reason == "dvd_cut":
+                                    dvd_cut_lines += 1
+                                else:
+                                    unmatched_untagged_lines += 1
 
         if has_matched:
             status = "matched"
@@ -1306,6 +1339,11 @@ def list_episodes():
                 "srt_count": srt_count,
                 "matched_srt_count": matched_srt_count,
                 "tagged_srt_count": tagged_srt_count,
+                "missing_srt_tags": missing_srt_tags,
+                "total_script_lines": total_script_lines,
+                "unmatched_untagged_lines": unmatched_untagged_lines,
+                "unsubtitled_lines": unsubtitled_lines,
+                "dvd_cut_lines": dvd_cut_lines,
                 "status": status,
             }
         )

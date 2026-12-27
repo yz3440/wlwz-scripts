@@ -26,6 +26,11 @@ export interface EpisodeSummary {
   srt_count: number
   matched_srt_count: number
   tagged_srt_count: number
+  missing_srt_tags: number
+  total_script_lines: number
+  unmatched_untagged_lines: number
+  unsubtitled_lines: number
+  dvd_cut_lines: number
   status: EpisodeStatus
 }
 

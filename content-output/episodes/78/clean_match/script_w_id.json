@@ -1,0 +1,6410 @@
+{
+  "name": "第七十八回 杨蕙兰酒后诉衷肠 杜子俊夜访同福店",
+  "episodeNumber": 78,
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "type": "normal",
+      "rawDescription": "【大堂，昼】",
+      "location": "大堂",
+      "timeOfDay": "昼",
+      "context": "",
+      "performances": [
+        {
+          "type": "action",
+          "description": "莫小贝悄悄进门"
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "打酒"
+            },
+            {
+              "type": "line",
+              "line": "莫小贝……莫掌门？过来过来过来。哎呀，以为躲着我就不用抄书了？",
+              "lineId": "ep78-s1-l1",
+              "textToMatch": "莫小贝 莫掌门 过来过来过来 哎呀 以为躲着我就不用抄书了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "莫小贝",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "撒娇"
+            },
+            {
+              "type": "line",
+              "line": "小郭姐姐！我都抄了那么多遍了！再说那个三字经我早就背得滚瓜烂熟了嘛。",
+              "lineId": "ep78-s1-l2",
+              "textToMatch": "小郭姐姐 我都抄了那么多遍了 再说那个三字经我早就背得滚瓜烂熟了嘛"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "说好了八百遍，少一遍都不行。这就是你偷东西离家出走的代价。还剩五百遍了，很快的，啊！去吧，去吧。",
+              "lineId": "ep78-s1-l3",
+              "textToMatch": "说好了八百遍 少一遍都不行 这就是你偷东西离家出走的代价 还剩五百遍了 很快的 啊 去吧 去吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "莫小贝",
+          "performances": [
+            {
+              "type": "line",
+              "line": "天哪，五百遍啊，小郭姐姐，你知道绝望的感觉吗？",
+              "lineId": "ep78-s1-l4",
+              "textToMatch": "天哪 五百遍啊 小郭姐姐 你知道绝望的感觉吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "绝望就是再也没有人给你好脸儿，再也没有人给你买糖葫芦吃，再也没有人让你睡安生觉……",
+              "lineId": "ep78-s1-l5",
+              "textToMatch": "绝望就是再也没有人给你好脸儿 再也没有人给你买糖葫芦吃 再也没有人让你睡安生觉"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "莫小贝",
+          "performances": [
+            {
+              "type": "line",
+              "line": "再也不想理你了啦。",
+              "lineId": "ep78-s1-l6",
+              "textToMatch": "再也不想理你了啦"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那我理你，一会儿我就过去检查你啊，抄不好打回去重写！",
+              "lineId": "ep78-s1-l7",
+              "textToMatch": "那我理你 一会儿我就过去检查你啊 抄不好打回去重写"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "芙妹芙妹，这样对小贝是不是太严厉了？",
+              "lineId": "ep78-s1-l8",
+              "textToMatch": "芙妹芙妹 这样对小贝是不是太严厉了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那你帮她抄了，抄五百遍资治通鉴，抄完了我就放过她。",
+              "lineId": "ep78-s1-l9",
+              "textToMatch": "那你帮她抄了 抄五百遍资治通鉴 抄完了我就放过她"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎呀，小贝都绝望了呀。",
+              "lineId": "ep78-s1-l10",
+              "textToMatch": "哎呀 小贝都绝望了呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "绝望，小丫头片子她懂什么叫绝望呀？别说她了，你长这么大你绝望过？",
+              "lineId": "ep78-s1-l11",
+              "textToMatch": "绝望 小丫头片子她懂什么叫绝望呀 别说她了 你长这么大你绝望过"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "绝望，有过那么一回。我答应一个戏班子帮他们写剧本。好几十人等着我开工，他们催得越急我写得越慢，脑子跟八宝粥似的，咕嘟咕嘟稀里胡涂的，每写一句话太阳穴就狂跳一下，后脑勺跟着发蒙，全身上下使不出一丝力气，那种想哭哭不出来那种感觉，真是没法说。我现在都落下病根了",
+              "lineId": "ep78-s1-l12",
+              "textToMatch": "绝望 有过那么一回 我答应一个戏班子帮他们写剧本 好几十人等着我开工 他们催得越急我写得越慢 脑子跟八宝粥似的 咕嘟咕嘟稀里胡涂的 每写一句话太阳穴就狂跳一下 后脑勺跟着发蒙 全身上下使不出一丝力气 那种想哭哭不出来那种感觉 真是没法说 我现在都落下病根了"
+            },
+            {
+              "type": "speaker-action",
+              "description": "乱抖动"
+            },
+            {
+              "type": "line",
+              "line": "神经性抽搐。",
+              "lineId": "ep78-s1-l13",
+              "textToMatch": "神经性抽搐"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "谁叫你不自量力，不会写就别学着人家接活呀。",
+              "lineId": "ep78-s1-l14",
+              "textToMatch": "谁叫你不自量力 不会写就别学着人家接活呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我哪知道写剧本那么难啊，那种大难临头无处可逃的绝望……",
+              "lineId": "ep78-s1-l15",
+              "textToMatch": "我哪知道写剧本那么难啊 那种大难临头无处可逃的绝望"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "大嘴拿菜盘出"
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "行了，别绝望了，有那功夫帮我把菜端出来。",
+              "lineId": "ep78-s1-l16",
+              "textToMatch": "行了 别绝望了 有那功夫帮我把菜端出来"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎，大嘴，你有没有那种绝望的感觉呀？",
+              "lineId": "ep78-s1-l17",
+              "textToMatch": "哎 大嘴 你有没有那种绝望的感觉呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "有啊，我天天都绝望了，你想啊，蕙兰在外面吃苦受累的，你说我在这儿啥也帮不上忙，绝望透了。",
+              "lineId": "ep78-s1-l18",
+              "textToMatch": "有啊 我天天都绝望了 你想啊 蕙兰在外面吃苦受累的 你说我在这儿啥也帮不上忙 绝望透了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你一天不提蕙兰你会死啊你？",
+              "lineId": "ep78-s1-l19",
+              "textToMatch": "你一天不提蕙兰你会死啊你"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你一天不吃饭你会死啊？",
+              "lineId": "ep78-s1-l20",
+              "textToMatch": "你一天不吃饭你会死啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我跟你开玩笑，你急什么啊？",
+              "lineId": "ep78-s1-l21",
+              "textToMatch": "我跟你开玩笑 你急什么啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我不许你提蕙兰。",
+              "lineId": "ep78-s1-l22",
+              "textToMatch": "我不许你提蕙兰"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "瞧你那样，你别白日做梦了，蕙兰早就不要你了。",
+              "lineId": "ep78-s1-l23",
+              "textToMatch": "瞧你那样 你别白日做梦了 蕙兰早就不要你了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你说啥玩意啊，你？",
+              "lineId": "ep78-s1-l24",
+              "textToMatch": "你说啥玩意啊 你"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我就说，咋了！",
+              "lineId": "ep78-s1-l25",
+              "textToMatch": "我就说 咋了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "别说了，人家还干活呢。",
+              "lineId": "ep78-s1-l26",
+              "textToMatch": "别说了 人家还干活呢"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "蕙兰进，咳嗽，音乐起《相思河畔》"
+        }
+      ]
+    },
+    {
+      "sceneNumber": 2,
+      "type": "normal",
+      "rawDescription": "【男寝，昼】",
+      "location": "男寝",
+      "timeOfDay": "昼",
+      "context": "",
+      "performances": [
+        {
+          "type": "action",
+          "description": "大家手忙脚乱地给大嘴化妆"
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "疼，疼，疼",
+              "lineId": "ep78-s2-l1",
+              "textToMatch": "疼 疼 疼"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "鞋挤不挤脚啊。",
+              "lineId": "ep78-s2-l2",
+              "textToMatch": "鞋挤不挤脚啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "还行，我这是不是太花哨了我？",
+              "lineId": "ep78-s2-l3",
+              "textToMatch": "还行 我这是不是太花哨了我"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "别动，就是要花哨，我们准备把你塑成改良版的西门庆。",
+              "lineId": "ep78-s2-l4",
+              "textToMatch": "别动 就是要花哨 我们准备把你塑成改良版的西门庆"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "拉倒吧，就我这形象你把我改成李逵就谢天谢地的了。",
+              "lineId": "ep78-s2-l5",
+              "textToMatch": "拉倒吧 就我这形象你把我改成李逵就谢天谢地的了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎呀，看到没，身份的象征",
+              "lineId": "ep78-s2-l6",
+              "textToMatch": "哎呀 看到没 身份的象征"
+            },
+            {
+              "type": "speaker-action",
+              "description": "给他带玉"
+            },
+            {
+              "type": "line",
+              "line": "小心点啊，玉贵着呢，打碎了赔双倍价钱。",
+              "lineId": "ep78-s2-l7",
+              "textToMatch": "小心点啊 玉贵着呢 打碎了赔双倍价钱"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "记住了，你是最帅的。",
+              "lineId": "ep78-s2-l8",
+              "textToMatch": "记住了 你是最帅的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "除了秀才没人比你帅，但今天你比他帅，只限今天喔。",
+              "lineId": "ep78-s2-l9",
+              "textToMatch": "除了秀才没人比你帅 但今天你比他帅 只限今天喔"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "掌柜的掌柜的，板寸不用抹油了啊。",
+              "lineId": "ep78-s2-l10",
+              "textToMatch": "掌柜的掌柜的 板寸不用抹油了啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "啥不抹，早就抹了，现在给你洒点香水，没有抹油之前显得你这个人有点软弱，现在根根冲天，象征着积极向上的人生态度，香的很，香的很。",
+              "lineId": "ep78-s2-l11",
+              "textToMatch": "啥不抹 早就抹了 现在给你洒点香水 没有抹油之前显得你这个人有点软弱 现在根根冲天 象征着积极向上的人生态度 香的很 香的很"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "接下来，眉毛，眉毛。",
+              "lineId": "ep78-s2-l12",
+              "textToMatch": "接下来 眉毛 眉毛"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "干、干啥玩意儿？",
+              "lineId": "ep78-s2-l13",
+              "textToMatch": "干 干啥玩意儿"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "拿剪子"
+            },
+            {
+              "type": "line",
+              "line": "别动，别动，修正了，修正了。",
+              "lineId": "ep78-s2-l14",
+              "textToMatch": "别动 别动 修正了 修正了"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "切镜头到化妆后，众人唱：\"当当当当\""
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎，我这肚子以前显得挺累赘的，现在看起来还挺有安全感的是吧。",
+              "lineId": "ep78-s2-l15",
+              "textToMatch": "哎 我这肚子以前显得挺累赘的 现在看起来还挺有安全感的是吧"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "老白进"
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "安全感不能当饭吃，老爷们儿，就得有老爷们儿的气势，对不对，来，把这花叨上，",
+              "lineId": "ep78-s2-l16",
+              "textToMatch": "安全感不能当饭吃 老爷们儿 就得有老爷们儿的气势 对不对 来 把这花叨上"
+            },
+            {
+              "type": "speaker-action",
+              "description": "给大嘴一朵玫瑰花，刺了他一下"
+            },
+            {
+              "type": "line",
+              "line": "刺忘摘了，处理一下，处理一下。",
+              "lineId": "ep78-s2-l17",
+              "textToMatch": "刺忘摘了 处理一下 处理一下"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "大嘴，这个你拿着。",
+              "lineId": "ep78-s2-l18",
+              "textToMatch": "大嘴 这个你拿着"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "干啥玩意儿，我又不识字。",
+              "lineId": "ep78-s2-l19",
+              "textToMatch": "干啥玩意儿 我又不识字"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "这是看图说话，第一页上面都写满了甜言蜜语，早就画好了，就为了今天。",
+              "lineId": "ep78-s2-l20",
+              "textToMatch": "这是看图说话 第一页上面都写满了甜言蜜语 早就画好了 就为了今天"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "是吗？你这上面画得啥玩意儿啊，烧饼啊，月饼？",
+              "lineId": "ep78-s2-l21",
+              "textToMatch": "是吗 你这上面画得啥玩意儿啊 烧饼啊 月饼"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "这是月亮，就知道吃，翻到这，你就应该说'你比今天晚上的月亮还要美'。",
+              "lineId": "ep78-s2-l22",
+              "textToMatch": "这是月亮 就知道吃 翻到这 你就应该说 你比今天晚上的月亮还要美"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "别整那虚头巴脑的啦，蕙兰不是小郭，不吃这套。厄，不管咋说，谢谢啊。",
+              "lineId": "ep78-s2-l23",
+              "textToMatch": "别整那虚头巴脑的啦 蕙兰不是小郭 不吃这套 厄 不管咋说 谢谢啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "还有这个，你拿着，我写的戏，这是贵宾票，只有两张啊。",
+              "lineId": "ep78-s2-l24",
+              "textToMatch": "还有这个 你拿着 我写的戏 这是贵宾票 只有两张啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那你给我了，你咋办啊？",
+              "lineId": "ep78-s2-l25",
+              "textToMatch": "那你给我了 你咋办啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "只要你幸福，我们耳根子就清静了，加油啊。Yeah！",
+              "lineId": "ep78-s2-l26",
+              "textToMatch": "只要你幸福 我们耳根子就清静了 加油啊 Yeah"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "大嘴，我没啥好说的，只有一句话，马到成功。",
+              "lineId": "ep78-s2-l27",
+              "textToMatch": "大嘴 我没啥好说的 只有一句话 马到成功"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "功德圆满！",
+              "lineId": "ep78-s2-l28",
+              "textToMatch": "功德圆满"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "满园春色，色即是空、空穴来风……疯疯癫癫……",
+              "lineId": "ep78-s2-l29",
+              "textToMatch": "满园春色 色即是空 空穴来风 疯疯癫癫"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "说啥呢？",
+              "lineId": "ep78-s2-l30",
+              "textToMatch": "说啥呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "风花雪月。",
+              "lineId": "ep78-s2-l31",
+              "textToMatch": "风花雪月"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "风花雪月，就是它了啊，等好吧，我去了，等好吧。",
+              "lineId": "ep78-s2-l32",
+              "textToMatch": "风花雪月 就是它了啊 等好吧 我去了 等好吧"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "大嘴出，随即哎呀哎呀跑了回来"
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "咋了，这是干嘛了，这是？",
+              "lineId": "ep78-s2-l33",
+              "textToMatch": "咋了 这是干嘛了 这是"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "蕙兰进"
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "深沉状"
+            },
+            {
+              "type": "line",
+              "line": "嗨，请问找在下有啥事吗？",
+              "lineId": "ep78-s2-l34",
+              "textToMatch": "嗨 请问找在下有啥事吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "没找你，",
+              "lineId": "ep78-s2-l35",
+              "textToMatch": "没找你"
+            },
+            {
+              "type": "speaker-action",
+              "description": "对掌柜"
+            },
+            {
+              "type": "line",
+              "line": "哎，麻烦你帮我端两坛好酒到我屋去啊，谢谢啊，你们继续吧。",
+              "lineId": "ep78-s2-l36",
+              "textToMatch": "哎 麻烦你帮我端两坛好酒到我屋去啊 谢谢啊 你们继续吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我，我刚才表现咋样？",
+              "lineId": "ep78-s2-l37",
+              "textToMatch": "我 我刚才表现咋样"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "众人无可奈何笑"
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不用回答了，但是我下回，我一定能好的，我的原则就是，不求最好，但求更好。",
+              "lineId": "ep78-s2-l38",
+              "textToMatch": "不用回答了 但是我下回 我一定能好的 我的原则就是 不求最好 但求更好"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "大嘴啊，一会儿献花的时候，一定要注意表情，尤其是手，要兰花指啊。",
+              "lineId": "ep78-s2-l39",
+              "textToMatch": "大嘴啊 一会儿献花的时候 一定要注意表情 尤其是手 要兰花指啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "谁叫兰花指啊？",
+              "lineId": "ep78-s2-l40",
+              "textToMatch": "谁叫兰花指啊"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "老白示范，大嘴学，众人冷"
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你那是中风，回走，好好练。",
+              "lineId": "ep78-s2-l41",
+              "textToMatch": "你那是中风 回走 好好练"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那行，那个我练练兰花指，兰花指。",
+              "lineId": "ep78-s2-l42",
+              "textToMatch": "那行 那个我练练兰花指 兰花指"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNumber": 3,
+      "type": "normal",
+      "rawDescription": "【客房，夜】",
+      "location": "客房",
+      "timeOfDay": "夜",
+      "context": "",
+      "performances": [
+        {
+          "type": "action",
+          "description": "杨蕙兰斜躺在椅子上"
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "请进！",
+              "lineId": "ep78-s3-l1",
+              "textToMatch": "请进"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "大嘴进"
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "是你啊，放那吧",
+              "lineId": "ep78-s3-l2",
+              "textToMatch": "是你啊 放那吧"
+            },
+            {
+              "type": "reaction",
+              "reactor": "大嘴",
+              "description": "大嘴支支吾吾的不走"
+            },
+            {
+              "type": "line",
+              "line": "怎么啦，还有事吗？",
+              "lineId": "ep78-s3-l3",
+              "textToMatch": "怎么啦 还有事吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "没事，",
+              "lineId": "ep78-s3-l4",
+              "textToMatch": "没事"
+            },
+            {
+              "type": "speaker-action",
+              "description": "害羞，拿出一朵花"
+            },
+            {
+              "type": "line",
+              "line": "你喜欢花吗？",
+              "lineId": "ep78-s3-l5",
+              "textToMatch": "你喜欢花吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "要说不喜欢你会生气吗？",
+              "lineId": "ep78-s3-l6",
+              "textToMatch": "要说不喜欢你会生气吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不会……",
+              "lineId": "ep78-s3-l7",
+              "textToMatch": "不会"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我很不喜欢。你说这花在土里长得好好的，为什么要把它摘下来呢？就为了当几天的摆设？就无情地剥夺了它的生存权？你不觉得这样很残忍吗？",
+              "lineId": "ep78-s3-l8",
+              "textToMatch": "我很不喜欢 你说这花在土里长得好好的 为什么要把它摘下来呢 就为了当几天的摆设 就无情地剥夺了它的生存权 你不觉得这样很残忍吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "这又不是我摘的。那行，我回头给他种回去了啊。",
+              "lineId": "ep78-s3-l9",
+              "textToMatch": "这又不是我摘的 那行 我回头给他种回去了啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "算啦算啦算啦，在最灿烂的时候枯萎，也许就是它的宿命吧。",
+              "lineId": "ep78-s3-l10",
+              "textToMatch": "算啦算啦算啦 在最灿烂的时候枯萎 也许就是它的宿命吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你也信命啊，我跟你说，我也信啊，我会拿麻将牌算命，要不然我给你算一个？",
+              "lineId": "ep78-s3-l11",
+              "textToMatch": "你也信命啊 我跟你说 我也信啊 我会拿麻将牌算命 要不然我给你算一个"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "谢谢，我非常相信命运，但是并不迷信。",
+              "lineId": "ep78-s3-l12",
+              "textToMatch": "谢谢 我非常相信命运 但是并不迷信"
+            },
+            {
+              "type": "speaker-action",
+              "description": "做了请出的手势"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎，这手势我明白，",
+              "lineId": "ep78-s3-l13",
+              "textToMatch": "哎 这手势我明白"
+            },
+            {
+              "type": "speaker-action",
+              "description": "走，回头"
+            },
+            {
+              "type": "line",
+              "line": "还有最后一句话，你比今天晚上的月亮还……月亮……",
+              "lineId": "ep78-s3-l14",
+              "textToMatch": "还有最后一句话 你比今天晚上的月亮还 月亮"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我比月亮还月亮？",
+              "lineId": "ep78-s3-l15",
+              "textToMatch": "我比月亮还月亮"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "算了，回头再说吧，你忙你忙，我走了啊。",
+              "lineId": "ep78-s3-l16",
+              "textToMatch": "算了 回头再说吧 你忙你忙 我走了啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎，等一等，你想喝酒吗？",
+              "lineId": "ep78-s3-l17",
+              "textToMatch": "哎 等一等 你想喝酒吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "想。",
+              "lineId": "ep78-s3-l18",
+              "textToMatch": "想"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那就先清场吧，咱们俩聊天，你不希望有人旁听吧？",
+              "lineId": "ep78-s3-l19",
+              "textToMatch": "那就先清场吧 咱们俩聊天 你不希望有人旁听吧"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "大嘴出门对偷听的众人"
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你们先回去，先回去吧，啊。",
+              "lineId": "ep78-s3-l20",
+              "textToMatch": "你们先回去 先回去吧 啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "坐这吧。",
+              "lineId": "ep78-s3-l21",
+              "textToMatch": "坐这吧"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNumber": 4,
+      "type": "normal",
+      "rawDescription": "【大堂，夜】",
+      "location": "大堂",
+      "timeOfDay": "夜",
+      "context": "",
+      "performances": [
+        {
+          "type": "dialog",
+          "speaker": "莫小贝",
+          "performances": [
+            {
+              "type": "line",
+              "line": "饿死了饿死了饿死啦，什么时候才开饭？",
+              "lineId": "ep78-s4-l1",
+              "textToMatch": "饿死了饿死了饿死啦 什么时候才开饭"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不要吵啊，再吵又要罚你抄书，给我看看。",
+              "lineId": "ep78-s4-l2",
+              "textToMatch": "不要吵啊 再吵又要罚你抄书 给我看看"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "莫小贝",
+          "performances": [
+            {
+              "type": "line",
+              "line": "白大哥，我饿。",
+              "lineId": "ep78-s4-l3",
+              "textToMatch": "白大哥 我饿"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "再忍忍，大嘴正忙着呢，再不行谁给她炒点饭去。",
+              "lineId": "ep78-s4-l4",
+              "textToMatch": "再忍忍 大嘴正忙着呢 再不行谁给她炒点饭去"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我去吧，哎，锅子里有汤还有现成的汤圆和包子，吃什么呀？",
+              "lineId": "ep78-s4-l5",
+              "textToMatch": "我去吧 哎 锅子里有汤还有现成的汤圆和包子 吃什么呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "随便，垫吧垫吧就行，都不要走远了啊，随时等候吩咐。",
+              "lineId": "ep78-s4-l6",
+              "textToMatch": "随便 垫吧垫吧就行 都不要走远了啊 随时等候吩咐"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "吩咐啥啊，人现在正聊着呢，边喝边聊，放心吧，这回准没问题了。",
+              "lineId": "ep78-s4-l7",
+              "textToMatch": "吩咐啥啊 人现在正聊着呢 边喝边聊 放心吧 这回准没问题了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "未必，我觉得蕙兰的态度有点怪。",
+              "lineId": "ep78-s4-l8",
+              "textToMatch": "未必 我觉得蕙兰的态度有点怪"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你也看出来啦？",
+              "lineId": "ep78-s4-l9",
+              "textToMatch": "你也看出来啦"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "到底哪儿怪呢？",
+              "lineId": "ep78-s4-l10",
+              "textToMatch": "到底哪儿怪呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我也说不出来，就是感觉吧，她这次来了，目的绝对不单纯。",
+              "lineId": "ep78-s4-l11",
+              "textToMatch": "我也说不出来 就是感觉吧 她这次来了 目的绝对不单纯"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNumber": 5,
+      "type": "normal",
+      "rawDescription": "【客房，夜】",
+      "location": "客房",
+      "timeOfDay": "夜",
+      "context": "",
+      "performances": [
+        {
+          "type": "action",
+          "description": "大嘴倒酒，杨蕙兰一饮而尽，大嘴惊"
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "怎么啦？倒啊。",
+              "lineId": "ep78-s5-l1",
+              "textToMatch": "怎么啦 倒啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你喝得也太快了，这一下一下，这一坛酒马上就见底了。",
+              "lineId": "ep78-s5-l2",
+              "textToMatch": "你喝得也太快了 这一下一下 这一坛酒马上就见底了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "又不是我一个人喝的。",
+              "lineId": "ep78-s5-l3",
+              "textToMatch": "又不是我一个人喝的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我就喝了这一杯，这酒还是不错的哈，咋喝都不上头。",
+              "lineId": "ep78-s5-l4",
+              "textToMatch": "我就喝了这一杯 这酒还是不错的哈 咋喝都不上头"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "是吗？我怎么觉得头有点晕晕的？",
+              "lineId": "ep78-s5-l5",
+              "textToMatch": "是吗 我怎么觉得头有点晕晕的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "一气喝这么多，能不晕吗？坐这，要不，你歇会，我给你泡杯浓茶去。",
+              "lineId": "ep78-s5-l6",
+              "textToMatch": "一气喝这么多 能不晕吗 坐这 要不 你歇会 我给你泡杯浓茶去"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "等等，坐下，让我好好看看。",
+              "lineId": "ep78-s5-l7",
+              "textToMatch": "等等 坐下 让我好好看看"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "看啥呀？",
+              "lineId": "ep78-s5-l8",
+              "textToMatch": "看啥呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "看看你呀，快来，坐到我身边来",
+              "lineId": "ep78-s5-l9",
+              "textToMatch": "看看你呀 快来 坐到我身边来"
+            },
+            {
+              "type": "speaker-action",
+              "description": "大嘴不好意思地摇头"
+            },
+            {
+              "type": "line",
+              "line": "不听话是吧？",
+              "lineId": "ep78-s5-l10",
+              "textToMatch": "不听话是吧"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "大嘴坐过去"
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "大嘴哥哥，这块玉佩，成色不错嘛，谁送给你的呀？",
+              "lineId": "ep78-s5-l11",
+              "textToMatch": "大嘴哥哥 这块玉佩 成色不错嘛 谁送给你的呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "别人……",
+              "lineId": "ep78-s5-l12",
+              "textToMatch": "别人"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "别人，是什么人呀，是你的女朋友吗？",
+              "lineId": "ep78-s5-l13",
+              "textToMatch": "别人 是什么人呀 是你的女朋友吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "人家还没有女朋友了啦。",
+              "lineId": "ep78-s5-l14",
+              "textToMatch": "人家还没有女朋友了啦"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "没有，是不想找呢还是没有时间啊？",
+              "lineId": "ep78-s5-l15",
+              "textToMatch": "没有 是不想找呢还是没有时间啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "还有别的选项吗？",
+              "lineId": "ep78-s5-l16",
+              "textToMatch": "还有别的选项吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "别的选项？哎？是你不喜欢女孩子吧？",
+              "lineId": "ep78-s5-l17",
+              "textToMatch": "别的选项 哎 是你不喜欢女孩子吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "嗯？",
+              "lineId": "ep78-s5-l18",
+              "textToMatch": "嗯"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "怪不得鞋头上还镶朵花，头上还戴着首饰，还喷了香水？",
+              "lineId": "ep78-s5-l19",
+              "textToMatch": "怪不得鞋头上还镶朵花 头上还戴着首饰 还喷了香水"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不是我喷的，他们给我喷的，他们还给我拔眉毛，还给我打腮红呢。",
+              "lineId": "ep78-s5-l20",
+              "textToMatch": "不是我喷的 他们给我喷的 他们还给我拔眉毛 还给我打腮红呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "算了算了，别解释了。我呀，知道你一直在等着我，自我离开以后呢，我每天都在打喷嚏，严重的时候每天还要打几十个，我去看大夫，可人家说啥毛病也没有，我这才知道，一定是有个人在念叨着我。",
+              "lineId": "ep78-s5-l21",
+              "textToMatch": "算了算了 别解释了 我呀 知道你一直在等着我 自我离开以后呢 我每天都在打喷嚏 严重的时候每天还要打几十个 我去看大夫 可人家说啥毛病也没有 我这才知道 一定是有个人在念叨着我"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不，我没有……我以后尽量少提啊。",
+              "lineId": "ep78-s5-l22",
+              "textToMatch": "不 我没有 我以后尽量少提啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我没有生你的气，真的，我这次来啊，就是想问你，我想过要娶我吗？",
+              "lineId": "ep78-s5-l23",
+              "textToMatch": "我没有生你的气 真的 我这次来啊 就是想问你 我想过要娶我吗"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNumber": 6,
+      "type": "normal",
+      "rawDescription": "【男寝，夜】",
+      "location": "男寝",
+      "timeOfDay": "夜",
+      "context": "",
+      "performances": [
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哇塞，她也太不矜持了吧？",
+              "lineId": "ep78-s6-l1",
+              "textToMatch": "哇塞 她也太不矜持了吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "别插嘴，然后呢？",
+              "lineId": "ep78-s6-l2",
+              "textToMatch": "别插嘴 然后呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "然后我就向她鞠了个躬我就逃回来了。",
+              "lineId": "ep78-s6-l3",
+              "textToMatch": "然后我就向她鞠了个躬我就逃回来了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "有没有搞错啊，大哥，人家鼓起勇气向你表白，你二话不说就逃回来？",
+              "lineId": "ep78-s6-l4",
+              "textToMatch": "有没有搞错啊 大哥 人家鼓起勇气向你表白 你二话不说就逃回来"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "大嘴，你到底喝了多少酒啊？",
+              "lineId": "ep78-s6-l5",
+              "textToMatch": "大嘴 你到底喝了多少酒啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我……",
+              "lineId": "ep78-s6-l6",
+              "textToMatch": "我"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "众人",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我啥啊我？",
+              "lineId": "ep78-s6-l7",
+              "textToMatch": "我啥啊我"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我也不知道咋表达……行行行，你们先出去吧，啊。",
+              "lineId": "ep78-s6-l8",
+              "textToMatch": "我也不知道咋表达 行行行 你们先出去吧 啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我知道你心里很乱，但是今天晚上有可能是你这一生中最重要的一个晚上。",
+              "lineId": "ep78-s6-l9",
+              "textToMatch": "我知道你心里很乱 但是今天晚上有可能是你这一生中最重要的一个晚上"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "一旦把握不好，你有可能会后悔一辈子呀！",
+              "lineId": "ep78-s6-l10",
+              "textToMatch": "一旦把握不好 你有可能会后悔一辈子呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我，我知道，但是我做不到啊。",
+              "lineId": "ep78-s6-l11",
+              "textToMatch": "我 我知道 但是我做不到啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你不会不喜欢蕙兰了吧？",
+              "lineId": "ep78-s6-l12",
+              "textToMatch": "你不会不喜欢蕙兰了吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "怎么可能呢？就刚才那一幕，我做白日梦都想不出来啊！",
+              "lineId": "ep78-s6-l13",
+              "textToMatch": "怎么可能呢 就刚才那一幕 我做白日梦都想不出来啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那你会不会是太兴奋了？",
+              "lineId": "ep78-s6-l14",
+              "textToMatch": "那你会不会是太兴奋了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不是兴奋，是恐慌啊，你看她喝了那么些酒，脸也喝红了，眼睛也喝花了，嘴也喝得打瓢了，谁知道她说的是不是酒话啊。",
+              "lineId": "ep78-s6-l15",
+              "textToMatch": "不是兴奋 是恐慌啊 你看她喝了那么些酒 脸也喝红了 眼睛也喝花了 嘴也喝得打瓢了 谁知道她说的是不是酒话啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不可能，男的喝多了容易占点小便宜，人一个姑娘长得又那么漂亮，图你啥啊。",
+              "lineId": "ep78-s6-l16",
+              "textToMatch": "不可能 男的喝多了容易占点小便宜 人一个姑娘长得又那么漂亮 图你啥啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不知道哇，我现在就是害怕呀，你说，我如果真答应娶她，回来高兴一宿，第二天早上起来，她酒醒了一反悔，那你说我不得伤心一辈子啊。",
+              "lineId": "ep78-s6-l17",
+              "textToMatch": "不知道哇 我现在就是害怕呀 你说 我如果真答应娶她 回来高兴一宿 第二天早上起来 她酒醒了一反悔 那你说我不得伤心一辈子啊"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "众人到一边商议"
+        },
+        {
+          "type": "dialog",
+          "speaker": "莫小贝",
+          "performances": [
+            {
+              "type": "line",
+              "line": "大嘴叔，我觉得你这笔啊，算得不清楚。",
+              "lineId": "ep78-s6-l18",
+              "textToMatch": "大嘴叔 我觉得你这笔啊 算得不清楚"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "小贝，大人说话小孩不要插嘴。",
+              "lineId": "ep78-s6-l19",
+              "textToMatch": "小贝 大人说话小孩不要插嘴"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你接着说。",
+              "lineId": "ep78-s6-l20",
+              "textToMatch": "你接着说"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "莫小贝",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你看哪，你要是答应那她反悔的机率呢，就是一半对一半，你要是不答应呢，那她反悔的机率就是百分之一百，五十对一百，如果是我，我就选择答应。",
+              "lineId": "ep78-s6-l21",
+              "textToMatch": "你看哪 你要是答应那她反悔的机率呢 就是一半对一半 你要是不答应呢 那她反悔的机率就是百分之一百 五十对一百 如果是我 我就选择答应"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎呀！莫小贝，可以啊你，冲你这句话，剩下的那五百遍不用抄了。",
+              "lineId": "ep78-s6-l22",
+              "textToMatch": "哎呀 莫小贝 可以啊你 冲你这句话 剩下的那五百遍不用抄了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "莫小贝",
+          "performances": [
+            {
+              "type": "line",
+              "line": "真的？小郭姐姐，你太伟大了！",
+              "lineId": "ep78-s6-l23",
+              "textToMatch": "真的 小郭姐姐 你太伟大了"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "大嘴沉思"
+        }
+      ]
+    },
+    {
+      "sceneNumber": 7,
+      "type": "normal",
+      "rawDescription": "【客房，夜】",
+      "location": "客房",
+      "timeOfDay": "夜",
+      "context": "",
+      "performances": [
+        {
+          "type": "action",
+          "description": "杨蕙兰一个人在喝酒，大嘴进"
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "有事吗？",
+              "lineId": "ep78-s7-l1",
+              "textToMatch": "有事吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "有，你刚才不是问我……",
+              "lineId": "ep78-s7-l2",
+              "textToMatch": "有 你刚才不是问我"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "没问过，过了这个村就没那个店了，这个说法你没听说过吗？",
+              "lineId": "ep78-s7-l3",
+              "textToMatch": "没问过 过了这个村就没那个店了 这个说法你没听说过吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不是还有一种说法吗？叫柳暗花明又一村。",
+              "lineId": "ep78-s7-l4",
+              "textToMatch": "不是还有一种说法吗 叫柳暗花明又一村"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哈哈，我想你大概忘了，我以前有多凶残。",
+              "lineId": "ep78-s7-l5",
+              "textToMatch": "哈哈 我想你大概忘了 我以前有多凶残"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "谁都有说错话做错事的时候，你可以打我骂我但你不能不要我。",
+              "lineId": "ep78-s7-l6",
+              "textToMatch": "谁都有说错话做错事的时候 你可以打我骂我但你不能不要我"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "门外"
+            },
+            {
+              "type": "line",
+              "line": "坏了，这句话就能把她感动成这样。",
+              "lineId": "ep78-s7-l7",
+              "textToMatch": "坏了 这句话就能把她感动成这样"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "众人",
+          "performances": [
+            {
+              "type": "line",
+              "line": "嘘……",
+              "lineId": "ep78-s7-l8",
+              "textToMatch": "嘘"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "从我第一次见到你，我心里就没别人了，我知道这样挺傻的，可是我乐意，我一想起你，我的心里就暖暖的，干啥都高兴，就这老白还笑话我呢，他说冬天都不用烧炕，想你就行了，还省柴禾了。",
+              "lineId": "ep78-s7-l9",
+              "textToMatch": "从我第一次见到你 我心里就没别人了 我知道这样挺傻的 可是我乐意 我一想起你 我的心里就暖暖的 干啥都高兴 就这老白还笑话我呢 他说冬天都不用烧炕 想你就行了 还省柴禾了"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "杨笑"
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你别笑了，我说的是真的，只要你跟我在一起……",
+              "lineId": "ep78-s7-l10",
+              "textToMatch": "你别笑了 我说的是真的 只要你跟我在一起"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "杨捂住了他的嘴巴"
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我知道，你是我这辈子见过最好的男人，心里善良，为人又很正直。",
+              "lineId": "ep78-s7-l11",
+              "textToMatch": "我知道 你是我这辈子见过最好的男人 心里善良 为人又很正直"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不要说但是，还有可是，还有然而 but 啥的，我是真心的。",
+              "lineId": "ep78-s7-l12",
+              "textToMatch": "不要说但是 还有可是 还有然而 but 啥的 我是真心的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我知道，谢谢。",
+              "lineId": "ep78-s7-l13",
+              "textToMatch": "我知道 谢谢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "就是谢谢啊？",
+              "lineId": "ep78-s7-l14",
+              "textToMatch": "就是谢谢啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "非常感谢。好吧，如果还有酒，我们可以继续讨论这个话题。",
+              "lineId": "ep78-s7-l15",
+              "textToMatch": "非常感谢 好吧 如果还有酒 我们可以继续讨论这个话题"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "酒，有，你等着，要多少有多少，我给你拿去。",
+              "lineId": "ep78-s7-l16",
+              "textToMatch": "酒 有 你等着 要多少有多少 我给你拿去"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNumber": 8,
+      "type": "normal",
+      "rawDescription": "【大堂，夜】",
+      "location": "大堂",
+      "timeOfDay": "夜",
+      "context": "",
+      "performances": [
+        {
+          "type": "action",
+          "description": "大嘴冲下来拿酒"
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎……这才多大会儿，已经喝了两大坛子，还喝啊？",
+              "lineId": "ep78-s8-l1",
+              "textToMatch": "哎 这才多大会儿 已经喝了两大坛子 还喝啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "蕙兰要喝，我给钱啊。",
+              "lineId": "ep78-s8-l2",
+              "textToMatch": "蕙兰要喝 我给钱啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不是钱的问题，拿过来，哪有你们俩这么谈恋爱的啊。",
+              "lineId": "ep78-s8-l3",
+              "textToMatch": "不是钱的问题 拿过来 哪有你们俩这么谈恋爱的啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "就是呢，人家谈恋爱都是花前月下你浓我浓的，你这可倒好，酒逢知己千杯少了。",
+              "lineId": "ep78-s8-l4",
+              "textToMatch": "就是呢 人家谈恋爱都是花前月下你浓我浓的 你这可倒好 酒逢知己千杯少了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "只要蕙兰要，让我干啥都行。",
+              "lineId": "ep78-s8-l5",
+              "textToMatch": "只要蕙兰要 让我干啥都行"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "大嘴",
+              "lineId": "ep78-s8-l6",
+              "textToMatch": "大嘴"
+            },
+            {
+              "type": "speaker-action",
+              "description": "拦住上楼的大嘴"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "干啥啊你放手！",
+              "lineId": "ep78-s8-l7",
+              "textToMatch": "干啥啊你放手"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "大嘴你信我一句，蕙兰绝对有问题。",
+              "lineId": "ep78-s8-l8",
+              "textToMatch": "大嘴你信我一句 蕙兰绝对有问题"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "有啥问题啊？",
+              "lineId": "ep78-s8-l9",
+              "textToMatch": "有啥问题啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我也不知道，但是我敢肯定啊，这绝对不是正常的恋爱状态。",
+              "lineId": "ep78-s8-l10",
+              "textToMatch": "我也不知道 但是我敢肯定啊 这绝对不是正常的恋爱状态"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "秀才你看呢？",
+              "lineId": "ep78-s8-l11",
+              "textToMatch": "秀才你看呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "她的眼神你有没有注意到？",
+              "lineId": "ep78-s8-l12",
+              "textToMatch": "她的眼神你有没有注意到"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "注意了，眼睛里有血丝，还有点肿，对了，眼角多点鱼尾纹啥的。",
+              "lineId": "ep78-s8-l13",
+              "textToMatch": "注意了 眼睛里有血丝 还有点肿 对了 眼角多点鱼尾纹啥的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不说那个，我是说，当她注视到你的时候，你是什么感觉？",
+              "lineId": "ep78-s8-l14",
+              "textToMatch": "不说那个 我是说 当她注视到你的时候 你是什么感觉"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "觉得挺舒服的。",
+              "lineId": "ep78-s8-l15",
+              "textToMatch": "觉得挺舒服的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "有没有心动？",
+              "lineId": "ep78-s8-l16",
+              "textToMatch": "有没有心动"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "动了，动得挺厉害的，轰隆轰隆的，耳鸣了都。",
+              "lineId": "ep78-s8-l17",
+              "textToMatch": "动了 动得挺厉害的 轰隆轰隆的 耳鸣了都"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我是说，她的眼睛里有没有那种看起来很微弱，但却是很动人的光芒？",
+              "lineId": "ep78-s8-l18",
+              "textToMatch": "我是说 她的眼睛里有没有那种看起来很微弱 但却是很动人的光芒"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "又不是猫头鹰，要啥光啊？咋的啦，你们有啥话你们说，别整那表情。",
+              "lineId": "ep78-s8-l19",
+              "textToMatch": "又不是猫头鹰 要啥光啊 咋的啦 你们有啥话你们说 别整那表情"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "这样吧，你要去就去，我们不拦着，但是我给你一句忠告，别抱太大希望。",
+              "lineId": "ep78-s8-l20",
+              "textToMatch": "这样吧 你要去就去 我们不拦着 但是我给你一句忠告 别抱太大希望"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "行了，你们也甭劝我了，我知道自个人在干啥，你说都等这么长时间了，是好是坏总得有个结果吧？",
+              "lineId": "ep78-s8-l21",
+              "textToMatch": "行了 你们也甭劝我了 我知道自个人在干啥 你说都等这么长时间了 是好是坏总得有个结果吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "行，那你就去吧，祝你好运。",
+              "lineId": "ep78-s8-l22",
+              "textToMatch": "行 那你就去吧 祝你好运"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "大嘴搬着酒坛子上楼"
+        }
+      ]
+    },
+    {
+      "sceneNumber": 9,
+      "type": "normal",
+      "rawDescription": "【大堂，昼】",
+      "location": "大堂",
+      "timeOfDay": "昼",
+      "context": "",
+      "performances": [
+        {
+          "type": "action",
+          "description": "大嘴和蕙兰搂在一起睡着了，两人醒，蕙兰追大嘴下楼"
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "呀啊啊啊！",
+              "lineId": "ep78-s9-l1",
+              "textToMatch": "呀啊啊啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "怎么了？怎么了这是？啊蕙兰？",
+              "lineId": "ep78-s9-l2",
+              "textToMatch": "怎么了 怎么了这是 啊蕙兰"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "闪开闪开！大嘴，你这个无耻淫贼！",
+              "lineId": "ep78-s9-l3",
+              "textToMatch": "闪开闪开 大嘴 你这个无耻淫贼"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我真的啥都没干呐，我发誓，我啥都没干呐！",
+              "lineId": "ep78-s9-l4",
+              "textToMatch": "我真的啥都没干呐 我发誓 我啥都没干呐"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你以为我会相信你吗？",
+              "lineId": "ep78-s9-l5",
+              "textToMatch": "你以为我会相信你吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "昨天晚上，我把酒拿上去，你咕嘟咕嘟你就喝了半坛子，我看你还要接着喝，赶紧抢过来，我咕嘟把后半坛给喝了，之后我就人事不醒了。",
+              "lineId": "ep78-s9-l6",
+              "textToMatch": "昨天晚上 我把酒拿上去 你咕嘟咕嘟你就喝了半坛子 我看你还要接着喝 赶紧抢过来 我咕嘟把后半坛给喝了 之后我就人事不醒了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那我怎么会在你怀里？",
+              "lineId": "ep78-s9-l7",
+              "textToMatch": "那我怎么会在你怀里"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎呀呀呀，可以啊，小胖子，很会把握机遇喔。",
+              "lineId": "ep78-s9-l8",
+              "textToMatch": "哎呀呀呀 可以啊 小胖子 很会把握机遇喔"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我跟你说，我昨晚上真是喝多了，我真的不是……",
+              "lineId": "ep78-s9-l9",
+              "textToMatch": "我跟你说 我昨晚上真是喝多了 我真的不是"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "别解释了，他这不是第一次了已经。",
+              "lineId": "ep78-s9-l10",
+              "textToMatch": "别解释了 他这不是第一次了已经"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我跟你说，上回那是意外，那是个女骗子她想骗我，给我设的套啊。",
+              "lineId": "ep78-s9-l11",
+              "textToMatch": "我跟你说 上回那是意外 那是个女骗子她想骗我 给我设的套啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "废话少说，你给我过来！",
+              "lineId": "ep78-s9-l12",
+              "textToMatch": "废话少说 你给我过来"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎呀，这大早上的就玩老鹰抓小鸡啊，来啊，我给你抓住了，给给给。",
+              "lineId": "ep78-s9-l13",
+              "textToMatch": "哎呀 这大早上的就玩老鹰抓小鸡啊 来啊 我给你抓住了 给给给"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "杨出手刀，老白上前抓住"
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "放手，同样的话我不想说第二遍！",
+              "lineId": "ep78-s9-l14",
+              "textToMatch": "放手 同样的话我不想说第二遍"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎呀，老白，你有没有搞错啊，这是人家的家务事，你跟着瞎凑什么热闹？",
+              "lineId": "ep78-s9-l15",
+              "textToMatch": "哎呀 老白 你有没有搞错啊 这是人家的家务事 你跟着瞎凑什么热闹"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "家务事，家务事用得着使手刀吗？",
+              "lineId": "ep78-s9-l16",
+              "textToMatch": "家务事 家务事用得着使手刀吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "啥啥啥，啥刀？",
+              "lineId": "ep78-s9-l17",
+              "textToMatch": "啥啥啥 啥刀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "西域失传已久的一种武功啊，就你这身板，挨上一掌，小命不保。",
+              "lineId": "ep78-s9-l18",
+              "textToMatch": "西域失传已久的一种武功啊 就你这身板 挨上一掌 小命不保"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "没那么夸张，我才练到第三层，最多也就是伤筋断骨，看刀！",
+              "lineId": "ep78-s9-l19",
+              "textToMatch": "没那么夸张 我才练到第三层 最多也就是伤筋断骨 看刀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "点穴手！",
+              "lineId": "ep78-s9-l20",
+              "textToMatch": "点穴手"
+            },
+            {
+              "type": "speaker-action",
+              "description": "点住杨蕙兰"
+            },
+            {
+              "type": "line",
+              "line": "放你可以，但是你必须保证不许再伤人，否则的话我还点你，明白你就眨眨眼……解穴手！",
+              "lineId": "ep78-s9-l21",
+              "textToMatch": "放你可以 但是你必须保证不许再伤人 否则的话我还点你 明白你就眨眨眼 解穴手"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "李大嘴，我这次放了你，以后你给我老实点儿！",
+              "lineId": "ep78-s9-l22",
+              "textToMatch": "李大嘴 我这次放了你 以后你给我老实点儿"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "蕙兰，咱俩昨晚不都说好了吗？",
+              "lineId": "ep78-s9-l23",
+              "textToMatch": "蕙兰 咱俩昨晚不都说好了吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "昨天是昨天，所有的话都是酒话，统统不算数！",
+              "lineId": "ep78-s9-l24",
+              "textToMatch": "昨天是昨天 所有的话都是酒话 统统不算数"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "绝望"
+            },
+            {
+              "type": "line",
+              "line": "那个，你和我咋说的，我咋说的……",
+              "lineId": "ep78-s9-l25",
+              "textToMatch": "那个 你和我咋说的 我咋说的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "笑"
+            },
+            {
+              "type": "line",
+              "line": "杨小姐，你这么做不合适，非常非常的不合适。大嘴为了你，放弃了一切的机会，前不久还有个女孩子很喜欢他，各方面条件都很不错，可是他为了你，就是不动心。",
+              "lineId": "ep78-s9-l26",
+              "textToMatch": "杨小姐 你这么做不合适 非常非常的不合适 大嘴为了你 放弃了一切的机会 前不久还有个女孩子很喜欢他 各方面条件都很不错 可是他为了你 就是不动心"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你说的是那女飞贼吧？",
+              "lineId": "ep78-s9-l27",
+              "textToMatch": "你说的是那女飞贼吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "这是题外话。但是他为了你可以不顾一切。",
+              "lineId": "ep78-s9-l28",
+              "textToMatch": "这是题外话 但是他为了你可以不顾一切"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "如果我是你的话，即使不动心，我也不会拿他耍着玩。",
+              "lineId": "ep78-s9-l29",
+              "textToMatch": "如果我是你的话 即使不动心 我也不会拿他耍着玩"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我跟你讲，自从你走了之后，大嘴茶不思饭不想，每天早上第一句话就是……",
+              "lineId": "ep78-s9-l30",
+              "textToMatch": "我跟你讲 自从你走了之后 大嘴茶不思饭不想 每天早上第一句话就是"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "昨晚我又梦见蕙兰了。",
+              "lineId": "ep78-s9-l31",
+              "textToMatch": "昨晚我又梦见蕙兰了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "众人",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我跟你讲做为一个男人……",
+              "lineId": "ep78-s9-l32",
+              "textToMatch": "我跟你讲做为一个男人"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "众人七嘴八舌"
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "大声"
+            },
+            {
+              "type": "line",
+              "line": "可我已经嫁人啦！",
+              "lineId": "ep78-s9-l33",
+              "textToMatch": "可我已经嫁人啦"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "众人面面相觑"
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你刚才说的啥？",
+              "lineId": "ep78-s9-l34",
+              "textToMatch": "你刚才说的啥"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我已经嫁人了，你没听错，还有什么问题吗？",
+              "lineId": "ep78-s9-l35",
+              "textToMatch": "我已经嫁人了 你没听错 还有什么问题吗"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "大嘴似笑非笑，似哭非哭，踉跄着走向后院，镜头切换大嘴和蕙兰的各种回忆"
+        },
+        {
+          "type": "dialog",
+          "speaker": "众人",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "唱"
+            },
+            {
+              "type": "line",
+              "line": "不要问，不要说，一切尽在不言中，这一刻偎着烛光让我们静静地度过，莫回首，莫回头，让我唱起这首歌，这一刻，泪水轻轻的滑落，愿心中，永远留着我的笑容，伴我走过每一个春夏秋冬……",
+              "lineId": "ep78-s9-l36",
+              "textToMatch": "不要问 不要说 一切尽在不言中 这一刻偎着烛光让我们静静地度过 莫回首 莫回头 让我唱起这首歌 这一刻 泪水轻轻的滑落 愿心中 永远留着我的笑容 伴我走过每一个春夏秋冬"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNumber": 10,
+      "type": "cutscene",
+      "rawDescription": "【过场，恋爱记】",
+      "cutSceneName": "恋爱记",
+      "plot": "治腿记",
+      "performances": []
+    },
+    {
+      "sceneNumber": 11,
+      "type": "normal",
+      "rawDescription": "【后院，昼】",
+      "location": "后院",
+      "timeOfDay": "昼",
+      "context": "",
+      "performances": [
+        {
+          "type": "action",
+          "description": "大嘴发疯似地打着拳击"
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "大嘴啊，你有什么话别憋着，赶紧说出来啊。",
+              "lineId": "ep78-s11-l1",
+              "textToMatch": "大嘴啊 你有什么话别憋着 赶紧说出来啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我没憋着，以后不许在我面前提蕙兰，一个字也不许提。",
+              "lineId": "ep78-s11-l2",
+              "textToMatch": "我没憋着 以后不许在我面前提蕙兰 一个字也不许提"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你也不许提，提一次罚二十文。",
+              "lineId": "ep78-s11-l3",
+              "textToMatch": "你也不许提 提一次罚二十文"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "就这么定了，我以前一直以为，离开了蕙兰我根本活不下去……",
+              "lineId": "ep78-s11-l4",
+              "textToMatch": "就这么定了 我以前一直以为 离开了蕙兰我根本活不下去"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "众人",
+          "performances": [
+            {
+              "type": "line",
+              "line": "二十文！",
+              "lineId": "ep78-s11-l5",
+              "textToMatch": "二十文"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "其实我只不过是她众多追求者中最平庸的一个……",
+              "lineId": "ep78-s11-l6",
+              "textToMatch": "其实我只不过是她众多追求者中最平庸的一个"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "众人",
+          "performances": [
+            {
+              "type": "line",
+              "line": "四十文！",
+              "lineId": "ep78-s11-l7",
+              "textToMatch": "四十文"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "对我来说，她只是平淡生活中的一个调味品而已。",
+              "lineId": "ep78-s11-l8",
+              "textToMatch": "对我来说 她只是平淡生活中的一个调味品而已"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "众人",
+          "performances": [
+            {
+              "type": "line",
+              "line": "六十文！",
+              "lineId": "ep78-s11-l9",
+              "textToMatch": "六十文"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "想通了这个就想通了一切，我以前以为我等的是她，其实我等的只是一个准确答案而已。",
+              "lineId": "ep78-s11-l10",
+              "textToMatch": "想通了这个就想通了一切 我以前以为我等的是她 其实我等的只是一个准确答案而已"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "众人",
+          "performances": [
+            {
+              "type": "line",
+              "line": "八十文！",
+              "lineId": "ep78-s11-l11",
+              "textToMatch": "八十文"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "虽然我这次失败了，但是至少我解脱了。Yeah！",
+              "lineId": "ep78-s11-l12",
+              "textToMatch": "虽然我这次失败了 但是至少我解脱了 Yeah"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "众人",
+          "performances": [
+            {
+              "type": "line",
+              "line": "一百文。",
+              "lineId": "ep78-s11-l13",
+              "textToMatch": "一百文"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "对佟"
+            },
+            {
+              "type": "line",
+              "line": "银子给你，帮我寻摸一个好姑娘。呀！啊！",
+              "lineId": "ep78-s11-l14",
+              "textToMatch": "银子给你 帮我寻摸一个好姑娘 呀 啊"
+            },
+            {
+              "type": "speaker-action",
+              "description": "跑出去"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "大嘴的话你们信吗？",
+              "lineId": "ep78-s11-l15",
+              "textToMatch": "大嘴的话你们信吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "众人",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不信。",
+              "lineId": "ep78-s11-l16",
+              "textToMatch": "不信"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那蕙兰的话呢？",
+              "lineId": "ep78-s11-l17",
+              "textToMatch": "那蕙兰的话呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "如果她真的嫁了人，还回来干什么？",
+              "lineId": "ep78-s11-l18",
+              "textToMatch": "如果她真的嫁了人 还回来干什么"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNumber": 12,
+      "type": "normal",
+      "rawDescription": "【大堂，昼】",
+      "location": "大堂",
+      "timeOfDay": "昼",
+      "context": "",
+      "performances": [
+        {
+          "type": "action",
+          "description": "杨欲走"
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎，等等等，你这就要走了，你也不跟大嘴打声招呼了？",
+              "lineId": "ep78-s12-l1",
+              "textToMatch": "哎 等等等 你这就要走了 你也不跟大嘴打声招呼了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我觉得没有这个必要了吧？",
+              "lineId": "ep78-s12-l2",
+              "textToMatch": "我觉得没有这个必要了吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那你好歹跟人家说一声嘛。你放心，大嘴已经对你彻底没有兴趣了。",
+              "lineId": "ep78-s12-l3",
+              "textToMatch": "那你好歹跟人家说一声嘛 你放心 大嘴已经对你彻底没有兴趣了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "希望如此。哎，你知道最近的万永李票庄在哪儿吗？",
+              "lineId": "ep78-s12-l4",
+              "textToMatch": "希望如此 哎 你知道最近的万永李票庄在哪儿吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "最近的呀，好象十八里铺有一家吧。",
+              "lineId": "ep78-s12-l5",
+              "textToMatch": "最近的呀 好象十八里铺有一家吧"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "大嘴出，端着菜"
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "Hello，may I help you？",
+              "lineId": "ep78-s12-l6",
+              "textToMatch": "Hello may I help you"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我身上没零钱了，就剩这几张银票了，最近的钱庄离这都有二百多里。",
+              "lineId": "ep78-s12-l7",
+              "textToMatch": "我身上没零钱了 就剩这几张银票了 最近的钱庄离这都有二百多里"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎呀，想换点碎银子是吧？自己想办法吧。呵哈哈。",
+              "lineId": "ep78-s12-l8",
+              "textToMatch": "哎呀 想换点碎银子是吧 自己想办法吧 呵哈哈"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎，我去我去，正好掌柜的要我到十八里铺买点香去，五十两够了吧，行，那我先去了啊，大嘴，你看看店啊。",
+              "lineId": "ep78-s12-l9",
+              "textToMatch": "哎 我去我去 正好掌柜的要我到十八里铺买点香去 五十两够了吧 行 那我先去了啊 大嘴 你看看店啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎，怎么的，想吃点啥啊",
+              "lineId": "ep78-s12-l10",
+              "textToMatch": "哎 怎么的 想吃点啥啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "随便，有没有红烧牛肉面？",
+              "lineId": "ep78-s12-l11",
+              "textToMatch": "随便 有没有红烧牛肉面"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "想吃面啊，有啊，八文钱一碗，你得付现钱，不然就得饿着。",
+              "lineId": "ep78-s12-l12",
+              "textToMatch": "想吃面啊 有啊 八文钱一碗 你得付现钱 不然就得饿着"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你原来在我心里呀，是这么大，",
+              "lineId": "ep78-s12-l13",
+              "textToMatch": "你原来在我心里呀 是这么大"
+            },
+            {
+              "type": "speaker-action",
+              "description": "比划"
+            },
+            {
+              "type": "line",
+              "line": "现在，就这么大。",
+              "lineId": "ep78-s12-l14",
+              "textToMatch": "现在 就这么大"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你原来在我心里呀这么大，",
+              "lineId": "ep78-s12-l15",
+              "textToMatch": "你原来在我心里呀这么大"
+            },
+            {
+              "type": "speaker-action",
+              "description": "比划"
+            },
+            {
+              "type": "line",
+              "line": "现在，",
+              "lineId": "ep78-s12-l16",
+              "textToMatch": "现在"
+            },
+            {
+              "type": "speaker-action",
+              "description": "吹口气"
+            },
+            {
+              "type": "line",
+              "line": "没了，呵呵呵。",
+              "lineId": "ep78-s12-l17",
+              "textToMatch": "没了 呵呵呵"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我倒是挺喜欢你的幽默感的。",
+              "lineId": "ep78-s12-l18",
+              "textToMatch": "我倒是挺喜欢你的幽默感的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我没跟你开玩笑，真的，我现在对你一点感觉都没有了。",
+              "lineId": "ep78-s12-l19",
+              "textToMatch": "我没跟你开玩笑 真的 我现在对你一点感觉都没有了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "看着我，注视着我的眼睛，不要分神",
+              "lineId": "ep78-s12-l20",
+              "textToMatch": "看着我 注视着我的眼睛 不要分神"
+            },
+            {
+              "type": "speaker-action",
+              "description": "哼"
+            },
+            {
+              "type": "line",
+              "line": "你撒谎。",
+              "lineId": "ep78-s12-l21",
+              "textToMatch": "你撒谎"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "蕙兰同志，你感觉不要这么好嘛，你是不错，但比你好的有的是，你信不信，我现在往门口我摆一 Pose，吹个口哨，那女孩一堆一堆往我身上扑啊。",
+              "lineId": "ep78-s12-l22",
+              "textToMatch": "蕙兰同志 你感觉不要这么好嘛 你是不错 但比你好的有的是 你信不信 我现在往门口我摆一 Pose 吹个口哨 那女孩一堆一堆往我身上扑啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "好啊，那你现在就出去找个给我看看，你要是找着了，我就信了你。",
+              "lineId": "ep78-s12-l23",
+              "textToMatch": "好啊 那你现在就出去找个给我看看 你要是找着了 我就信了你"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "看那个，感觉好象还不错哎。",
+              "lineId": "ep78-s12-l24",
+              "textToMatch": "看那个 感觉好象还不错哎"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "太胖了，你说我俩一对胖子，结果生出一搞相扑的。活不到四十岁就得归西……",
+              "lineId": "ep78-s12-l25",
+              "textToMatch": "太胖了 你说我俩一对胖子 结果生出一搞相扑的 活不到四十岁就得归西"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那个挺瘦的。",
+              "lineId": "ep78-s12-l26",
+              "textToMatch": "那个挺瘦的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那个瘦是瘦，就是太难看了……那家伙，脸煞白，眼睛还乌黑的，这半夜醒过来还不得吓死谁。",
+              "lineId": "ep78-s12-l27",
+              "textToMatch": "那个瘦是瘦 就是太难看了 那家伙 脸煞白 眼睛还乌黑的 这半夜醒过来还不得吓死谁"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那个那个？",
+              "lineId": "ep78-s12-l28",
+              "textToMatch": "那个那个"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "别瞎指，人家才十三。",
+              "lineId": "ep78-s12-l29",
+              "textToMatch": "别瞎指 人家才十三"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那个是成年呐，快看。",
+              "lineId": "ep78-s12-l30",
+              "textToMatch": "那个是成年呐 快看"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "这个倒是成年，儿子都快结婚了，我刚好，娶回来直接当爷爷了。",
+              "lineId": "ep78-s12-l31",
+              "textToMatch": "这个倒是成年 儿子都快结婚了 我刚好 娶回来直接当爷爷了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那个，那个，快看。",
+              "lineId": "ep78-s12-l32",
+              "textToMatch": "那个 那个 快看"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎呀，太丑了，一脸苦相，那家伙一看就克夫……那个倒是喜庆，你看你看，就是一天到晚就知道傻笑……那个更不行了，那家伙太严肃了，一脸国仇家恨的，你看你看。",
+              "lineId": "ep78-s12-l33",
+              "textToMatch": "哎呀 太丑了 一脸苦相 那家伙一看就克夫 那个倒是喜庆 你看你看 就是一天到晚就知道傻笑 那个更不行了 那家伙太严肃了 一脸国仇家恨的 你看你看"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "行了吧，还挑肥拣瘦的，就你这条件，人家不挑你就不错了。",
+              "lineId": "ep78-s12-l34",
+              "textToMatch": "行了吧 还挑肥拣瘦的 就你这条件 人家不挑你就不错了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "别逗了，你不喜欢我，不意味着别人也不喜欢我呀。",
+              "lineId": "ep78-s12-l35",
+              "textToMatch": "别逗了 你不喜欢我 不意味着别人也不喜欢我呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那你找个女朋友给我看看？要么这样，第一个经过的女性，你就……",
+              "lineId": "ep78-s12-l36",
+              "textToMatch": "那你找个女朋友给我看看 要么这样 第一个经过的女性 你就"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "还必须是得未婚，还得漂亮，还得贤蕙，还得知道疼人……",
+              "lineId": "ep78-s12-l37",
+              "textToMatch": "还必须是得未婚 还得漂亮 还得贤蕙 还得知道疼人"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "嘘，好象来人了，好好表现，",
+              "lineId": "ep78-s12-l38",
+              "textToMatch": "嘘 好象来人了 好好表现"
+            },
+            {
+              "type": "speaker-action",
+              "description": "拿玫瑰花给大嘴"
+            },
+            {
+              "type": "line",
+              "line": "不要让我看扁了啊，快去。",
+              "lineId": "ep78-s12-l39",
+              "textToMatch": "不要让我看扁了啊 快去"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "无双走了过来"
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎呀我的妈呀，干嘛，你让我过去？",
+              "lineId": "ep78-s12-l40",
+              "textToMatch": "哎呀我的妈呀 干嘛 你让我过去"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那个漂亮吗？贤蕙吗？是不是未婚啊？",
+              "lineId": "ep78-s12-l41",
+              "textToMatch": "那个漂亮吗 贤蕙吗 是不是未婚啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "兔子还不吃窝边草呢。",
+              "lineId": "ep78-s12-l42",
+              "textToMatch": "兔子还不吃窝边草呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "别，认怂了啊。",
+              "lineId": "ep78-s12-l43",
+              "textToMatch": "别 认怂了啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "认怂？你瞧好吧！",
+              "lineId": "ep78-s12-l44",
+              "textToMatch": "认怂 你瞧好吧"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "大嘴对无双一个劲使眼色"
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "惊"
+            },
+            {
+              "type": "line",
+              "line": "是不是出了什么事儿？",
+              "lineId": "ep78-s12-l45",
+              "textToMatch": "是不是出了什么事儿"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "没事，我就觉得这么漂亮的花应该配你这么漂亮的人，我给你插上啊。",
+              "lineId": "ep78-s12-l46",
+              "textToMatch": "没事 我就觉得这么漂亮的花应该配你这么漂亮的人 我给你插上啊"
+            },
+            {
+              "type": "speaker-action",
+              "description": "两人拥抱，悄声"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "店里是不是来了什么人？",
+              "lineId": "ep78-s12-l47",
+              "textToMatch": "店里是不是来了什么人"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "没什么人啊……哎呀，别，危险！",
+              "lineId": "ep78-s12-l48",
+              "textToMatch": "没什么人啊 哎呀 别 危险"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "果然出事了，来了几个人，武功怎么样，有没有人质，我师兄呢，有没有被敌人制服？",
+              "lineId": "ep78-s12-l49",
+              "textToMatch": "果然出事了 来了几个人 武功怎么样 有没有人质 我师兄呢 有没有被敌人制服"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你先别急啊，先保持这样，尽量显得咱俩亲密一点儿，说点好听的，麻痹敌人。",
+              "lineId": "ep78-s12-l50",
+              "textToMatch": "你先别急啊 先保持这样 尽量显得咱俩亲密一点儿 说点好听的 麻痹敌人"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我说，我说什么好听的呀？",
+              "lineId": "ep78-s12-l51",
+              "textToMatch": "我说 我说什么好听的呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "说你喜欢我，着重表现你对我的爱慕之情，大声点，说。",
+              "lineId": "ep78-s12-l52",
+              "textToMatch": "说你喜欢我 着重表现你对我的爱慕之情 大声点 说"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "行，我试试啊。",
+              "lineId": "ep78-s12-l53",
+              "textToMatch": "行 我试试啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "甜言蜜语什么的。",
+              "lineId": "ep78-s12-l54",
+              "textToMatch": "甜言蜜语什么的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "柔"
+            },
+            {
+              "type": "line",
+              "line": "大嘴哥哥。",
+              "lineId": "ep78-s12-l55",
+              "textToMatch": "大嘴哥哥"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "柔"
+            },
+            {
+              "type": "line",
+              "line": "无双美眉……就这样，挺好的啊！",
+              "lineId": "ep78-s12-l56",
+              "textToMatch": "无双美眉 就这样 挺好的啊"
+            },
+            {
+              "type": "speaker-action",
+              "description": "大声"
+            },
+            {
+              "type": "line",
+              "line": "你想说什么你就说吧，没有人会笑话你的。",
+              "lineId": "ep78-s12-l57",
+              "textToMatch": "你想说什么你就说吧 没有人会笑话你的"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "小六路过，躲在墙角偷看"
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不行，我说不来，我浑身都起鸡皮疙瘩了。",
+              "lineId": "ep78-s12-l58",
+              "textToMatch": "不行 我说不来 我浑身都起鸡皮疙瘩了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你一定要坚持住啊，咱们店里人的生命全掌握在你的手里了。",
+              "lineId": "ep78-s12-l59",
+              "textToMatch": "你一定要坚持住啊 咱们店里人的生命全掌握在你的手里了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "大嘴大嘴我爱你，就象老鼠爱大米！",
+              "lineId": "ep78-s12-l60",
+              "textToMatch": "大嘴大嘴我爱你 就象老鼠爱大米"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "这么的，你还得着重表现一下你的眼神，还有你的语气什么的，我跟你说，你只有自己先自信了，别人才会相信的，啊。",
+              "lineId": "ep78-s12-l61",
+              "textToMatch": "这么的 你还得着重表现一下你的眼神 还有你的语气什么的 我跟你说 你只有自己先自信了 别人才会相信的 啊"
+            },
+            {
+              "type": "speaker-action",
+              "description": "拿出票"
+            },
+            {
+              "type": "line",
+              "line": "我跟你说，这有两张贵宾票，你先拿去，如果你说得好的话，还有奖励，哎，开始吧！",
+              "lineId": "ep78-s12-l62",
+              "textToMatch": "我跟你说 这有两张贵宾票 你先拿去 如果你说得好的话 还有奖励 哎 开始吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "原来秀才给我念过一首诗，我特别喜欢。",
+              "lineId": "ep78-s12-l63",
+              "textToMatch": "原来秀才给我念过一首诗 我特别喜欢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "好啊，念出来，大大声念，大声念。",
+              "lineId": "ep78-s12-l64",
+              "textToMatch": "好啊 念出来 大大声念 大声念"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那一月，我转过所有经筒，不为超度，只为触摸你的指纹。那一年，我磕长头拥抱尘埃，不为朝佛，只为贴着了你的温暖。那一世，我翻遍十万大山，不为修来世，只为路中能与你相遇。",
+              "lineId": "ep78-s12-l65",
+              "textToMatch": "那一月 我转过所有经筒 不为超度 只为触摸你的指纹 那一年 我磕长头拥抱尘埃 不为朝佛 只为贴着了你的温暖 那一世 我翻遍十万大山 不为修来世 只为路中能与你相遇"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "说，说，你咋脸红呢？",
+              "lineId": "ep78-s12-l66",
+              "textToMatch": "说 说 你咋脸红呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我脸红了吗？我没有，我没有脸红，我，我缺氧，我一定是缺氧了，我喘不过气，我还头晕。",
+              "lineId": "ep78-s12-l67",
+              "textToMatch": "我脸红了吗 我没有 我没有脸红 我 我缺氧 我一定是缺氧了 我喘不过气 我还头晕"
+            },
+            {
+              "type": "speaker-action",
+              "description": "哭着逃走了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "无双，你干嘛呢？",
+              "lineId": "ep78-s12-l68",
+              "textToMatch": "无双 你干嘛呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我，我找你，店里出事了？",
+              "lineId": "ep78-s12-l69",
+              "textToMatch": "我 我找你 店里出事了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "无双，你是不是中毒了？",
+              "lineId": "ep78-s12-l70",
+              "textToMatch": "无双 你是不是中毒了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我没有中毒啊？",
+              "lineId": "ep78-s12-l71",
+              "textToMatch": "我没有中毒啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你的脸怎么红得跟猴屁股似的？",
+              "lineId": "ep78-s12-l72",
+              "textToMatch": "你的脸怎么红得跟猴屁股似的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "脸红吗？",
+              "lineId": "ep78-s12-l73",
+              "textToMatch": "脸红吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "把脉"
+            },
+            {
+              "type": "line",
+              "line": "你脉也跳得那么快，怎么了？",
+              "lineId": "ep78-s12-l74",
+              "textToMatch": "你脉也跳得那么快 怎么了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我没有吧，还好了，你不要管我了，赶紧把人救出来。",
+              "lineId": "ep78-s12-l75",
+              "textToMatch": "我没有吧 还好了 你不要管我了 赶紧把人救出来"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "交给我了，哎呀呀……",
+              "lineId": "ep78-s12-l76",
+              "textToMatch": "交给我了 哎呀呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "跟你说实话吧，店里没事。",
+              "lineId": "ep78-s12-l77",
+              "textToMatch": "跟你说实话吧 店里没事"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "嘛玩意儿？",
+              "lineId": "ep78-s12-l78",
+              "textToMatch": "嘛玩意儿"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNumber": 13,
+      "type": "normal",
+      "rawDescription": "【男寝，昼】",
+      "location": "男寝",
+      "timeOfDay": "昼",
+      "context": "",
+      "performances": [
+        {
+          "type": "action",
+          "description": "大嘴受训"
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "李大嘴，你怎么能这样子吗！",
+              "lineId": "ep78-s13-l1",
+              "textToMatch": "李大嘴 你怎么能这样子吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "把自己的快乐建立在别人的羞辱之上，不觉得可耻吗？",
+              "lineId": "ep78-s13-l2",
+              "textToMatch": "把自己的快乐建立在别人的羞辱之上 不觉得可耻吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我当时也没说有敌人，是她自己猜的……当然我也有责任啊。",
+              "lineId": "ep78-s13-l3",
+              "textToMatch": "我当时也没说有敌人 是她自己猜的 当然我也有责任啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "大白天当着这么多人的面，你怎么能这样子嘛！",
+              "lineId": "ep78-s13-l4",
+              "textToMatch": "大白天当着这么多人的面 你怎么能这样子嘛"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我也没想跟你……是你自己……",
+              "lineId": "ep78-s13-l5",
+              "textToMatch": "我也没想跟你 是你自己"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "闭嘴！再怎么说，无双也是个捕快，你让一个堂堂捕快干这种事情？",
+              "lineId": "ep78-s13-l6",
+              "textToMatch": "闭嘴 再怎么说 无双也是个捕快 你让一个堂堂捕快干这种事情"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我不向她道歉了吗？我连花都送给她了。",
+              "lineId": "ep78-s13-l7",
+              "textToMatch": "我不向她道歉了吗 我连花都送给她了"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "无双把花往地下一扔，踩"
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "还有贵宾票……",
+              "lineId": "ep78-s13-l8",
+              "textToMatch": "还有贵宾票"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "票，还你啊，你闭眼，你闭眼，不许看我啊，你还看是不是，你眼珠还想不想要？",
+              "lineId": "ep78-s13-l9",
+              "textToMatch": "票 还你啊 你闭眼 你闭眼 不许看我啊 你还看是不是 你眼珠还想不想要"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "又是一芙妹，女孩练武功就不是什么好主意",
+              "lineId": "ep78-s13-l10",
+              "textToMatch": "又是一芙妹 女孩练武功就不是什么好主意"
+            },
+            {
+              "type": "speaker-action",
+              "description": "对佟"
+            },
+            {
+              "type": "line",
+              "line": "说说，说说。",
+              "lineId": "ep78-s13-l11",
+              "textToMatch": "说说 说说"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "好了，好了，大嘴也是一时胡涂嘛。",
+              "lineId": "ep78-s13-l12",
+              "textToMatch": "好了 好了 大嘴也是一时胡涂嘛"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我倒不是胡涂，是面子，咱不蒸馒头咱也蒸口气啊。",
+              "lineId": "ep78-s13-l13",
+              "textToMatch": "我倒不是胡涂 是面子 咱不蒸馒头咱也蒸口气啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那你争你的气，扯上我干吗呀。",
+              "lineId": "ep78-s13-l14",
+              "textToMatch": "那你争你的气 扯上我干吗呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不正好你来了。",
+              "lineId": "ep78-s13-l15",
+              "textToMatch": "不正好你来了"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "无双做势要打李"
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "稍安勿燥，稍安勿燥，这个月的衣服我帮你洗了，行了吧。",
+              "lineId": "ep78-s13-l16",
+              "textToMatch": "稍安勿燥 稍安勿燥 这个月的衣服我帮你洗了 行了吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "少废话，跟我到衙门里走一趟，无双，你也一块儿去。",
+              "lineId": "ep78-s13-l17",
+              "textToMatch": "少废话 跟我到衙门里走一趟 无双 你也一块儿去"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "小六，干嘛呀",
+              "lineId": "ep78-s13-l18",
+              "textToMatch": "小六 干嘛呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "作证啊！光天化日，调戏良家捕快，要少于四十大板，我就辞职不干了，走着走着。",
+              "lineId": "ep78-s13-l19",
+              "textToMatch": "作证啊 光天化日 调戏良家捕快 要少于四十大板 我就辞职不干了 走着走着"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "众人",
+          "performances": [
+            {
+              "type": "line",
+              "line": "小六，小六，过了过了。",
+              "lineId": "ep78-s13-l20",
+              "textToMatch": "小六 小六 过了过了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "这事真不能怨大嘴，从头到尾我一直听着呢，都是杨蕙兰挑唆的。",
+              "lineId": "ep78-s13-l21",
+              "textToMatch": "这事真不能怨大嘴 从头到尾我一直听着呢 都是杨蕙兰挑唆的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "杨蕙兰？",
+              "lineId": "ep78-s13-l22",
+              "textToMatch": "杨蕙兰"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "对呀，都怨她呀，我一直跟她说兔子不吃窝边草，是人就干不出这种事儿来……你们是懒兔子，你们随便吃啊，我以实际行动支持你们啊。",
+              "lineId": "ep78-s13-l23",
+              "textToMatch": "对呀 都怨她呀 我一直跟她说兔子不吃窝边草 是人就干不出这种事儿来 你们是懒兔子 你们随便吃啊 我以实际行动支持你们啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "一拍桌子"
+            },
+            {
+              "type": "line",
+              "line": "走！",
+              "lineId": "ep78-s13-l24",
+              "textToMatch": "走"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎，小六，上哪儿去啊？",
+              "lineId": "ep78-s13-l25",
+              "textToMatch": "哎 小六 上哪儿去啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我找杨蕙兰评评理去，给衙门添了那么大乱子，她就甭想过门。",
+              "lineId": "ep78-s13-l26",
+              "textToMatch": "我找杨蕙兰评评理去 给衙门添了那么大乱子 她就甭想过门"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "行，你走吧，让他去，杨蕙兰的火焰刀现在已经练到第三层了，凡是碰到就是个死，小六，去吧，回头我给你收尸去。",
+              "lineId": "ep78-s13-l27",
+              "textToMatch": "行 你走吧 让他去 杨蕙兰的火焰刀现在已经练到第三层了 凡是碰到就是个死 小六 去吧 回头我给你收尸去"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那个，老白，要不然，你跟我一块去吧，你打头阵。",
+              "lineId": "ep78-s13-l28",
+              "textToMatch": "那个 老白 要不然 你跟我一块去吧 你打头阵"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "行了，行了，行了，还是我去吧，总得搞清楚她到底为啥而来，否则大嘴永远都不会死心，我去了。",
+              "lineId": "ep78-s13-l29",
+              "textToMatch": "行了 行了 行了 还是我去吧 总得搞清楚她到底为啥而来 否则大嘴永远都不会死心 我去了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "小心点啊。",
+              "lineId": "ep78-s13-l30",
+              "textToMatch": "小心点啊"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNumber": 14,
+      "type": "normal",
+      "rawDescription": "【客房，昼】",
+      "location": "客房",
+      "timeOfDay": "昼",
+      "context": "",
+      "performances": [
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我只是路过而已，信不信由你。",
+              "lineId": "ep78-s14-l1",
+              "textToMatch": "我只是路过而已 信不信由你"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "信，只要你说我就信。",
+              "lineId": "ep78-s14-l2",
+              "textToMatch": "信 只要你说我就信"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你用不着那样讲话，我知道你们大家都很讨厌我。",
+              "lineId": "ep78-s14-l3",
+              "textToMatch": "你用不着那样讲话 我知道你们大家都很讨厌我"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我们为啥要讨厌你呀？",
+              "lineId": "ep78-s14-l4",
+              "textToMatch": "我们为啥要讨厌你呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "因为大嘴呗，他喜欢我，我不喜欢他。",
+              "lineId": "ep78-s14-l5",
+              "textToMatch": "因为大嘴呗 他喜欢我 我不喜欢他"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "喜欢谁是你的自由，与别人没有关系，换成我，我也不希望别人在一边指手画脚的。",
+              "lineId": "ep78-s14-l6",
+              "textToMatch": "喜欢谁是你的自由 与别人没有关系 换成我 我也不希望别人在一边指手画脚的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我对大嘴不是没有感情，但不是那种感情。",
+              "lineId": "ep78-s14-l7",
+              "textToMatch": "我对大嘴不是没有感情 但不是那种感情"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你不用说了，我也想象得出来。",
+              "lineId": "ep78-s14-l8",
+              "textToMatch": "你不用说了 我也想象得出来"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "老实说，这次过来，我是特意看他的，来之前我以为见到他会很开心，可见到他以后，也就那么回事儿。他这个人是很好，可我就是喜欢不起来呀。",
+              "lineId": "ep78-s14-l9",
+              "textToMatch": "老实说 这次过来 我是特意看他的 来之前我以为见到他会很开心 可见到他以后 也就那么回事儿 他这个人是很好 可我就是喜欢不起来呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "跟钱有关系吗？对不起啊，我还不太了解你吗？",
+              "lineId": "ep78-s14-l10",
+              "textToMatch": "跟钱有关系吗 对不起啊 我还不太了解你吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我是很爱钱，可还没有爱到那个份上。",
+              "lineId": "ep78-s14-l11",
+              "textToMatch": "我是很爱钱 可还没有爱到那个份上"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我知道，这种事情是要看缘分的，缘分不到，没有撤。",
+              "lineId": "ep78-s14-l12",
+              "textToMatch": "我知道 这种事情是要看缘分的 缘分不到 没有撤"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "可我心里，还是有一点不舒服。",
+              "lineId": "ep78-s14-l13",
+              "textToMatch": "可我心里 还是有一点不舒服"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "所以你就故意激他，让他出去找女朋友？",
+              "lineId": "ep78-s14-l14",
+              "textToMatch": "所以你就故意激他 让他出去找女朋友"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你说他这也老大不小了，总不能这么空等一辈子嘛？",
+              "lineId": "ep78-s14-l15",
+              "textToMatch": "你说他这也老大不小了 总不能这么空等一辈子嘛"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你的好意，以后有机会我会帮你传达的，但是你要记住，你对他没有责任，所以就没有必要这么做，否则会使他心更乱，而且也会给别人带来不必要的麻烦，还是顺其自然吧。",
+              "lineId": "ep78-s14-l16",
+              "textToMatch": "你的好意 以后有机会我会帮你传达的 但是你要记住 你对他没有责任 所以就没有必要这么做 否则会使他心更乱 而且也会给别人带来不必要的麻烦 还是顺其自然吧"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNumber": 15,
+      "type": "normal",
+      "rawDescription": "【大堂，昼】",
+      "location": "大堂",
+      "timeOfDay": "昼",
+      "context": "",
+      "performances": [
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎，那首诗怎么念来着？那一月，我转过所有经筒，是吧？",
+              "lineId": "ep78-s15-l1",
+              "textToMatch": "哎 那首诗怎么念来着 那一月 我转过所有经筒 是吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "滚开，不理你了。",
+              "lineId": "ep78-s15-l2",
+              "textToMatch": "滚开 不理你了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "耶耶耶，你看你看，还学会撒娇了？",
+              "lineId": "ep78-s15-l3",
+              "textToMatch": "耶耶耶 你看你看 还学会撒娇了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "葵花点穴手。",
+              "lineId": "ep78-s15-l4",
+              "textToMatch": "葵花点穴手"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我不说还不行吗？至于生这么大气吗？",
+              "lineId": "ep78-s15-l5",
+              "textToMatch": "我不说还不行吗 至于生这么大气吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "展堂，无双脸皮薄，你就不要再招她了。干你的活去。",
+              "lineId": "ep78-s15-l6",
+              "textToMatch": "展堂 无双脸皮薄 你就不要再招她了 干你的活去"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎，芙妹咋还不回来呢？",
+              "lineId": "ep78-s15-l7",
+              "textToMatch": "哎 芙妹咋还不回来呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "咋的了，这刚走一下午你就想了？",
+              "lineId": "ep78-s15-l8",
+              "textToMatch": "咋的了 这刚走一下午你就想了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "滚！",
+              "lineId": "ep78-s15-l9",
+              "textToMatch": "滚"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你会点穴吗？你不会点穴你就给我老实的，信不信我一指头……",
+              "lineId": "ep78-s15-l10",
+              "textToMatch": "你会点穴吗 你不会点穴你就给我老实的 信不信我一指头"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "忽然进门"
+            },
+            {
+              "type": "line",
+              "line": "哎，排山倒海！",
+              "lineId": "ep78-s15-l11",
+              "textToMatch": "哎 排山倒海"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "武功不错，白某甘拜下风，给我带啥好吃的？",
+              "lineId": "ep78-s15-l12",
+              "textToMatch": "武功不错 白某甘拜下风 给我带啥好吃的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "吃你个头啊，吃好喝好啊。掌柜的，无双，大嘴呢？",
+              "lineId": "ep78-s15-l13",
+              "textToMatch": "吃你个头啊 吃好喝好啊 掌柜的 无双 大嘴呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "在后面炒菜呢。",
+              "lineId": "ep78-s15-l14",
+              "textToMatch": "在后面炒菜呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "杨蕙兰果然有问题，我拿着她给我的银票到十八里铺去兑散碎银子，人家一接，直接报案，老邢过来一说我才知道，那张银票是挂了失的！",
+              "lineId": "ep78-s15-l15",
+              "textToMatch": "杨蕙兰果然有问题 我拿着她给我的银票到十八里铺去兑散碎银子 人家一接 直接报案 老邢过来一说我才知道 那张银票是挂了失的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "谁挂的失啊？",
+              "lineId": "ep78-s15-l16",
+              "textToMatch": "谁挂的失啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "失主啊，你知道失主是谁吗？",
+              "lineId": "ep78-s15-l17",
+              "textToMatch": "失主啊 你知道失主是谁吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "众人",
+          "performances": [
+            {
+              "type": "line",
+              "line": "说。",
+              "lineId": "ep78-s15-l18",
+              "textToMatch": "说"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "桐岭杜子峻。",
+              "lineId": "ep78-s15-l19",
+              "textToMatch": "桐岭杜子峻"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "杜子俊，谁呀？",
+              "lineId": "ep78-s15-l20",
+              "textToMatch": "杜子俊 谁呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "杜子俊，关中最大的财主，十家票号有八家都是他的，剩下两家还有他不少的股份，咱们镇上的钱掌柜在他面前连个中产阶级都算不上。",
+              "lineId": "ep78-s15-l21",
+              "textToMatch": "杜子俊 关中最大的财主 十家票号有八家都是他的 剩下两家还有他不少的股份 咱们镇上的钱掌柜在他面前连个中产阶级都算不上"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "赤贫。",
+              "lineId": "ep78-s15-l22",
+              "textToMatch": "赤贫"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "杜家前不久刚失窃，听说还丢了不少的珠宝。",
+              "lineId": "ep78-s15-l23",
+              "textToMatch": "杜家前不久刚失窃 听说还丢了不少的珠宝"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "看来咱这位杨大姐本事不小啊。",
+              "lineId": "ep78-s15-l24",
+              "textToMatch": "看来咱这位杨大姐本事不小啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎哎哎，这事要不要告诉大嘴啊？",
+              "lineId": "ep78-s15-l25",
+              "textToMatch": "哎哎哎 这事要不要告诉大嘴啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "当然要，大嘴不正愁忘不了她嘛，这正好是个机会。",
+              "lineId": "ep78-s15-l26",
+              "textToMatch": "当然要 大嘴不正愁忘不了她嘛 这正好是个机会"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNumber": 16,
+      "type": "normal",
+      "rawDescription": "【男寝，昼】",
+      "location": "男寝",
+      "timeOfDay": "昼",
+      "context": "",
+      "performances": [
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不可能，蕙兰根本不是那种人。",
+              "lineId": "ep78-s16-l1",
+              "textToMatch": "不可能 蕙兰根本不是那种人"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那好，那你说她是哪种人，为了钱，她比武招过亲吧？搞传稍卖过菜刀吧？她啥事没干过？",
+              "lineId": "ep78-s16-l2",
+              "textToMatch": "那好 那你说她是哪种人 为了钱 她比武招过亲吧 搞传稍卖过菜刀吧 她啥事没干过"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那，那不都是以前发生的事吗？你们不能总以老眼光看人呐。",
+              "lineId": "ep78-s16-l3",
+              "textToMatch": "那 那不都是以前发生的事吗 你们不能总以老眼光看人呐"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎呀，你不要激动嘛，我们也又没参与一定是她偷的啊。",
+              "lineId": "ep78-s16-l4",
+              "textToMatch": "哎呀 你不要激动嘛 我们也又没参与一定是她偷的啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "只是说可能性比较大而已。",
+              "lineId": "ep78-s16-l5",
+              "textToMatch": "只是说可能性比较大而已"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "吕秀才",
+          "performances": [
+            {
+              "type": "line",
+              "line": "这个可能性也并不太大，百分之八九十。",
+              "lineId": "ep78-s16-l6",
+              "textToMatch": "这个可能性也并不太大 百分之八九十"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "出去！回来回来，干啥去？",
+              "lineId": "ep78-s16-l7",
+              "textToMatch": "出去 回来回来 干啥去"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不是你要我们出去的吗？",
+              "lineId": "ep78-s16-l8",
+              "textToMatch": "不是你要我们出去的吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你们不会真想报官去吧？",
+              "lineId": "ep78-s16-l9",
+              "textToMatch": "你们不会真想报官去吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不会，老邢都已经知道这事了，正等我们消息呢。",
+              "lineId": "ep78-s16-l10",
+              "textToMatch": "不会 老邢都已经知道这事了 正等我们消息呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那，那你们就跟老邢说，你就说，说人已经走了，或者人家要本没来过……肯定不是蕙兰，是人假扮蕙兰的。",
+              "lineId": "ep78-s16-l11",
+              "textToMatch": "那 那你们就跟老邢说 你就说 说人已经走了 或者人家要本没来过 肯定不是蕙兰 是人假扮蕙兰的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不是蕙兰是你呀？",
+              "lineId": "ep78-s16-l12",
+              "textToMatch": "不是蕙兰是你呀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "易容术，是吧，有人假扮蕙兰易容——哎老白，不会是你妈干的吧？",
+              "lineId": "ep78-s16-l13",
+              "textToMatch": "易容术 是吧 有人假扮蕙兰易容 哎老白 不会是你妈干的吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你妈干的，你妈是六指琴魔！",
+              "lineId": "ep78-s16-l14",
+              "textToMatch": "你妈干的 你妈是六指琴魔"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我妈是断指轩辕，六指早没了！",
+              "lineId": "ep78-s16-l15",
+              "textToMatch": "我妈是断指轩辕 六指早没了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "好，我妈吃饱了撑的，为了那点钱一世英名都不要了？",
+              "lineId": "ep78-s16-l16",
+              "textToMatch": "好 我妈吃饱了撑的 为了那点钱一世英名都不要了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "行了，行了，都是大侠子弟干啥呢。哎，就算不是蕙兰，那银票总是她的吧？是她亲手交到我手上的吧？",
+              "lineId": "ep78-s16-l17",
+              "textToMatch": "行了 行了 都是大侠子弟干啥呢 哎 就算不是蕙兰 那银票总是她的吧 是她亲手交到我手上的吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "银票有可能是假的，是捡的，是吧，我昨晚还在门口捡了两文钱呢。",
+              "lineId": "ep78-s16-l18",
+              "textToMatch": "银票有可能是假的 是捡的 是吧 我昨晚还在门口捡了两文钱呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "五十两的银子，你捡一个我看看。",
+              "lineId": "ep78-s16-l19",
+              "textToMatch": "五十两的银子 你捡一个我看看"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你说她咋那么傻呢？一个女孩子家瞎惨和啥呀，连贼祖宗都已经退出江湖了。",
+              "lineId": "ep78-s16-l20",
+              "textToMatch": "你说她咋那么傻呢 一个女孩子家瞎惨和啥呀 连贼祖宗都已经退出江湖了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎哎哎，你说啥呢？",
+              "lineId": "ep78-s16-l21",
+              "textToMatch": "哎哎哎 你说啥呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "大嘴你给我闭嘴啊，现在这不是发牢骚的时候嘛。",
+              "lineId": "ep78-s16-l22",
+              "textToMatch": "大嘴你给我闭嘴啊 现在这不是发牢骚的时候嘛"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那你说咋办？",
+              "lineId": "ep78-s16-l23",
+              "textToMatch": "那你说咋办"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我跟你说，你先想办法把她支开，我们去检查一下，如果赃物都在，肯定是她偷的，到时候咱再想办法怎么处置行不行？",
+              "lineId": "ep78-s16-l24",
+              "textToMatch": "我跟你说 你先想办法把她支开 我们去检查一下 如果赃物都在 肯定是她偷的 到时候咱再想办法怎么处置行不行"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNumber": 17,
+      "type": "normal",
+      "rawDescription": "【客房，昼】",
+      "location": "客房",
+      "timeOfDay": "昼",
+      "context": "",
+      "performances": [
+        {
+          "type": "action",
+          "description": "杨蕙兰在房间里看手镯子"
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "Hello！",
+              "lineId": "ep78-s17-l1",
+              "textToMatch": "Hello"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哟，怎么成黄玫瑰了？",
+              "lineId": "ep78-s17-l2",
+              "textToMatch": "哟 怎么成黄玫瑰了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "红色代表激情，黄色代表……",
+              "lineId": "ep78-s17-l3",
+              "textToMatch": "红色代表激情 黄色代表"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "皮痒痒吧？我说过咱们是不可能的。",
+              "lineId": "ep78-s17-l4",
+              "textToMatch": "皮痒痒吧 我说过咱们是不可能的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我知道，我就想请你看个戏啊。",
+              "lineId": "ep78-s17-l5",
+              "textToMatch": "我知道 我就想请你看个戏啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "对不起，不感兴趣。",
+              "lineId": "ep78-s17-l6",
+              "textToMatch": "对不起 不感兴趣"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "秀才写的，喜剧，从头到尾没一个包袱。",
+              "lineId": "ep78-s17-l7",
+              "textToMatch": "秀才写的 喜剧 从头到尾没一个包袱"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我不想出门，谢谢。",
+              "lineId": "ep78-s17-l8",
+              "textToMatch": "我不想出门 谢谢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "蕙兰，最后一次了，啊，看完戏之后一切就都过去了，你权当一个告别仪式行不行？",
+              "lineId": "ep78-s17-l9",
+              "textToMatch": "蕙兰 最后一次了 啊 看完戏之后一切就都过去了 你权当一个告别仪式行不行"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "好吧，那我陪你去，但你不许动手动脚啊。",
+              "lineId": "ep78-s17-l10",
+              "textToMatch": "好吧 那我陪你去 但你不许动手动脚啊"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "他们出去后，众人进来，发现包里有珠宝"
+        }
+      ]
+    },
+    {
+      "sceneNumber": 18,
+      "type": "normal",
+      "rawDescription": "【大堂，夜】",
+      "location": "大堂",
+      "timeOfDay": "夜",
+      "context": "",
+      "performances": [
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "行了，你跟秀才上后院，不叫你们绝对别出来，",
+              "lineId": "ep78-s18-l1",
+              "textToMatch": "行了 你跟秀才上后院 不叫你们绝对别出来"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你们千万要小心啊，尤其是你，小六，不要没头没脑的往上冲，蕙兰的武功高的很，打你师父跟玩似的。",
+              "lineId": "ep78-s18-l2",
+              "textToMatch": "你们千万要小心啊 尤其是你 小六 不要没头没脑的往上冲 蕙兰的武功高的很 打你师父跟玩似的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我知道，知道，你们赶紧回屋，省得在这给我添乱，走走走。",
+              "lineId": "ep78-s18-l3",
+              "textToMatch": "我知道 知道 你们赶紧回屋 省得在这给我添乱 走走走"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "佟湘玉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "展常。",
+              "lineId": "ep78-s18-l4",
+              "textToMatch": "展常"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "消失。",
+              "lineId": "ep78-s18-l5",
+              "textToMatch": "消失"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "呆会等人进来了，无双你打头阵，先把大嘴支开，免得误伤。",
+              "lineId": "ep78-s18-l6",
+              "textToMatch": "呆会等人进来了 无双你打头阵 先把大嘴支开 免得误伤"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "明白。",
+              "lineId": "ep78-s18-l7",
+              "textToMatch": "明白"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "边儿呆着去。",
+              "lineId": "ep78-s18-l8",
+              "textToMatch": "边儿呆着去"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "小郭，等蕙兰落了单，再看具体情况，最好能从背后偷袭她。",
+              "lineId": "ep78-s18-l9",
+              "textToMatch": "小郭 等蕙兰落了单 再看具体情况 最好能从背后偷袭她"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哼哼哼，这样做会不会太不光彩啊？",
+              "lineId": "ep78-s18-l10",
+              "textToMatch": "哼哼哼 这样做会不会太不光彩啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那你自己上啊，从正面单挑我绝不拦着。",
+              "lineId": "ep78-s18-l11",
+              "textToMatch": "那你自己上啊 从正面单挑我绝不拦着"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那那点住以后要不要捆起来？",
+              "lineId": "ep78-s18-l12",
+              "textToMatch": "那那点住以后要不要捆起来"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "废话，找条绳子去，最好浸水的，否则容易挣断，哪儿凉快。",
+              "lineId": "ep78-s18-l13",
+              "textToMatch": "废话 找条绳子去 最好浸水的 否则容易挣断 哪儿凉快"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "后院。",
+              "lineId": "ep78-s18-l14",
+              "textToMatch": "后院"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "后院呆着去",
+              "lineId": "ep78-s18-l15",
+              "textToMatch": "后院呆着去"
+            },
+            {
+              "type": "speaker-action",
+              "description": "燕小六喝水"
+            },
+            {
+              "type": "line",
+              "line": "别出声。",
+              "lineId": "ep78-s18-l16",
+              "textToMatch": "别出声"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "怎么的？",
+              "lineId": "ep78-s18-l17",
+              "textToMatch": "怎么的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "过来一个人，体重不轻，靴底很厚，皮肤很糙。",
+              "lineId": "ep78-s18-l18",
+              "textToMatch": "过来一个人 体重不轻 靴底很厚 皮肤很糙"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "行啊，老白，连这都能听出来。",
+              "lineId": "ep78-s18-l19",
+              "textToMatch": "行啊 老白 连这都能听出来"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "进来一人，着装奢华"
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "对不住啊，客官，我们这儿打烊了。",
+              "lineId": "ep78-s18-l20",
+              "textToMatch": "对不住啊 客官 我们这儿打烊了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杜子俊",
+          "performances": [
+            {
+              "type": "line",
+              "line": "我是来找人的。",
+              "lineId": "ep78-s18-l21",
+              "textToMatch": "我是来找人的"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "找谁呀，你笑嘛笑，问你话呢，你姓嘛，叫嘛，从哪儿来到哪儿去，赶紧说。",
+              "lineId": "ep78-s18-l22",
+              "textToMatch": "找谁呀 你笑嘛笑 问你话呢 你姓嘛 叫嘛 从哪儿来到哪儿去 赶紧说"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杜子俊",
+          "performances": [
+            {
+              "type": "line",
+              "line": "鄙人姓杜名子俊，铜岭来的。嘿嘿嘿，哎呀，哎呀，哎呀你们这个小店装修得很好啊。",
+              "lineId": "ep78-s18-l23",
+              "textToMatch": "鄙人姓杜名子俊 铜岭来的 嘿嘿嘿 哎呀 哎呀 哎呀你们这个小店装修得很好啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "对对对。",
+              "lineId": "ep78-s18-l24",
+              "textToMatch": "对对对"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杜子俊",
+          "performances": [
+            {
+              "type": "line",
+              "line": "很有品味。",
+              "lineId": "ep78-s18-l25",
+              "textToMatch": "很有品味"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "是是是。",
+              "lineId": "ep78-s18-l26",
+              "textToMatch": "是是是"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杜子俊",
+          "performances": [
+            {
+              "type": "line",
+              "line": "格调很高啊。",
+              "lineId": "ep78-s18-l27",
+              "textToMatch": "格调很高啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "是。",
+              "lineId": "ep78-s18-l28",
+              "textToMatch": "是"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "speaker-action",
+              "description": "对白"
+            },
+            {
+              "type": "line",
+              "line": "现在怎么办？",
+              "lineId": "ep78-s18-l29",
+              "textToMatch": "现在怎么办"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你是捕头你问我？",
+              "lineId": "ep78-s18-l30",
+              "textToMatch": "你是捕头你问我"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "决定权在我，建议权在你，你说怎么办就怎么办，赶紧说。",
+              "lineId": "ep78-s18-l31",
+              "textToMatch": "决定权在我 建议权在你 你说怎么办就怎么办 赶紧说"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "按原计划行事，先把蕙兰拿下再说。",
+              "lineId": "ep78-s18-l32",
+              "textToMatch": "按原计划行事 先把蕙兰拿下再说"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "等等，总觉得这事有点蹊跷，你看那倒霉模样，像大财主吗？",
+              "lineId": "ep78-s18-l33",
+              "textToMatch": "等等 总觉得这事有点蹊跷 你看那倒霉模样 像大财主吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "人不可貌相，你看他穿得俗气点，气质还行，尤其是那两道剑眉。",
+              "lineId": "ep78-s18-l34",
+              "textToMatch": "人不可貌相 你看他穿得俗气点 气质还行 尤其是那两道剑眉"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "真的很贱呐！那万一是个假货怎么办？",
+              "lineId": "ep78-s18-l35",
+              "textToMatch": "真的很贱呐 那万一是个假货怎么办"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "假货，假货跟咱有啥关系？",
+              "lineId": "ep78-s18-l36",
+              "textToMatch": "假货 假货跟咱有啥关系"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你想啊，这案子早就报了，他早不来晚不来，偏偏这时候来，这说明嘛？",
+              "lineId": "ep78-s18-l37",
+              "textToMatch": "你想啊 这案子早就报了 他早不来晚不来 偏偏这时候来 这说明嘛"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "说明人来要东西了，你丢东西你不着急？",
+              "lineId": "ep78-s18-l38",
+              "textToMatch": "说明人来要东西了 你丢东西你不着急"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "那是杜子俊啊，大财主，就为了那么点金银首饰，大老远跑来一趟？",
+              "lineId": "ep78-s18-l39",
+              "textToMatch": "那是杜子俊啊 大财主 就为了那么点金银首饰 大老远跑来一趟"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不，你哪儿那么多问题啊，有问题问他去，问我干啥？",
+              "lineId": "ep78-s18-l40",
+              "textToMatch": "不 你哪儿那么多问题啊 有问题问他去 问我干啥"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "呵呵，杜掌柜是吧，杜掌柜，请请请。",
+              "lineId": "ep78-s18-l41",
+              "textToMatch": "呵呵 杜掌柜是吧 杜掌柜 请请请"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杜子俊",
+          "performances": [
+            {
+              "type": "line",
+              "line": "不是什么掌柜，叫我子俊就行了，家乡的人都这么叫，您老贵姓啊？",
+              "lineId": "ep78-s18-l42",
+              "textToMatch": "不是什么掌柜 叫我子俊就行了 家乡的人都这么叫 您老贵姓啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎，免贵姓燕……",
+              "lineId": "ep78-s18-l43",
+              "textToMatch": "哎 免贵姓燕"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杜子俊",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你这个姓很好啊，很吉利啊，古代的时候有一个国家叫燕国，有一位英雄好汉叫燕青，有一种鸟类叫燕子，有一首歌唱得好啊'小燕子，穿花衣，年年春天来这里……'",
+              "lineId": "ep78-s18-l44",
+              "textToMatch": "你这个姓很好啊 很吉利啊 古代的时候有一个国家叫燕国 有一位英雄好汉叫燕青 有一种鸟类叫燕子 有一首歌唱得好啊 小燕子 穿花衣 年年春天来这里"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "您来这里是找杨蕙兰的吧？",
+              "lineId": "ep78-s18-l45",
+              "textToMatch": "您来这里是找杨蕙兰的吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杜子俊",
+          "performances": [
+            {
+              "type": "line",
+              "line": "对呀，你认得蕙兰呀，哎呀这可太好了，蕙兰她在哪里呀，蕙兰，蕙兰……",
+              "lineId": "ep78-s18-l46",
+              "textToMatch": "对呀 你认得蕙兰呀 哎呀这可太好了 蕙兰她在哪里呀 蕙兰 蕙兰"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "别喊了，她出去看戏去了，呆会就回来了。",
+              "lineId": "ep78-s18-l47",
+              "textToMatch": "别喊了 她出去看戏去了 呆会就回来了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎，来了来了，马上就到门口了。",
+              "lineId": "ep78-s18-l48",
+              "textToMatch": "哎 来了来了 马上就到门口了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杜子俊",
+          "performances": [
+            {
+              "type": "line",
+              "line": "蕙兰来了？我见我蕙兰啊，哎呀我蕙兰在里面，你不能不让我见啊。",
+              "lineId": "ep78-s18-l49",
+              "textToMatch": "蕙兰来了 我见我蕙兰啊 哎呀我蕙兰在里面 你不能不让我见啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "在里面呆着吧，",
+              "lineId": "ep78-s18-l50",
+              "textToMatch": "在里面呆着吧"
+            },
+            {
+              "type": "speaker-action",
+              "description": "小六拔刀"
+            },
+            {
+              "type": "line",
+              "line": "老实呆着，千万别轻举妄动，否则一切后果自负。",
+              "lineId": "ep78-s18-l51",
+              "textToMatch": "老实呆着 千万别轻举妄动 否则一切后果自负"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "大嘴与蕙兰进"
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎呀呀，回来了，那戏怎么样，好看吗？",
+              "lineId": "ep78-s18-l52",
+              "textToMatch": "哎呀呀 回来了 那戏怎么样 好看吗"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杨蕙兰",
+          "performances": [
+            {
+              "type": "line",
+              "line": "呀，秀才在吗？",
+              "lineId": "ep78-s18-l53",
+              "textToMatch": "呀 秀才在吗"
+            },
+            {
+              "type": "reaction",
+              "reactor": "祝无双",
+              "description": "无双示意不在"
+            },
+            {
+              "type": "line",
+              "line": "四个字，一塌湖涂，简直没法看。",
+              "lineId": "ep78-s18-l54",
+              "textToMatch": "四个字 一塌湖涂 简直没法看"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "葵花点穴手！",
+              "lineId": "ep78-s18-l55",
+              "textToMatch": "葵花点穴手"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "咋回事啊，这？",
+              "lineId": "ep78-s18-l56",
+              "textToMatch": "咋回事啊 这"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "没你事，呆着去。",
+              "lineId": "ep78-s18-l57",
+              "textToMatch": "没你事 呆着去"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "没想到这么轻松。",
+              "lineId": "ep78-s18-l58",
+              "textToMatch": "没想到这么轻松"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杜子俊",
+          "performances": [
+            {
+              "type": "line",
+              "line": "蕙兰，蕙兰，哎呀！我可找着你了，蕙兰……蕙兰，蕙兰你这是怎么了，蕙兰？",
+              "lineId": "ep78-s18-l59",
+              "textToMatch": "蕙兰 蕙兰 哎呀 我可找着你了 蕙兰 蕙兰 蕙兰你这是怎么了 蕙兰"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "哎哎哎，你是谁呀，说你呢，说你呢，过来过来！",
+              "lineId": "ep78-s18-l60",
+              "textToMatch": "哎哎哎 你是谁呀 说你呢 说你呢 过来过来"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杜子俊",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你干什么？",
+              "lineId": "ep78-s18-l61",
+              "textToMatch": "你干什么"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "别你以为你穿挺好的就可以随便占人便宜知道吧？",
+              "lineId": "ep78-s18-l62",
+              "textToMatch": "别你以为你穿挺好的就可以随便占人便宜知道吧"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杜子俊",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你给我把手撒开，你们把蕙兰怎么了，蕙兰蕙兰，你看，蕙兰连眼睛都不会眨巴了。",
+              "lineId": "ep78-s18-l63",
+              "textToMatch": "你给我把手撒开 你们把蕙兰怎么了 蕙兰蕙兰 你看 蕙兰连眼睛都不会眨巴了"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "李大嘴做示要打他"
+        },
+        {
+          "type": "dialog",
+          "speaker": "杜子俊",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你别过来，别过来",
+              "lineId": "ep78-s18-l64",
+              "textToMatch": "你别过来 别过来"
+            },
+            {
+              "type": "speaker-action",
+              "description": "拿过一把筷子"
+            },
+            {
+              "type": "line",
+              "line": "你把刀放下，我告诉你，我这筷子可不长眼，放下放下",
+              "lineId": "ep78-s18-l65",
+              "textToMatch": "你把刀放下 我告诉你 我这筷子可不长眼 放下放下"
+            },
+            {
+              "type": "speaker-action",
+              "description": "对老白"
+            },
+            {
+              "type": "line",
+              "line": "你把刀也放下。",
+              "lineId": "ep78-s18-l66",
+              "textToMatch": "你把刀也放下"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "在哪儿啦，刀？",
+              "lineId": "ep78-s18-l67",
+              "textToMatch": "在哪儿啦 刀"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杜子俊",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你的手指头藏起来，我知道你那个手指头很厉害啊，放下。",
+              "lineId": "ep78-s18-l68",
+              "textToMatch": "你的手指头藏起来 我知道你那个手指头很厉害啊 放下"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "等会儿，等会儿，想干啥，想打架是不是，你冲我来，冲我来。怎么着！",
+              "lineId": "ep78-s18-l69",
+              "textToMatch": "等会儿 等会儿 想干啥 想打架是不是 你冲我来 冲我来 怎么着"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你干嘛，他是杜子俊。",
+              "lineId": "ep78-s18-l70",
+              "textToMatch": "你干嘛 他是杜子俊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "废话，我还肚子疼呢。",
+              "lineId": "ep78-s18-l71",
+              "textToMatch": "废话 我还肚子疼呢"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杜子俊",
+          "performances": [
+            {
+              "type": "line",
+              "line": "干什么，干什么，干什么？",
+              "lineId": "ep78-s18-l72",
+              "textToMatch": "干什么 干什么 干什么"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "李大嘴",
+          "performances": [
+            {
+              "type": "line",
+              "line": "桐岭那杜子俊？",
+              "lineId": "ep78-s18-l73",
+              "textToMatch": "桐岭那杜子俊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "废话嘛！",
+              "lineId": "ep78-s18-l74",
+              "textToMatch": "废话嘛"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "白展堂",
+          "performances": [
+            {
+              "type": "line",
+              "line": "你说你是杜子俊有啥证据啊？",
+              "lineId": "ep78-s18-l75",
+              "textToMatch": "你说你是杜子俊有啥证据啊"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "杜子俊",
+          "performances": [
+            {
+              "type": "line",
+              "line": "证据，我要什么证据呀，我就是杜子俊，杜子俊就是我，要什么证据呀，你不信可以问蕙兰，我是她夫君。",
+              "lineId": "ep78-s18-l76",
+              "textToMatch": "证据 我要什么证据呀 我就是杜子俊 杜子俊就是我 要什么证据呀 你不信可以问蕙兰 我是她夫君"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "祝无双",
+          "performances": [
+            {
+              "type": "line",
+              "line": "葵花点穴手！",
+              "lineId": "ep78-s18-l77",
+              "textToMatch": "葵花点穴手"
+            }
+          ]
+        },
+        {
+          "type": "action",
+          "description": "点住了杜"
+        },
+        {
+          "type": "dialog",
+          "speaker": "燕小六",
+          "performances": [
+            {
+              "type": "line",
+              "line": "先审审，分头审，省得串供，赶紧，大嘴过来帮忙！",
+              "lineId": "ep78-s18-l78",
+              "textToMatch": "先审审 分头审 省得串供 赶紧 大嘴过来帮忙"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "众人",
+          "performances": [
+            {
+              "type": "line",
+              "line": "慢点慢点。",
+              "lineId": "ep78-s18-l79",
+              "textToMatch": "慢点慢点"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

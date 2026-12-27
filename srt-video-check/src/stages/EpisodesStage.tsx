@@ -15,7 +15,7 @@ import { Input } from "@/components/ui/input"
 import { useWorkspaceStore } from "@/stores/workspace-store"
 import { cn } from "@/lib/utils"
 
-type FilterStatus = "all" | EpisodeStatus
+type FilterStatus = "all" | "needs_review" | "audited" | EpisodeStatus
 
 export function EpisodesStage() {
   const navigate = useNavigate()
@@ -29,12 +29,34 @@ export function EpisodesStage() {
   const [query, setQuery] = useState("")
   const [filter, setFilter] = useState<FilterStatus>("all")
 
+  const isAudited = (e: EpisodeSummary) =>
+    e.has_matched && e.missing_srt_tags === 0 && e.unmatched_untagged_lines === 0
+
+  const needsReview = (e: EpisodeSummary) =>
+    !e.has_matched || e.missing_srt_tags > 0 || e.unmatched_untagged_lines > 0
+
   const counts = useMemo(() => {
-    const c = { total: episodes.length, matched: 0, srt_ready: 0, ocr_ready: 0, video_only: 0, tsv: 0, srt: 0 }
+    const c = {
+      total: episodes.length,
+      matched: 0,
+      srt_ready: 0,
+      ocr_ready: 0,
+      video_only: 0,
+      tsv: 0,
+      srt: 0,
+      audited: 0,
+      needs_review: 0,
+      total_missing_srt: 0,
+      total_untagged_lines: 0,
+    }
     for (const e of episodes) {
       c[e.status]++
       if (e.has_tsv) c.tsv++
       if (e.has_srt) c.srt++
+      if (isAudited(e)) c.audited++
+      if (needsReview(e)) c.needs_review++
+      c.total_missing_srt += e.missing_srt_tags || 0
+      c.total_untagged_lines += e.unmatched_untagged_lines || 0
     }
     return c
   }, [episodes])
@@ -42,7 +64,16 @@ export function EpisodesStage() {
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase()
     return episodes.filter((ep) => {
-      if (filter !== "all" && ep.status !== filter) return false
+      if (filter === "needs_review" && !needsReview(ep)) return false
+      else if (filter === "audited" && !isAudited(ep)) return false
+      else if (
+        filter !== "all" &&
+        filter !== "needs_review" &&
+        filter !== "audited" &&
+        ep.status !== filter
+      ) {
+        return false
+      }
       if (!q) return true
       return (
         String(ep.episode_number).includes(q) ||
@@ -85,9 +116,9 @@ export function EpisodesStage() {
           {(
             [
               ["all", `All (${counts.total})`],
+              ["needs_review", `Needs Review (${counts.needs_review})`],
+              ["audited", `Audited (${counts.audited})`],
               ["matched", `Aligned (${counts.matched})`],
-              ["srt_ready", `SRT Ready (${counts.srt_ready})`],
-              ["ocr_ready", `OCR Only (${counts.ocr_ready})`],
             ] as const
           ).map(([id, label], i) => (
             <Button
@@ -107,12 +138,14 @@ export function EpisodesStage() {
         </div>
 
         <div className="text-muted-foreground ml-auto hidden items-center gap-2.5 text-[11px] tabular-nums lg:flex">
-          <span>OCR {counts.tsv}/{counts.total}</span>
+          <span>Aligned {counts.matched}/{counts.total}</span>
           <span className="text-border">·</span>
-          <span>Clean SRT {counts.srt}/{counts.total}</span>
+          <span className="text-success font-medium">
+            Audited {counts.audited}/{counts.total}
+          </span>
           <span className="text-border">·</span>
-          <span className="text-foreground font-medium">
-            Aligned {counts.matched}/{counts.total}
+          <span>
+            Missing: {counts.total_missing_srt} SRT / {counts.total_untagged_lines} script
           </span>
         </div>
 
@@ -144,13 +177,16 @@ export function EpisodesStage() {
               <tr className="text-muted-foreground h-7 text-[10px] font-medium tracking-wide uppercase">
                 <th className="w-12 border-r px-2.5">Ep</th>
                 <th className="border-r px-2.5">Title</th>
-                <th className="hidden w-52 border-r px-2.5 md:table-cell">
+                <th className="hidden w-48 border-r px-2.5 xl:table-cell">
                   Artifacts
                 </th>
                 <th className="hidden w-24 border-r px-2.5 text-right sm:table-cell">
                   Cues
                 </th>
-                <th className="hidden w-20 border-r px-2.5 text-right lg:table-cell">
+                <th className="w-40 border-r px-2.5">
+                  Missing Tags
+                </th>
+                <th className="hidden w-16 border-r px-2.5 text-right lg:table-cell">
                   Scenes
                 </th>
                 <th className="w-24 border-r px-2.5">Stage</th>
@@ -160,6 +196,7 @@ export function EpisodesStage() {
             <tbody>
               {filtered.map((ep) => {
                 const isOpen = ep.episode_number === openEp
+                const audited = isAudited(ep)
                 return (
                   <tr
                     key={ep.episode_number}
@@ -181,7 +218,7 @@ export function EpisodesStage() {
                         )}
                       </div>
                     </td>
-                    <td className="hidden border-r px-2.5 py-1.5 md:table-cell">
+                    <td className="hidden border-r px-2.5 py-1.5 xl:table-cell">
                       <div className="flex flex-wrap gap-1">
                         <Badge variant={ep.has_video ? "secondary" : "outline"}>
                           VID
@@ -210,12 +247,42 @@ export function EpisodesStage() {
                           ? ep.srt_count
                           : "—"}
                     </td>
+                    <td
+                      className="border-r px-2.5 py-1.5 font-mono text-[11px] tabular-nums"
+                      title={
+                        ep.has_matched
+                          ? `${ep.missing_srt_tags} untagged SRT cues, ${ep.unmatched_untagged_lines} untagged unmatched script lines (${ep.unsubtitled_lines} unsubtitled, ${ep.dvd_cut_lines} DVD cut)`
+                          : "Not aligned yet"
+                      }
+                    >
+                      {!ep.has_matched ? (
+                        <span className="text-muted-foreground">—</span>
+                      ) : audited ? (
+                        <Badge variant="success">0 missing</Badge>
+                      ) : (
+                        <div className="flex flex-wrap items-center gap-1">
+                          {ep.missing_srt_tags > 0 && (
+                            <Badge variant="destructive">
+                              {ep.missing_srt_tags} SRT
+                            </Badge>
+                          )}
+                          {ep.unmatched_untagged_lines > 0 && (
+                            <Badge variant="warning">
+                              {ep.unmatched_untagged_lines} script
+                            </Badge>
+                          )}
+                        </div>
+                      )}
+                    </td>
                     <td className="text-muted-foreground hidden border-r px-2.5 py-1.5 text-right font-mono text-[11px] tabular-nums lg:table-cell">
                       {ep.scene_count || "—"}
                     </td>
                     <td className="border-r px-2.5 py-1.5 text-[11px]">
-                      {ep.status === "matched" && (
-                        <span className="text-success font-medium">Aligned</span>
+                      {audited && (
+                        <span className="text-success font-medium">Audited</span>
+                      )}
+                      {!audited && ep.status === "matched" && (
+                        <span className="text-warning font-medium">Aligned</span>
                       )}
                       {ep.status === "srt_ready" && (
                         <span className="text-chart-2 font-medium">
@@ -265,7 +332,7 @@ export function EpisodesStage() {
               {filtered.length === 0 && (
                 <tr>
                   <td
-                    colSpan={7}
+                    colSpan={8}
                     className="text-muted-foreground px-3 py-8 text-center text-xs"
                   >
                     No episodes match your filter.
