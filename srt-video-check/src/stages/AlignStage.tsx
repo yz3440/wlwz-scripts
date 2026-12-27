@@ -20,6 +20,7 @@ import type {
   AlignmentPayload,
   DialogLinePerformance,
   EnrichedScene,
+  UnmatchedReason,
 } from "@/types/studio"
 import { Icon } from "@/components/shell/Icon"
 import {
@@ -90,6 +91,26 @@ export function AlignStage({
 
   const [alignment, setAlignment] = useState<AlignmentPayload>(initialData)
   const [subtitles, setSubtitles] = useState<AlignedSubtitle[]>(initialData.subtitles)
+  const [unmatchedReasons, setUnmatchedReasons] = useState<
+    Record<string, UnmatchedReason>
+  >(() => {
+    const map: Record<string, UnmatchedReason> = {}
+    for (const sc of initialData.script.scenes) {
+      for (const perf of sc.performances ?? []) {
+        if (perf.type !== "dialog") continue
+        for (const dp of perf.performances) {
+          if (
+            dp.type === "line" &&
+            (dp.unmatchedReason === "unsubtitled" ||
+              dp.unmatchedReason === "dvd_cut")
+          ) {
+            map[dp.lineId] = dp.unmatchedReason
+          }
+        }
+      }
+    }
+    return map
+  })
   const loading = false
   const [matching, setMatching] = useState(false)
   const [saving, setSaving] = useState(false)
@@ -273,10 +294,14 @@ export function AlignStage({
       let i = minOrd + 1
       while (i < maxMatchedOrd) {
         const ln = flatLines[i]
-        if (!lineTimestamps.has(ln.lineId)) {
+        if (!lineTimestamps.has(ln.lineId) && !unmatchedReasons[ln.lineId]) {
           const startOrd = i
           const ids: string[] = []
-          while (i < maxMatchedOrd && !lineTimestamps.has(flatLines[i].lineId)) {
+          while (
+            i < maxMatchedOrd &&
+            !lineTimestamps.has(flatLines[i].lineId) &&
+            !unmatchedReasons[flatLines[i].lineId]
+          ) {
             ids.push(flatLines[i].lineId)
             i++
           }
@@ -365,7 +390,7 @@ export function AlignStage({
           : 0,
       },
     }
-  }, [alignment, dirty, flatLines, lineById, subtitles])
+  }, [alignment, dirty, flatLines, lineById, subtitles, unmatchedReasons])
 
   const activeSub = live.evaluated[selectedIdx] ?? null
   const activeLineRef = activeSub?.lineId
@@ -542,6 +567,7 @@ export function AlignStage({
           text: s.text,
           lineId: s.lineId,
         })),
+        unmatchedReasons,
       )
       setAlignment(res.alignment)
       setSubtitles(res.alignment.subtitles)
@@ -562,7 +588,41 @@ export function AlignStage({
     } finally {
       setSaving(false)
     }
-  }, [ep, refreshEpisodes, subtitles])
+  }, [ep, refreshEpisodes, router, subtitles, unmatchedReasons])
+
+  const handleSetUnmatchedReason = useCallback(
+    async (lineIds: string[], reason: UnmatchedReason | null) => {
+      if (lineIds.length === 0) return
+      // Optimistic local update
+      setUnmatchedReasons((prev) => {
+        const next = { ...prev }
+        for (const lid of lineIds) {
+          if (reason === null) delete next[lid]
+          else next[lid] = reason
+        }
+        return next
+      })
+      try {
+        await api.setUnmatchedReason(ep, lineIds, reason)
+        toast.add({
+          type: "success",
+          title:
+            reason === null
+              ? `Cleared status on ${lineIds.length} line${lineIds.length > 1 ? "s" : ""}`
+              : `Marked ${lineIds.length} line${lineIds.length > 1 ? "s" : ""} as ${reason === "unsubtitled" ? "Unsubtitled" : "DVD Cut"}`,
+        })
+      } catch (err) {
+        // Still keep local state and mark dirty so Save Alignment persists it
+        setDirty(true)
+        toast.add({
+          type: "warning",
+          title: "Saved locally — click Save Alignment to persist",
+          description: err instanceof Error ? err.message : String(err),
+        })
+      }
+    },
+    [ep],
+  )
 
   const handleSaveLockstep = async () => {
     if (!activeLineRef) return
@@ -1261,6 +1321,7 @@ export function AlignStage({
               onlyDvdCuts={onlyDvdCuts}
               dvdCutByLine={live.dvdCutByLine}
               dvdCutContextLineIds={live.dvdCutContextLineIds}
+              unmatchedReasons={unmatchedReasons}
               focusedCutLineId={focusedCutLineId}
               activeLineId={activeSub?.lineId ?? null}
               activeCueNumber={activeSub?.index ?? null}
@@ -1272,6 +1333,7 @@ export function AlignStage({
               onLink={handleLinkFromScene}
               onSeek={handleSeekFromScene}
               onSelectCue={selectCue}
+              onSetUnmatchedReason={handleSetUnmatchedReason}
             />
           ))}
         </div>
@@ -1323,6 +1385,7 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
   onlyDvdCuts,
   dvdCutByLine,
   dvdCutContextLineIds,
+  unmatchedReasons,
   focusedCutLineId,
   activeLineId,
   activeCueNumber,
@@ -1334,6 +1397,7 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
   onLink,
   onSeek,
   onSelectCue,
+  onSetUnmatchedReason,
 }: {
   scene: EnrichedScene
   scriptSearch: string
@@ -1351,6 +1415,7 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
     }
   >
   dvdCutContextLineIds: Set<string>
+  unmatchedReasons: Record<string, UnmatchedReason>
   focusedCutLineId: string | null
   activeLineId: string | null
   activeCueNumber: number | null
@@ -1365,6 +1430,10 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
   onLink: (lineId: string) => void
   onSeek: (ms: number) => void
   onSelectCue: (cueIdx: number) => void
+  onSetUnmatchedReason: (
+    lineIds: string[],
+    reason: UnmatchedReason | null,
+  ) => void
 }) {
   const q = scriptSearch.trim().toLowerCase()
   const perfs = scene.performances ?? []
@@ -1476,10 +1545,12 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
                 const isActive = linePerf.lineId === activeLineId
                 const isFocusedCut = linePerf.lineId === focusedCutLineId
                 const ord = lineById.get(linePerf.lineId)?.orderIndex ?? -1
-                const cutCluster = dvdCutByLine.get(linePerf.lineId)
+                const savedReason = !ts ? unmatchedReasons[linePerf.lineId] ?? null : null
+                const cutCluster = !savedReason ? dvdCutByLine.get(linePerf.lineId) : undefined
                 const sandwiched =
-                  Boolean(cutCluster) ||
-                  (!ts && minOrd !== -1 && ord > minOrd && ord < maxMatchedOrd)
+                  !savedReason &&
+                  (Boolean(cutCluster) ||
+                    (!ts && minOrd !== -1 && ord > minOrd && ord < maxMatchedOrd))
 
                 return (
                   <div
@@ -1513,6 +1584,29 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
                           <Icon icon={PlayIcon} className="size-2.5" />
                           {msToCompactTime(ts.startMs)}
                         </button>
+                      ) : savedReason ? (
+                        <div className="inline-flex items-center gap-1">
+                          <Badge
+                            variant="outline"
+                            title={
+                              savedReason === "unsubtitled"
+                                ? "Verified: spoken in video audio, no hardcoded CCTV subtitle"
+                                : "Verified: cut from CCTV broadcast (DVD-exclusive)"
+                            }
+                          >
+                            {savedReason === "unsubtitled" ? "Unsubtitled" : "DVD Cut"}
+                          </Badge>
+                          <button
+                            type="button"
+                            title="Clear status tag"
+                            onClick={() =>
+                              onSetUnmatchedReason([linePerf.lineId], null)
+                            }
+                            className="text-muted-foreground hover:text-foreground cursor-pointer px-0.5 font-mono text-[10px]"
+                          >
+                            ×
+                          </button>
+                        </div>
                       ) : sandwiched ? (
                         <>
                           <Badge
@@ -1545,6 +1639,48 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
                                 )}
                               </button>
                             )}
+                          <div className="flex flex-wrap gap-1 pt-0.5">
+                            <button
+                              type="button"
+                              title="Mark as spoken in audio but unsubtitled by CCTV"
+                              onClick={() =>
+                                onSetUnmatchedReason(
+                                  [linePerf.lineId],
+                                  "unsubtitled",
+                                )
+                              }
+                              className="border-control bg-background text-muted-foreground hover:border-foreground hover:text-foreground cursor-pointer border px-1 py-0 text-[9px]"
+                            >
+                              Unsubtitled
+                            </button>
+                            <button
+                              type="button"
+                              title={
+                                cutCluster &&
+                                cutCluster.lineIds.length > 1 &&
+                                cutCluster.firstLineId === linePerf.lineId
+                                  ? `Mark all ${cutCluster.lineIds.length} lines in this block as verified DVD Cut`
+                                  : "Mark as verified DVD Cut"
+                              }
+                              onClick={() =>
+                                onSetUnmatchedReason(
+                                  cutCluster &&
+                                    cutCluster.lineIds.length > 1 &&
+                                    cutCluster.firstLineId === linePerf.lineId
+                                    ? cutCluster.lineIds
+                                    : [linePerf.lineId],
+                                  "dvd_cut",
+                                )
+                              }
+                              className="border-control bg-background text-muted-foreground hover:border-foreground hover:text-foreground cursor-pointer border px-1 py-0 text-[9px]"
+                            >
+                              {cutCluster &&
+                              cutCluster.lineIds.length > 1 &&
+                              cutCluster.firstLineId === linePerf.lineId
+                                ? `DVD Cut (${cutCluster.lineIds.length}L)`
+                                : "DVD Cut"}
+                            </button>
+                          </div>
                         </>
                       ) : (
                         <span className="text-muted-foreground font-mono text-[10px]">

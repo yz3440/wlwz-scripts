@@ -859,13 +859,17 @@ def build_alignment_payload(ep: int, override_subtitles=None, prefer_live_scenes
                                 for x in linked
                             ]
                             dp["sandwichedUnmatched"] = False
+                            dp["unmatchedReason"] = None
                         else:
                             ord_idx = line_order.get(lid, -1)
                             sandwiched = (
                                 first_matched_ord != -1
                                 and first_matched_ord < ord_idx < last_matched_ord
                             )
-                            if sandwiched and lid:
+                            reason = dp.get("unmatchedReason")
+                            if reason not in ("unsubtitled", "dvd_cut"):
+                                reason = None
+                            if sandwiched and lid and reason is None:
                                 sandwiched_line_ids.append(lid)
                             dp["startMs"] = None
                             dp["endMs"] = None
@@ -874,6 +878,7 @@ def build_alignment_payload(ep: int, override_subtitles=None, prefer_live_scenes
                             dp["subtitleIndices"] = []
                             dp["subtitles"] = []
                             dp["sandwichedUnmatched"] = sandwiched
+                            dp["unmatchedReason"] = reason
 
         sc_copy["totalLines"] = sc_total
         sc_copy["matchedLines"] = sc_matched
@@ -987,28 +992,29 @@ def build_clean_timestamped_export(alignment_payload):
                     d_out = []
                     for dp in perf.get("performances", []):
                         if dp["type"] == "line":
-                            d_out.append(
-                                {
-                                    "type": "line",
-                                    "lineId": dp.get("lineId"),
-                                    "line": dp.get("line", ""),
-                                    "startMs": dp.get("startMs"),
-                                    "endMs": dp.get("endMs"),
-                                    "startTime": dp.get("startTime"),
-                                    "endTime": dp.get("endTime"),
-                                    "subtitles": [
-                                        {
-                                            "index": sub["index"],
-                                            "startMs": sub["startMs"],
-                                            "endMs": sub["endMs"],
-                                            "startTime": sub["startTime"],
-                                            "endTime": sub["endTime"],
-                                            "text": sub["text"],
-                                        }
-                                        for sub in dp.get("subtitles", [])
-                                    ],
-                                }
-                            )
+                            line_out = {
+                                "type": "line",
+                                "lineId": dp.get("lineId"),
+                                "line": dp.get("line", ""),
+                                "startMs": dp.get("startMs"),
+                                "endMs": dp.get("endMs"),
+                                "startTime": dp.get("startTime"),
+                                "endTime": dp.get("endTime"),
+                                "subtitles": [
+                                    {
+                                        "index": sub["index"],
+                                        "startMs": sub["startMs"],
+                                        "endMs": sub["endMs"],
+                                        "startTime": sub["startTime"],
+                                        "endTime": sub["endTime"],
+                                        "text": sub["text"],
+                                    }
+                                    for sub in dp.get("subtitles", [])
+                                ],
+                            }
+                            if dp.get("unmatchedReason") in ("unsubtitled", "dvd_cut"):
+                                line_out["unmatchedReason"] = dp["unmatchedReason"]
+                            d_out.append(line_out)
                         elif dp["type"] == "speaker-action":
                             d_out.append(
                                 {
@@ -1796,6 +1802,37 @@ class StudioHandler(BaseHTTPRequestHandler):
             cm_script_path = os.path.join(cm_dir, "script_w_id.json")
             cm_ts_path = os.path.join(cm_dir, "script_timestamped.json")
 
+            # Preserve existing unmatchedReason annotations + apply any from payload
+            saved_reasons = {}
+            if os.path.exists(cm_script_path):
+                try:
+                    with open(cm_script_path, encoding="utf-8") as f:
+                        prev_script = json.load(f)
+                    for sc in prev_script.get("scenes", []):
+                        for pf in sc.get("performances", []):
+                            if pf.get("type") == "dialog":
+                                for dp in pf.get("performances", []):
+                                    if dp.get("type") == "line" and dp.get("lineId") and dp.get("unmatchedReason") in ("unsubtitled", "dvd_cut"):
+                                        saved_reasons[dp["lineId"]] = dp["unmatchedReason"]
+                except Exception:
+                    pass
+            incoming_reasons = payload.get("unmatchedReasons")
+            if isinstance(incoming_reasons, dict):
+                for k, v in incoming_reasons.items():
+                    if v in ("unsubtitled", "dvd_cut"):
+                        saved_reasons[str(k)] = v
+                    elif v is None or v == "":
+                        saved_reasons.pop(str(k), None)
+            matched_lids = {item["lineId"] for item in normalized if item.get("lineId")}
+            for sc in script_w_id.get("scenes", []):
+                for pf in sc.get("performances", []):
+                    if pf.get("type") == "dialog":
+                        for dp in pf.get("performances", []):
+                            if dp.get("type") == "line":
+                                lid = dp.get("lineId")
+                                if lid and lid not in matched_lids and lid in saved_reasons:
+                                    dp["unmatchedReason"] = saved_reasons[lid]
+
             # Guarantee SRT parity between subtitles.srt and subtitles_with_id.srt
             atomic_write(clean_srt_path, format_srt(normalized, include_line_id=False))
             atomic_write(cm_srt_path, format_srt(normalized, include_line_id=True))
@@ -1829,6 +1866,68 @@ class StudioHandler(BaseHTTPRequestHandler):
                     ],
                     "alignment": fresh_alignment,
                 }
+            )
+
+        # POST /api/episodes/<ep>/match/status -> Set unmatchedReason on a line in script_w_id.json
+        m = re.match(r"^/api/episodes/(\d+)/match/status$", path)
+        if m:
+            ep = int(m.group(1))
+            try:
+                payload = self._read_json_body()
+            except Exception as exc:
+                return self._send_json(
+                    {"error": f"Invalid JSON body: {exc}"}, HTTPStatus.BAD_REQUEST
+                )
+            line_ids = payload.get("lineIds")
+            if not isinstance(line_ids, list):
+                single = payload.get("lineId")
+                line_ids = [single] if single else []
+            reason = payload.get("unmatchedReason")
+            if reason not in ("unsubtitled", "dvd_cut", None):
+                return self._send_json(
+                    {"error": "unmatchedReason must be 'unsubtitled', 'dvd_cut', or null"},
+                    HTTPStatus.BAD_REQUEST,
+                )
+            if not line_ids:
+                return self._send_json(
+                    {"error": "Missing lineId or lineIds"}, HTTPStatus.BAD_REQUEST
+                )
+            existing_cm_dir, _ = get_clean_match_dir(ep)
+            cm_dir = existing_cm_dir or os.path.join(EPISODES_DIR, str(ep), "clean_match")
+            cm_script_path = os.path.join(cm_dir, "script_w_id.json")
+            if not os.path.exists(cm_script_path):
+                return self._send_json(
+                    {"error": "Save alignment first before tagging unmatched line status"},
+                    HTTPStatus.BAD_REQUEST,
+                )
+            with open(cm_script_path, encoding="utf-8") as f:
+                script_data = json.load(f)
+            target_set = set(str(x) for x in line_ids)
+            updated = 0
+            for sc in script_data.get("scenes", []):
+                for pf in sc.get("performances", []):
+                    if pf.get("type") == "dialog":
+                        for dp in pf.get("performances", []):
+                            if dp.get("type") == "line" and dp.get("lineId") in target_set:
+                                if reason is None:
+                                    dp.pop("unmatchedReason", None)
+                                else:
+                                    dp["unmatchedReason"] = reason
+                                updated += 1
+            atomic_write(
+                cm_script_path,
+                json.dumps(script_data, indent=2, ensure_ascii=False) + "\n",
+            )
+            fresh_alignment = build_alignment_payload(ep)
+            cm_ts_path = os.path.join(cm_dir, "script_timestamped.json")
+            if os.path.exists(cm_ts_path):
+                ts_export = build_clean_timestamped_export(fresh_alignment)
+                atomic_write(
+                    cm_ts_path,
+                    json.dumps(ts_export, indent=2, ensure_ascii=False) + "\n",
+                )
+            return self._send_json(
+                {"ok": True, "updated": updated, "alignment": fresh_alignment}
             )
 
         # POST /api/episodes/<ep>/script/line -> Lockstep 4-file screenplay edit

@@ -92,6 +92,8 @@ export interface LinkedSubtitleRef {
   coverage: number | null
 }
 
+export type UnmatchedReason = "unsubtitled" | "dvd_cut"
+
 export interface DialogLinePerformance {
   type: "line"
   dialogPerfIndex: number
@@ -105,6 +107,7 @@ export interface DialogLinePerformance {
   subtitleIndices: number[]
   subtitles: LinkedSubtitleRef[]
   sandwichedUnmatched: boolean
+  unmatchedReason?: UnmatchedReason | null
 }
 
 export interface SpeakerActionPerformance {
