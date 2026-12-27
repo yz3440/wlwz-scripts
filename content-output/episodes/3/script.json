@@ -645,7 +645,7 @@
           "performances": [
             {
               "type": "speaker-action",
-              "description": "伸手拿过沙包"
+              "description": "伸手拿过沙包，小声"
             },
             {
               "type": "line",
@@ -1007,7 +1007,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "——得送得送，再穷不能穷教育，再苦不能苦先生。得送。"
+              "line": "得送得送，再穷不能穷教育，再苦不能苦先生。得送。"
             }
           ]
         },
@@ -1363,7 +1363,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "是别扭！"
+              "line": "是别扭！挺别扭的！"
             }
           ]
         },
@@ -2096,6 +2096,10 @@
             {
               "type": "line",
               "line": "咳…像不像，行者悟空！"
+            },
+            {
+              "type": "speaker-action",
+              "description": "学猴子叫"
             }
           ]
         },
@@ -2105,7 +2109,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "哎呀……"
+              "line": "额啊……"
             }
           ]
         },
@@ -2135,7 +2139,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "呔！大胆八戒，昨儿你出卖我，我还没找你算帐呢！"
+              "line": "呔！大胆八戒，昨儿你出卖我，我还没找你算帐呢，我告诉你！"
             }
           ]
         },
@@ -2145,7 +2149,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "我告诉你，算就算，谁还怕你咋的，来……"
+              "line": "算就算，谁还怕你咋的，来……"
             }
           ]
         },
@@ -2165,7 +2169,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "来了来了来了……哟～美的很美的很～有事吗？"
+              "line": "来了来了来了……哟～美得很美得很～有事吗？"
             }
           ]
         },
@@ -2385,6 +2389,10 @@
           "type": "dialog",
           "speaker": "食客乙",
           "performances": [
+            {
+              "type": "speaker-action",
+              "description": "用方言"
+            },
             {
               "type": "line",
               "line": "我的鱼香肉丝呢？还等着钓鱼呐？"
@@ -2704,6 +2712,10 @@
           "speaker": "白展堂",
           "performances": [
             {
+              "type": "speaker-action",
+              "description": "像猴子一样大叫一声，冲到门口"
+            },
+            {
               "type": "line",
               "line": "呀！"
             }
@@ -2733,6 +2745,10 @@
           "type": "dialog",
           "speaker": "吕秀才、郭芙蓉",
           "performances": [
+            {
+              "type": "speaker-action",
+              "description": "对门口的老邢"
+            },
             {
               "type": "line",
               "line": "嗨～"
@@ -3225,7 +3241,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "——吗？"
+              "line": "……吗？"
             }
           ]
         },
@@ -6734,7 +6750,7 @@
             },
             {
               "type": "line",
-              "line": "——笑脸相迎之。呵呵，莫掌门回来啦？"
+              "line": "……笑脸相迎之。呵呵，莫掌门回来啦？"
             }
           ]
         },

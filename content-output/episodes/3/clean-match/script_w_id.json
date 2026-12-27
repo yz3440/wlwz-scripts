@@ -761,13 +761,14 @@
           "performances": [
             {
               "type": "speaker-action",
-              "description": "伸手拿过沙包"
+              "description": "伸手拿过沙包，小声"
             },
             {
               "type": "line",
               "line": "真是～",
               "lineId": "ep3-s2-l4",
-              "textToMatch": "真是～"
+              "textToMatch": "真是～",
+              "unmatchedReason": "unsubtitled"
             },
             {
               "type": "speaker-action",
@@ -1192,7 +1193,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "——得送得送，再穷不能穷教育，再苦不能苦先生。得送。",
+              "line": "得送得送，再穷不能穷教育，再苦不能苦先生。得送。",
               "lineId": "ep3-s3-l8",
               "textToMatch": "得送得送 再穷不能穷教育 再苦不能苦先生 得送",
               "unmatchedReason": "dvd_cut"
@@ -1449,7 +1450,8 @@
               "type": "line",
               "line": "对呀！",
               "lineId": "ep3-s3-l28",
-              "textToMatch": "对呀"
+              "textToMatch": "对呀",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -1629,9 +1631,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "是别扭！",
+              "line": "是别扭！挺别扭的！",
               "lineId": "ep3-s4-l6",
-              "textToMatch": "是别扭"
+              "textToMatch": "是别扭 挺别扭的"
             }
           ]
         },
@@ -1643,7 +1645,8 @@
               "type": "line",
               "line": "啊？",
               "lineId": "ep3-s4-l7",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -1739,7 +1742,8 @@
               "type": "line",
               "line": "走开！",
               "lineId": "ep3-s4-l15",
-              "textToMatch": "走开"
+              "textToMatch": "走开",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -2504,6 +2508,10 @@
               "line": "咳…像不像，行者悟空！",
               "lineId": "ep3-s6-l5",
               "textToMatch": "咳 像不像 行者悟空"
+            },
+            {
+              "type": "speaker-action",
+              "description": "学猴子叫"
             }
           ]
         },
@@ -2513,9 +2521,10 @@
           "performances": [
             {
               "type": "line",
-              "line": "哎呀……",
+              "line": "额啊……",
               "lineId": "ep3-s6-l6",
-              "textToMatch": "哎呀"
+              "textToMatch": "额啊",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -2549,9 +2558,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "呔！大胆八戒，昨儿你出卖我，我还没找你算帐呢！",
+              "line": "呔！大胆八戒，昨儿你出卖我，我还没找你算帐呢，我告诉你！",
               "lineId": "ep3-s6-l9",
-              "textToMatch": "呔 大胆八戒 昨儿你出卖我 我还没找你算帐呢"
+              "textToMatch": "呔 大胆八戒 昨儿你出卖我 我还没找你算帐呢 我告诉你"
             }
           ]
         },
@@ -2561,9 +2570,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "我告诉你，算就算，谁还怕你咋的，来……",
+              "line": "算就算，谁还怕你咋的，来……",
               "lineId": "ep3-s6-l10",
-              "textToMatch": "我告诉你 算就算 谁还怕你咋的 来"
+              "textToMatch": "算就算 谁还怕你咋的 来"
             }
           ]
         },
@@ -2585,9 +2594,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "来了来了来了……哟～美的很美的很～有事吗？",
+              "line": "来了来了来了……哟～美得很美得很～有事吗？",
               "lineId": "ep3-s6-l12",
-              "textToMatch": "来了来了来了 哟～美的很美的很～有事吗"
+              "textToMatch": "来了来了来了 哟～美得很美得很～有事吗"
             }
           ]
         },
@@ -2699,7 +2708,8 @@
               "type": "line",
               "line": "嗯！",
               "lineId": "ep3-s6-l21",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -2837,7 +2847,8 @@
               "type": "line",
               "line": "一个粉蒸肉，等了半个多时辰，杀猪呢吧？",
               "lineId": "ep3-s7-l4",
-              "textToMatch": "一个粉蒸肉 等了半个多时辰 杀猪呢吧"
+              "textToMatch": "一个粉蒸肉 等了半个多时辰 杀猪呢吧",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -2845,6 +2856,10 @@
           "type": "dialog",
           "speaker": "食客乙",
           "performances": [
+            {
+              "type": "speaker-action",
+              "description": "用方言"
+            },
             {
               "type": "line",
               "line": "我的鱼香肉丝呢？还等着钓鱼呐？",
@@ -3226,10 +3241,15 @@
           "speaker": "白展堂",
           "performances": [
             {
+              "type": "speaker-action",
+              "description": "像猴子一样大叫一声，冲到门口"
+            },
+            {
               "type": "line",
               "line": "呀！",
               "lineId": "ep3-s7-l36",
-              "textToMatch": "呀"
+              "textToMatch": "呀",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -3262,10 +3282,15 @@
           "speaker": "吕秀才、郭芙蓉",
           "performances": [
             {
+              "type": "speaker-action",
+              "description": "对门口的老邢"
+            },
+            {
               "type": "line",
               "line": "嗨～",
               "lineId": "ep3-s7-l39",
-              "textToMatch": "嗨～"
+              "textToMatch": "嗨～",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -3397,7 +3422,8 @@
               "type": "line",
               "line": "该！",
               "lineId": "ep3-s7-l50",
-              "textToMatch": "该"
+              "textToMatch": "该",
+              "unmatchedReason": "dvd_cut"
             }
           ]
         },
@@ -3409,7 +3435,8 @@
               "type": "line",
               "line": "胡说！",
               "lineId": "ep3-s7-l51",
-              "textToMatch": "胡说"
+              "textToMatch": "胡说",
+              "unmatchedReason": "dvd_cut"
             },
             {
               "type": "speaker-action",
@@ -3837,7 +3864,8 @@
               "type": "line",
               "line": "啊？",
               "lineId": "ep3-s8-l17",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled"
             }
           ]
         },
@@ -3847,7 +3875,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "——吗？",
+              "line": "……吗？",
               "lineId": "ep3-s8-l18",
               "textToMatch": "吗"
             }
@@ -8011,7 +8039,7 @@
             },
             {
               "type": "line",
-              "line": "——笑脸相迎之。呵呵，莫掌门回来啦？",
+              "line": "……笑脸相迎之。呵呵，莫掌门回来啦？",
               "lineId": "ep3-s17-l14",
               "textToMatch": "笑脸相迎之 呵呵 莫掌门回来啦"
             }

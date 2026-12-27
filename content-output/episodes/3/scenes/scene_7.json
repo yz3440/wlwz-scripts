@@ -54,6 +54,10 @@
       "speaker": "食客乙",
       "performances": [
         {
+          "type": "speaker-action",
+          "description": "用方言"
+        },
+        {
           "type": "line",
           "line": "我的鱼香肉丝呢？还等着钓鱼呐？"
         }
@@ -372,6 +376,10 @@
       "speaker": "白展堂",
       "performances": [
         {
+          "type": "speaker-action",
+          "description": "像猴子一样大叫一声，冲到门口"
+        },
+        {
           "type": "line",
           "line": "呀！"
         }
@@ -401,6 +409,10 @@
       "type": "dialog",
       "speaker": "吕秀才、郭芙蓉",
       "performances": [
+        {
+          "type": "speaker-action",
+          "description": "对门口的老邢"
+        },
         {
           "type": "line",
           "line": "嗨～"
