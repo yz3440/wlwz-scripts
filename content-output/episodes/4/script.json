@@ -1714,7 +1714,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "娘，到地儿了。下来，下来，不不不，那边那边，你看这兵部大门多好啊。"
+              "line": "好了，娘，到地儿了。下来，下来，不不不，那边那边，你看这兵部大门多好啊。"
             }
           ]
         }
@@ -1744,7 +1744,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "不是，那个兵部不也养马不是，娘，您坐这"
+              "line": "不是，那个兵部不也养马不是，娘，您坐这儿"
             },
             {
               "type": "speaker-action",
@@ -1771,8 +1771,8 @@
           "speaker": "众人",
           "performances": [
             {
-              "type": "line",
-              "line": "威～武～"
+              "type": "speaker-action",
+              "description": "小声喊\"威～武～\""
             }
           ]
         },
@@ -3686,6 +3686,16 @@
             {
               "type": "line",
               "line": "大嘴呀，可怜天下父母心。为娘的心里头只有儿啊！那个饼给我，留一块！"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "没有了。"
             }
           ]
         },
@@ -5817,7 +5827,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "行行行了，不要再废话了，算帐！"
+              "line": "行行行了，不要再废话了，算账！"
             }
           ]
         },
@@ -5837,7 +5847,7 @@
           "performances": [
             {
               "type": "line",
-              "line": "算啥帐呀？这就不玩了？接着玩！"
+              "line": "算啥账呀？这就不玩了？接着玩！"
             }
           ]
         },

@@ -2032,9 +2032,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "娘，到地儿了。下来，下来，不不不，那边那边，你看这兵部大门多好啊。",
+              "line": "好了，娘，到地儿了。下来，下来，不不不，那边那边，你看这兵部大门多好啊。",
               "lineId": "ep4-s5-l30",
-              "textToMatch": "娘 到地儿了 下来 下来 不不不 那边那边 你看这兵部大门多好啊"
+              "textToMatch": "好了 娘 到地儿了 下来 下来 不不不 那边那边 你看这兵部大门多好啊"
             }
           ]
         }
@@ -2066,9 +2066,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "不是，那个兵部不也养马不是，娘，您坐这",
+              "line": "不是，那个兵部不也养马不是，娘，您坐这儿",
               "lineId": "ep4-s6-l2",
-              "textToMatch": "不是 那个兵部不也养马不是 娘 您坐这"
+              "textToMatch": "不是 那个兵部不也养马不是 娘 您坐这儿"
             },
             {
               "type": "speaker-action",
@@ -2099,10 +2099,8 @@
           "speaker": "众人",
           "performances": [
             {
-              "type": "line",
-              "line": "威～武～",
-              "lineId": "ep4-s6-l5",
-              "textToMatch": "威～武～"
+              "type": "speaker-action",
+              "description": "小声喊\"威～武～\""
             }
           ]
         },
@@ -2113,7 +2111,7 @@
             {
               "type": "line",
               "line": "老身叩见尚书大人！",
-              "lineId": "ep4-s6-l6",
+              "lineId": "ep4-s6-l5",
               "textToMatch": "老身叩见尚书大人"
             }
           ]
@@ -2125,7 +2123,7 @@
             {
               "type": "line",
               "line": "赶快起来。",
-              "lineId": "ep4-s6-l7",
+              "lineId": "ep4-s6-l6",
               "textToMatch": "赶快起来"
             }
           ]
@@ -2137,7 +2135,7 @@
             {
               "type": "line",
               "line": "你不是就是刚才抓人的那位吗，啊？",
-              "lineId": "ep4-s6-l8",
+              "lineId": "ep4-s6-l7",
               "textToMatch": "你不是就是刚才抓人的那位吗 啊"
             }
           ]
@@ -2149,7 +2147,7 @@
             {
               "type": "line",
               "line": "那不是我。",
-              "lineId": "ep4-s6-l9",
+              "lineId": "ep4-s6-l8",
               "textToMatch": "那不是我"
             }
           ]
@@ -2161,7 +2159,7 @@
             {
               "type": "line",
               "line": "尚书大人是什么身份，怎么可能亲自抓人呢！",
-              "lineId": "ep4-s6-l10",
+              "lineId": "ep4-s6-l9",
               "textToMatch": "尚书大人是什么身份 怎么可能亲自抓人呢"
             }
           ]
@@ -2173,7 +2171,7 @@
             {
               "type": "line",
               "line": "是啊！",
-              "lineId": "ep4-s6-l11",
+              "lineId": "ep4-s6-l10",
               "textToMatch": "是啊"
             }
           ]
@@ -2185,7 +2183,7 @@
             {
               "type": "line",
               "line": "老夫人这次前来有什么事儿要交待吗？",
-              "lineId": "ep4-s6-l12",
+              "lineId": "ep4-s6-l11",
               "textToMatch": "老夫人这次前来有什么事儿要交待吗"
             }
           ]
@@ -2197,7 +2195,7 @@
             {
               "type": "line",
               "line": "交待倒没有，我就是想问问，我儿子是咋考上的状元。",
-              "lineId": "ep4-s6-l13",
+              "lineId": "ep4-s6-l12",
               "textToMatch": "交待倒没有 我就是想问问 我儿子是咋考上的状元"
             }
           ]
@@ -2217,7 +2215,7 @@
             {
               "type": "line",
               "line": "好，好一个威风凛凛的状元郎，戴三叉束发紫金冠，体挂西川红锦百花袍。",
-              "lineId": "ep4-s6-l14",
+              "lineId": "ep4-s6-l13",
               "textToMatch": "好 好一个威风凛凛的状元郎 戴三叉束发紫金冠 体挂西川红锦百花袍"
             }
           ]
@@ -2229,7 +2227,7 @@
             {
               "type": "line",
               "line": "哦，我儿子学会打扮啦？",
-              "lineId": "ep4-s6-l15",
+              "lineId": "ep4-s6-l14",
               "textToMatch": "哦 我儿子学会打扮啦"
             }
           ]
@@ -2241,7 +2239,7 @@
             {
               "type": "line",
               "line": "手持方天画戟，跨下是嘶风赤兔马。",
-              "lineId": "ep4-s6-l16",
+              "lineId": "ep4-s6-l15",
               "textToMatch": "手持方天画戟 跨下是嘶风赤兔马"
             }
           ]
@@ -2253,7 +2251,7 @@
             {
               "type": "line",
               "line": "哎哟，我儿子还学会骑马啦！",
-              "lineId": "ep4-s6-l17",
+              "lineId": "ep4-s6-l16",
               "textToMatch": "哎哟 我儿子还学会骑马啦"
             }
           ]
@@ -2265,7 +2263,7 @@
             {
               "type": "line",
               "line": "当官还能不会骑马吗，是吧！",
-              "lineId": "ep4-s6-l18",
+              "lineId": "ep4-s6-l17",
               "textToMatch": "当官还能不会骑马吗 是吧"
             }
           ]
@@ -2277,7 +2275,7 @@
             {
               "type": "line",
               "line": "探花郎迎面赶来，一个回合返身便走，李状元伸手照背心那么一提——",
-              "lineId": "ep4-s6-l19",
+              "lineId": "ep4-s6-l18",
               "textToMatch": "探花郎迎面赶来 一个回合返身便走 李状元伸手照背心那么一提"
             }
           ]
@@ -2289,7 +2287,7 @@
             {
               "type": "line",
               "line": "一提？",
-              "lineId": "ep4-s6-l20",
+              "lineId": "ep4-s6-l19",
               "textToMatch": "一提"
             }
           ]
@@ -2301,7 +2299,7 @@
             {
               "type": "line",
               "line": "把探花郎提到马上，往空中上一抛，双手接住了双脚，双臂一用力，只听得——噗~~~",
-              "lineId": "ep4-s6-l21",
+              "lineId": "ep4-s6-l20",
               "textToMatch": "把探花郎提到马上 往空中上一抛 双手接住了双脚 双臂一用力 只听得 噗"
             }
           ]
@@ -2313,7 +2311,7 @@
             {
               "type": "line",
               "line": "哎呀，妈呀！",
-              "lineId": "ep4-s6-l22",
+              "lineId": "ep4-s6-l21",
               "textToMatch": "哎呀 妈呀"
             }
           ]
@@ -2325,7 +2323,7 @@
             {
               "type": "line",
               "line": "就劈成了两半啊。",
-              "lineId": "ep4-s6-l23",
+              "lineId": "ep4-s6-l22",
               "textToMatch": "就劈成了两半啊"
             }
           ]
@@ -2337,7 +2335,7 @@
             {
               "type": "line",
               "line": "啊？我儿还学会撕人啦？",
-              "lineId": "ep4-s6-l24",
+              "lineId": "ep4-s6-l23",
               "textToMatch": "啊 我儿还学会撕人啦"
             }
           ]
@@ -2349,7 +2347,7 @@
             {
               "type": "line",
               "line": "比撕鸡腿难不到哪儿去。",
-              "lineId": "ep4-s6-l25",
+              "lineId": "ep4-s6-l24",
               "textToMatch": "比撕鸡腿难不到哪儿去"
             }
           ]
@@ -2365,7 +2363,7 @@
             {
               "type": "line",
               "line": "跟榜眼那场才叫精彩呢。李状元手持两把宣花板斧，",
-              "lineId": "ep4-s6-l26",
+              "lineId": "ep4-s6-l25",
               "textToMatch": "跟榜眼那场才叫精彩呢 李状元手持两把宣花板斧"
             }
           ]
@@ -2377,7 +2375,7 @@
             {
               "type": "line",
               "line": "那不是方天画戟吗？",
-              "lineId": "ep4-s6-l27",
+              "lineId": "ep4-s6-l26",
               "textToMatch": "那不是方天画戟吗"
             }
           ]
@@ -2389,7 +2387,7 @@
             {
               "type": "line",
               "line": "啊，上回那是马战，这回变陆战了，只见我们状元郎，双手持两把宣花板斧，冲进了人群呐，那是左劈右砍，胳膊来挡剁胳膊，腿来挡剁大腿，直杀的是昏天黑地，血流成河！",
-              "lineId": "ep4-s6-l28",
+              "lineId": "ep4-s6-l27",
               "textToMatch": "啊 上回那是马战 这回变陆战了 只见我们状元郎 双手持两把宣花板斧 冲进了人群呐 那是左劈右砍 胳膊来挡剁胳膊 腿来挡剁大腿 直杀的是昏天黑地 血流成河"
             }
           ]
@@ -2401,7 +2399,7 @@
             {
               "type": "line",
               "line": "儿啊，娘受不了了，受不了了！",
-              "lineId": "ep4-s6-l29",
+              "lineId": "ep4-s6-l28",
               "textToMatch": "儿啊 娘受不了了 受不了了"
             }
           ]
@@ -2413,7 +2411,7 @@
             {
               "type": "line",
               "line": "我找地儿您歇会儿去。",
-              "lineId": "ep4-s6-l30",
+              "lineId": "ep4-s6-l29",
               "textToMatch": "我找地儿您歇会儿去"
             }
           ]
@@ -4369,12 +4367,24 @@
         },
         {
           "type": "dialog",
+          "speaker": "郭芙蓉",
+          "performances": [
+            {
+              "type": "line",
+              "line": "没有了。",
+              "lineId": "ep4-s10-l34",
+              "textToMatch": "没有了"
+            }
+          ]
+        },
+        {
+          "type": "dialog",
           "speaker": "李大嘴",
           "performances": [
             {
               "type": "line",
               "line": "后头写的啥啊？刺的啥玩意儿你给我念念？我不认字……",
-              "lineId": "ep4-s10-l34",
+              "lineId": "ep4-s10-l35",
               "textToMatch": "后头写的啥啊 刺的啥玩意儿你给我念念 我不认字"
             }
           ]
@@ -6882,9 +6892,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "行行行了，不要再废话了，算帐！",
+              "line": "行行行了，不要再废话了，算账！",
               "lineId": "ep4-s17-l13",
-              "textToMatch": "行行行了 不要再废话了 算帐"
+              "textToMatch": "行行行了 不要再废话了 算账"
             }
           ]
         },
@@ -6906,9 +6916,9 @@
           "performances": [
             {
               "type": "line",
-              "line": "算啥帐呀？这就不玩了？接着玩！",
+              "line": "算啥账呀？这就不玩了？接着玩！",
               "lineId": "ep4-s17-l15",
-              "textToMatch": "算啥帐呀 这就不玩了 接着玩"
+              "textToMatch": "算啥账呀 这就不玩了 接着玩"
             }
           ]
         },

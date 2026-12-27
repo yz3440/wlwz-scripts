@@ -21,7 +21,7 @@
       "performances": [
         {
           "type": "line",
-          "line": "不是，那个兵部不也养马不是，娘，您坐这"
+          "line": "不是，那个兵部不也养马不是，娘，您坐这儿"
         },
         {
           "type": "speaker-action",
@@ -48,8 +48,8 @@
       "speaker": "众人",
       "performances": [
         {
-          "type": "line",
-          "line": "威～武～"
+          "type": "speaker-action",
+          "description": "小声喊\"威～武～\""
         }
       ]
     },
