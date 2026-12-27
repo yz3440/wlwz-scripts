@@ -360,6 +360,62 @@ export function AlignStage({
     const dvdCutLineCount = dvdCutByLine.size
     const isolatedCutCount = dvdCutClusters.filter((c) => c.isIsolated).length
 
+    // Auto-detect space-bounded combined subtitle cards adjacent to unmatched lines
+    interface SplitSuggestion {
+      cueIdx: number
+      cueNumber: number
+      leftText: string
+      leftLineId: string
+      rightText: string
+      rightLineId: string
+    }
+    const splitSuggestions = new Map<string, SplitSuggestion>()
+    for (let i = 0; i < flatLines.length; i++) {
+      const ln = flatLines[i]
+      if (lineTimestamps.has(ln.lineId) || unmatchedReasons[ln.lineId]) continue
+      const nln = ln.textToMatch.replace(/\s+/g, "")
+      if (!nln) continue
+      // Check space-bounded suffix of last cue of previous line
+      if (i > 0) {
+        const prevLn = flatLines[i - 1]
+        const prevTs = lineTimestamps.get(prevLn.lineId)
+        const lastSub = prevTs?.subs[prevTs.subs.length - 1]
+        if (lastSub) {
+          const t = lastSub.text.trim()
+          if (t.endsWith(` ${nln}`) && t.length > nln.length + 1) {
+            splitSuggestions.set(ln.lineId, {
+              cueIdx: lastSub.index - 1,
+              cueNumber: lastSub.index,
+              leftText: t.slice(0, t.length - nln.length - 1).trim(),
+              leftLineId: prevLn.lineId,
+              rightText: nln,
+              rightLineId: ln.lineId,
+            })
+            continue
+          }
+        }
+      }
+      // Check space-bounded prefix of first cue of next line
+      if (i + 1 < flatLines.length) {
+        const nextLn = flatLines[i + 1]
+        const nextTs = lineTimestamps.get(nextLn.lineId)
+        const firstSub = nextTs?.subs[0]
+        if (firstSub) {
+          const t = firstSub.text.trim()
+          if (t.startsWith(`${nln} `) && t.length > nln.length + 1) {
+            splitSuggestions.set(ln.lineId, {
+              cueIdx: firstSub.index - 1,
+              cueNumber: firstSub.index,
+              leftText: nln,
+              leftLineId: ln.lineId,
+              rightText: t.slice(nln.length + 1).trim(),
+              rightLineId: nextLn.lineId,
+            })
+          }
+        }
+      }
+    }
+
     return {
       evaluated,
       lineTimestamps,
@@ -368,6 +424,7 @@ export function AlignStage({
       dvdCutClusters,
       dvdCutByLine,
       dvdCutContextLineIds,
+      splitSuggestions,
       stats: {
         schemaOk: alignment?.gate.schemaOk ?? true,
         orphanCount,
@@ -622,6 +679,57 @@ export function AlignStage({
       }
     },
     [ep],
+  )
+
+  const handleAutoSplitSuggestion = useCallback(
+    (sugg: {
+      cueIdx: number
+      cueNumber: number
+      leftText: string
+      leftLineId: string
+      rightText: string
+      rightLineId: string
+    }) => {
+      setSubtitles((prev) => {
+        const target = prev[sugg.cueIdx]
+        if (!target) return prev
+        const dur = target.endMs - target.startMs
+        const ratio =
+          sugg.leftText.length /
+          Math.max(1, sugg.leftText.length + sugg.rightText.length)
+        const midMs = Math.max(
+          target.startMs + 40,
+          Math.min(target.endMs - 40, target.startMs + Math.round(dur * ratio)),
+        )
+        const next = [...prev]
+        next.splice(
+          sugg.cueIdx,
+          1,
+          {
+            ...target,
+            endMs: midMs,
+            endTime: msToSrtTime(midMs),
+            text: sugg.leftText,
+            lineId: sugg.leftLineId,
+          },
+          {
+            ...target,
+            startMs: midMs,
+            startTime: msToSrtTime(midMs),
+            text: sugg.rightText,
+            lineId: sugg.rightLineId,
+          },
+        )
+        return next.map((item, i) => ({ ...item, index: i + 1 }))
+      })
+      setDirty(true)
+      toast.add({
+        type: "success",
+        title: `Auto-split cue #${sugg.cueNumber}`,
+        description: `${sugg.leftText} [${shortLineId(sugg.leftLineId)}] + ${sugg.rightText} [${shortLineId(sugg.rightLineId)}]`,
+      })
+    },
+    [],
   )
 
   const handleSaveLockstep = async () => {
@@ -1321,6 +1429,7 @@ export function AlignStage({
               onlyDvdCuts={onlyDvdCuts}
               dvdCutByLine={live.dvdCutByLine}
               dvdCutContextLineIds={live.dvdCutContextLineIds}
+              splitSuggestions={live.splitSuggestions}
               unmatchedReasons={unmatchedReasons}
               focusedCutLineId={focusedCutLineId}
               activeLineId={activeSub?.lineId ?? null}
@@ -1334,6 +1443,7 @@ export function AlignStage({
               onSeek={handleSeekFromScene}
               onSelectCue={selectCue}
               onSetUnmatchedReason={handleSetUnmatchedReason}
+              onAutoSplit={handleAutoSplitSuggestion}
             />
           ))}
         </div>
@@ -1385,6 +1495,7 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
   onlyDvdCuts,
   dvdCutByLine,
   dvdCutContextLineIds,
+  splitSuggestions,
   unmatchedReasons,
   focusedCutLineId,
   activeLineId,
@@ -1398,6 +1509,7 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
   onSeek,
   onSelectCue,
   onSetUnmatchedReason,
+  onAutoSplit,
 }: {
   scene: EnrichedScene
   scriptSearch: string
@@ -1415,6 +1527,17 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
     }
   >
   dvdCutContextLineIds: Set<string>
+  splitSuggestions: Map<
+    string,
+    {
+      cueIdx: number
+      cueNumber: number
+      leftText: string
+      leftLineId: string
+      rightText: string
+      rightLineId: string
+    }
+  >
   unmatchedReasons: Record<string, UnmatchedReason>
   focusedCutLineId: string | null
   activeLineId: string | null
@@ -1434,6 +1557,14 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
     lineIds: string[],
     reason: UnmatchedReason | null,
   ) => void
+  onAutoSplit: (sugg: {
+    cueIdx: number
+    cueNumber: number
+    leftText: string
+    leftLineId: string
+    rightText: string
+    rightLineId: string
+  }) => void
 }) {
   const q = scriptSearch.trim().toLowerCase()
   const perfs = scene.performances ?? []
@@ -1640,6 +1771,21 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
                               </button>
                             )}
                           <div className="flex flex-wrap gap-1 pt-0.5">
+                            {splitSuggestions.has(linePerf.lineId) && (
+                              <button
+                                type="button"
+                                title={`Auto-split combined cue #${splitSuggestions.get(linePerf.lineId)!.cueNumber} into "${splitSuggestions.get(linePerf.lineId)!.leftText}" + "${splitSuggestions.get(linePerf.lineId)!.rightText}"`}
+                                onClick={() =>
+                                  onAutoSplit(
+                                    splitSuggestions.get(linePerf.lineId)!,
+                                  )
+                                }
+                                className="border-foreground bg-foreground text-background hover:opacity-90 inline-flex cursor-pointer items-center gap-0.5 border px-1 py-0 text-[9px] font-medium"
+                              >
+                                <Icon icon={Scissor01Icon} className="size-2.5" />
+                                Split #{splitSuggestions.get(linePerf.lineId)!.cueNumber}
+                              </button>
+                            )}
                             <button
                               type="button"
                               title="Mark as spoken in audio but unsubtitled by CCTV"
