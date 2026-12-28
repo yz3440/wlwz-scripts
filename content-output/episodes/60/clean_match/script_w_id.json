@@ -112,7 +112,9 @@
               "type": "line",
               "line": "就是。",
               "lineId": "ep60-s1-l8",
-              "textToMatch": "就是"
+              "textToMatch": "就是",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -232,7 +234,9 @@
               "type": "line",
               "line": "嗯？",
               "lineId": "ep60-s1-l17",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -256,7 +260,9 @@
               "type": "line",
               "line": "呵呵……",
               "lineId": "ep60-s1-l19",
-              "textToMatch": "呵呵"
+              "textToMatch": "呵呵",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -740,7 +746,9 @@
               "type": "line",
               "line": "你……",
               "lineId": "ep60-s2-l14",
-              "textToMatch": "你"
+              "textToMatch": "你",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -928,7 +936,9 @@
               "type": "line",
               "line": "噢~",
               "lineId": "ep60-s2-l28",
-              "textToMatch": "噢"
+              "textToMatch": "噢",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         }
@@ -1082,7 +1092,9 @@
               "type": "line",
               "line": "哦好",
               "lineId": "ep60-s3-l11",
-              "textToMatch": "哦好"
+              "textToMatch": "哦好",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1238,7 +1250,9 @@
               "type": "line",
               "line": "啊~",
               "lineId": "ep60-s3-l23",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1324,7 +1338,9 @@
               "type": "line",
               "line": "嗯？",
               "lineId": "ep60-s3-l30",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1622,7 +1638,9 @@
               "type": "line",
               "line": "哎，环保搞不好，小命就难保喽！瞧一瞧看一看了啊！保护大环境……",
               "lineId": "ep60-s4-l1",
-              "textToMatch": "哎 环保搞不好 小命就难保喽 瞧一瞧看一看了啊 保护大环境"
+              "textToMatch": "哎 环保搞不好 小命就难保喽 瞧一瞧看一看了啊 保护大环境",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1634,7 +1652,9 @@
               "type": "line",
               "line": "莫小贝你给我回来！我说你怎么又来了？啊啊？",
               "lineId": "ep60-s4-l2",
-              "textToMatch": "莫小贝你给我回来 我说你怎么又来了 啊啊"
+              "textToMatch": "莫小贝你给我回来 我说你怎么又来了 啊啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1646,7 +1666,9 @@
               "type": "line",
               "line": "你问我我问谁啊？小郭姐姐，你说咱俩得熬到啥时候啊？",
               "lineId": "ep60-s4-l3",
-              "textToMatch": "你问我我问谁啊 小郭姐姐 你说咱俩得熬到啥时候啊"
+              "textToMatch": "你问我我问谁啊 小郭姐姐 你说咱俩得熬到啥时候啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1658,7 +1680,9 @@
               "type": "line",
               "line": "你问我我问谁去呀？算了，我还是甭跟你废话了。",
               "lineId": "ep60-s4-l4",
-              "textToMatch": "你问我我问谁去呀 算了 我还是甭跟你废话了"
+              "textToMatch": "你问我我问谁去呀 算了 我还是甭跟你废话了",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             },
             {
               "type": "speaker-action",
@@ -1668,7 +1692,9 @@
               "type": "line",
               "line": "回头让你嫂子看见啊，又该燃烧青春了。",
               "lineId": "ep60-s4-l5",
-              "textToMatch": "回头让你嫂子看见啊 又该燃烧青春了"
+              "textToMatch": "回头让你嫂子看见啊 又该燃烧青春了",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1680,7 +1706,9 @@
               "type": "line",
               "line": "喂喂喂，你把传单都扫了，那人家怎么拣起来看啊？",
               "lineId": "ep60-s4-l6",
-              "textToMatch": "喂喂喂 你把传单都扫了 那人家怎么拣起来看啊"
+              "textToMatch": "喂喂喂 你把传单都扫了 那人家怎么拣起来看啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1692,7 +1720,9 @@
               "type": "line",
               "line": "我不管！",
               "lineId": "ep60-s4-l7",
-              "textToMatch": "我不管"
+              "textToMatch": "我不管",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1704,7 +1734,9 @@
               "type": "line",
               "line": "你！烦死人了！早知道这样，我当初就应该跟陆师兄回衡山。",
               "lineId": "ep60-s4-l8",
-              "textToMatch": "你 烦死人了 早知道这样 我当初就应该跟陆师兄回衡山"
+              "textToMatch": "你 烦死人了 早知道这样 我当初就应该跟陆师兄回衡山",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1716,7 +1748,9 @@
               "type": "line",
               "line": "早知道这样，我当初就不该回来！你看人家闯荡江湖，那都是刀光剑影、快意恩仇，最不济的也混了个小名声，再瞧我这个，江湖儿女扫大街！",
               "lineId": "ep60-s4-l9",
-              "textToMatch": "早知道这样 我当初就不该回来 你看人家闯荡江湖 那都是刀光剑影 快意恩仇 最不济的也混了个小名声 再瞧我这个 江湖儿女扫大街"
+              "textToMatch": "早知道这样 我当初就不该回来 你看人家闯荡江湖 那都是刀光剑影 快意恩仇 最不济的也混了个小名声 再瞧我这个 江湖儿女扫大街",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1728,7 +1762,9 @@
               "type": "line",
               "line": "还有我哪！人家当掌门，那都是八面威风、呼来喝去，再瞧瞧咱，好不容易混上个五岳盟主吧，跟白当一样！这不，还给人家发小广告呢！",
               "lineId": "ep60-s4-l10",
-              "textToMatch": "还有我哪 人家当掌门 那都是八面威风 呼来喝去 再瞧瞧咱 好不容易混上个五岳盟主吧 跟白当一样 这不 还给人家发小广告呢"
+              "textToMatch": "还有我哪 人家当掌门 那都是八面威风 呼来喝去 再瞧瞧咱 好不容易混上个五岳盟主吧 跟白当一样 这不 还给人家发小广告呢",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1740,7 +1776,9 @@
               "type": "line",
               "line": "发小广告就算不错了，过两天呀，说不定让你发名片。",
               "lineId": "ep60-s4-l11",
-              "textToMatch": "发小广告就算不错了 过两天呀 说不定让你发名片"
+              "textToMatch": "发小广告就算不错了 过两天呀 说不定让你发名片",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1752,7 +1790,9 @@
               "type": "line",
               "line": "发什么名片？",
               "lineId": "ep60-s4-l12",
-              "textToMatch": "发什么名片"
+              "textToMatch": "发什么名片",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1764,7 +1804,9 @@
               "type": "line",
               "line": "家政服务，买票打折疏通地沟推销药品。",
               "lineId": "ep60-s4-l13",
-              "textToMatch": "家政服务 买票打折疏通地沟推销药品"
+              "textToMatch": "家政服务 买票打折疏通地沟推销药品",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1924,7 +1966,9 @@
               "type": "line",
               "line": "快去快去！",
               "lineId": "ep60-s4-l26",
-              "textToMatch": "快去快去"
+              "textToMatch": "快去快去",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2371,7 +2415,9 @@
               "type": "line",
               "line": "嗯？",
               "lineId": "ep60-s5-l22",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2395,7 +2441,9 @@
               "type": "line",
               "line": "嗯？",
               "lineId": "ep60-s5-l24",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2419,7 +2467,9 @@
               "type": "line",
               "line": "嗯？",
               "lineId": "ep60-s5-l26",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2467,7 +2517,9 @@
               "type": "line",
               "line": "嗯？",
               "lineId": "ep60-s5-l30",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2943,7 +2995,9 @@
               "type": "line",
               "line": "帮？",
               "lineId": "ep60-s6-l31",
-              "textToMatch": "帮"
+              "textToMatch": "帮",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3298,7 +3352,9 @@
               "type": "line",
               "line": "哎？",
               "lineId": "ep60-s7-l24",
-              "textToMatch": "哎"
+              "textToMatch": "哎",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3362,7 +3418,9 @@
               "type": "line",
               "line": "嗯？",
               "lineId": "ep60-s7-l29",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3386,7 +3444,9 @@
               "type": "line",
               "line": "啊？",
               "lineId": "ep60-s7-l31",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4293,7 +4353,9 @@
               "type": "line",
               "line": "$%%@#$$%&*&……",
               "lineId": "ep60-s13-l13",
-              "textToMatch": "$%%@#$$%&*&"
+              "textToMatch": "$%%@#$$%&*&",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4325,7 +4387,9 @@
               "type": "line",
               "line": "对！",
               "lineId": "ep60-s13-l15",
-              "textToMatch": "对"
+              "textToMatch": "对",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4337,7 +4401,9 @@
               "type": "line",
               "line": "嗯！",
               "lineId": "ep60-s13-l16",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5671,7 +5737,9 @@
               "type": "line",
               "line": "哎。",
               "lineId": "ep60-s18-l16",
-              "textToMatch": "哎"
+              "textToMatch": "哎",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5747,7 +5815,9 @@
               "type": "line",
               "line": "对。",
               "lineId": "ep60-s18-l22",
-              "textToMatch": "对"
+              "textToMatch": "对",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6233,7 +6303,9 @@
               "type": "line",
               "line": "大姐……",
               "lineId": "ep60-s20-l7",
-              "textToMatch": "大姐"
+              "textToMatch": "大姐",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6245,7 +6317,9 @@
               "type": "line",
               "line": "$%$&*%*&……",
               "lineId": "ep60-s20-l8",
-              "textToMatch": "$%$&*%*&"
+              "textToMatch": "$%$&*%*&",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6583,7 +6657,9 @@
               "type": "line",
               "line": "嘘！",
               "lineId": "ep60-s21-l6",
-              "textToMatch": "嘘"
+              "textToMatch": "嘘",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7217,7 +7293,9 @@
               "type": "line",
               "line": "啊？",
               "lineId": "ep60-s22-l29",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },

@@ -125,7 +125,8 @@
               "line": "发型也挺帅~",
               "lineId": "ep5-s1-l9",
               "textToMatch": "发型也挺帅",
-              "unmatchedReason": "unsubtitled"
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "human"
             }
           ]
         },
@@ -238,7 +239,8 @@
               "line": "跟我们到衙门去说吧！",
               "lineId": "ep5-s1-l18",
               "textToMatch": "跟我们到衙门去说吧",
-              "unmatchedReason": "dvd_cut"
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "human"
             }
           ]
         },
@@ -251,7 +253,8 @@
               "line": "你说什么？",
               "lineId": "ep5-s1-l19",
               "textToMatch": "你说什么",
-              "unmatchedReason": "dvd_cut"
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "human"
             }
           ]
         },
@@ -264,7 +267,8 @@
               "line": "厄，秀才的意思是说，我们把衙门给你包下来了。庆贺生日……",
               "lineId": "ep5-s1-l20",
               "textToMatch": "厄 秀才的意思是说 我们把衙门给你包下来了 庆贺生日",
-              "unmatchedReason": "dvd_cut"
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "human"
             }
           ]
         },
@@ -277,7 +281,8 @@
               "line": "呵，包那干啥呀？",
               "lineId": "ep5-s1-l21",
               "textToMatch": "呵 包那干啥呀",
-              "unmatchedReason": "dvd_cut"
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "human"
             }
           ]
         },
@@ -290,7 +295,8 @@
               "line": "让你过一过当官的瘾嘛！",
               "lineId": "ep5-s1-l22",
               "textToMatch": "让你过一过当官的瘾嘛",
-              "unmatchedReason": "dvd_cut"
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "human"
             }
           ]
         },
@@ -1182,7 +1188,9 @@
               "type": "line",
               "line": "妈呀，妈呀。",
               "lineId": "ep5-s1-l91",
-              "textToMatch": "妈呀 妈呀"
+              "textToMatch": "妈呀 妈呀",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1546,7 +1554,9 @@
               "type": "line",
               "line": "哎呀，我认识她的那会，她还是个小丫头片子呢。",
               "lineId": "ep5-s3-l11",
-              "textToMatch": "哎呀 我认识她的那会 她还是个小丫头片子呢"
+              "textToMatch": "哎呀 我认识她的那会 她还是个小丫头片子呢",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1558,7 +1568,9 @@
               "type": "line",
               "line": "她还有年轻的时候啊？",
               "lineId": "ep5-s3-l12",
-              "textToMatch": "她还有年轻的时候啊"
+              "textToMatch": "她还有年轻的时候啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1570,7 +1582,9 @@
               "type": "line",
               "line": "她现在也不大啊！",
               "lineId": "ep5-s3-l13",
-              "textToMatch": "她现在也不大啊"
+              "textToMatch": "她现在也不大啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1606,7 +1620,9 @@
               "type": "line",
               "line": "嗯。",
               "lineId": "ep5-s3-l16",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2113,7 +2129,9 @@
               "type": "line",
               "line": "后来，瓜子皮在你脸上。",
               "lineId": "ep5-s5-l4",
-              "textToMatch": "后来 瓜子皮在你脸上"
+              "textToMatch": "后来 瓜子皮在你脸上",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2125,7 +2143,9 @@
               "type": "line",
               "line": "哦……",
               "lineId": "ep5-s5-l5",
-              "textToMatch": "哦"
+              "textToMatch": "哦",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2137,7 +2157,9 @@
               "type": "line",
               "line": "下巴上。",
               "lineId": "ep5-s5-l6",
-              "textToMatch": "下巴上"
+              "textToMatch": "下巴上",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2149,7 +2171,9 @@
               "type": "line",
               "line": "哦，嘿嘿，接着说接着说。",
               "lineId": "ep5-s5-l7",
-              "textToMatch": "哦 嘿嘿 接着说接着说"
+              "textToMatch": "哦 嘿嘿 接着说接着说",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2347,7 +2371,9 @@
               "type": "line",
               "line": "没事吧？用不用歇会？",
               "lineId": "ep5-s6-l2",
-              "textToMatch": "没事吧 用不用歇会"
+              "textToMatch": "没事吧 用不用歇会",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2359,7 +2385,9 @@
               "type": "line",
               "line": "你不累吗？",
               "lineId": "ep5-s6-l3",
-              "textToMatch": "你不累吗"
+              "textToMatch": "你不累吗",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4641,7 +4669,9 @@
               "type": "line",
               "line": "那你先静一静，我先下去了啊。",
               "lineId": "ep5-s15-l3",
-              "textToMatch": "那你先静一静 我先下去了啊"
+              "textToMatch": "那你先静一静 我先下去了啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4653,7 +4683,9 @@
               "type": "line",
               "line": "等等，你能陪我多呆一会吗？就一会儿。",
               "lineId": "ep5-s15-l4",
-              "textToMatch": "等等 你能陪我多呆一会吗 就一会儿"
+              "textToMatch": "等等 你能陪我多呆一会吗 就一会儿",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4665,7 +4697,9 @@
               "type": "line",
               "line": "哦……",
               "lineId": "ep5-s15-l5",
-              "textToMatch": "哦"
+              "textToMatch": "哦",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5380,7 +5414,9 @@
               "type": "line",
               "line": "快坐，坐。",
               "lineId": "ep5-s17-l10",
-              "textToMatch": "快坐 坐"
+              "textToMatch": "快坐 坐",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6824,7 +6860,9 @@
               "type": "line",
               "line": "好好好。",
               "lineId": "ep5-s21-l8",
-              "textToMatch": "好好好"
+              "textToMatch": "好好好",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },

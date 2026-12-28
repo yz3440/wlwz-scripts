@@ -263,7 +263,9 @@
               "type": "line",
               "line": "一，二，三。",
               "lineId": "ep11-s2-l2",
-              "textToMatch": "一 二 三"
+              "textToMatch": "一 二 三",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -842,7 +844,9 @@
               "type": "line",
               "line": "哦哈呦咕哒咿嘛嘶。",
               "lineId": "ep11-s4-l1",
-              "textToMatch": "哦哈呦咕哒咿嘛嘶"
+              "textToMatch": "哦哈呦咕哒咿嘛嘶",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -854,7 +858,9 @@
               "type": "line",
               "line": "哼的啥？",
               "lineId": "ep11-s4-l2",
-              "textToMatch": "哼的啥"
+              "textToMatch": "哼的啥",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1042,7 +1048,9 @@
               "type": "line",
               "line": "我……",
               "lineId": "ep11-s4-l17",
-              "textToMatch": "我"
+              "textToMatch": "我",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1114,7 +1122,9 @@
               "type": "line",
               "line": "哎，好。",
               "lineId": "ep11-s4-l23",
-              "textToMatch": "哎 好"
+              "textToMatch": "哎 好",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1950,7 +1960,9 @@
               "type": "line",
               "line": "杨柳叶子青儿啊。",
               "lineId": "ep11-s6-l36",
-              "textToMatch": "杨柳叶子青儿啊"
+              "textToMatch": "杨柳叶子青儿啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         }
@@ -2630,7 +2642,9 @@
               "type": "line",
               "line": "恩？",
               "lineId": "ep11-s9-l10",
-              "textToMatch": "恩"
+              "textToMatch": "恩",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2966,7 +2980,9 @@
               "type": "line",
               "line": "老白？",
               "lineId": "ep11-s11-l4",
-              "textToMatch": "老白"
+              "textToMatch": "老白",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5482,7 +5498,9 @@
               "type": "line",
               "line": "说啥？",
               "lineId": "ep11-s18-l7",
-              "textToMatch": "说啥"
+              "textToMatch": "说啥",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5494,7 +5512,9 @@
               "type": "line",
               "line": "你读过《论语》吗？没有。你读过《老子》吗？没有，你读过《庄子》吗？没有，就这样一直说说，说得我就烦了我就过来喝茶了。",
               "lineId": "ep11-s18-l8",
-              "textToMatch": "你读过《论语》吗 没有 你读过《老子》吗 没有 你读过《庄子》吗 没有 就这样一直说说 说得我就烦了我就过来喝茶了"
+              "textToMatch": "你读过《论语》吗 没有 你读过《老子》吗 没有 你读过《庄子》吗 没有 就这样一直说说 说得我就烦了我就过来喝茶了",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5582,7 +5602,9 @@
               "type": "line",
               "line": "恩。",
               "lineId": "ep11-s18-l15",
-              "textToMatch": "恩"
+              "textToMatch": "恩",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5777,7 +5799,9 @@
               "type": "line",
               "line": "好好，我这就去。",
               "lineId": "ep11-s19-l10",
-              "textToMatch": "好好 我这就去"
+              "textToMatch": "好好 我这就去",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5789,7 +5813,9 @@
               "type": "line",
               "line": "这边是怡红楼，这边改成快绿阁，怡红快绿，美死了！",
               "lineId": "ep11-s19-l11",
-              "textToMatch": "这边是怡红楼 这边改成快绿阁 怡红快绿 美死了"
+              "textToMatch": "这边是怡红楼 这边改成快绿阁 怡红快绿 美死了",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         }
@@ -5815,7 +5841,9 @@
               "type": "line",
               "line": "哎呀妈呀。",
               "lineId": "ep11-s20-l1",
-              "textToMatch": "哎呀妈呀"
+              "textToMatch": "哎呀妈呀",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6063,7 +6091,9 @@
               "type": "line",
               "line": "恩？",
               "lineId": "ep11-s20-l21",
-              "textToMatch": "恩"
+              "textToMatch": "恩",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         }
@@ -6221,7 +6251,9 @@
               "type": "line",
               "line": "走啥地位呀？",
               "lineId": "ep11-s21-l11",
-              "textToMatch": "走啥地位呀"
+              "textToMatch": "走啥地位呀",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6233,7 +6265,9 @@
               "type": "line",
               "line": "就是，彩排一下，熟悉熟悉场地。",
               "lineId": "ep11-s21-l12",
-              "textToMatch": "就是 彩排一下 熟悉熟悉场地"
+              "textToMatch": "就是 彩排一下 熟悉熟悉场地",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6305,7 +6339,9 @@
               "type": "line",
               "line": "大嘴，你咋不去啊？",
               "lineId": "ep11-s21-l18",
-              "textToMatch": "大嘴 你咋不去啊"
+              "textToMatch": "大嘴 你咋不去啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6317,7 +6353,9 @@
               "type": "line",
               "line": "我去干啥呀？",
               "lineId": "ep11-s21-l19",
-              "textToMatch": "我去干啥呀"
+              "textToMatch": "我去干啥呀",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6329,7 +6367,9 @@
               "type": "line",
               "line": "那热汤面，你不得随时伺候着？",
               "lineId": "ep11-s21-l20",
-              "textToMatch": "那热汤面 你不得随时伺候着"
+              "textToMatch": "那热汤面 你不得随时伺候着",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6341,7 +6381,9 @@
               "type": "line",
               "line": "都去都去！",
               "lineId": "ep11-s21-l21",
-              "textToMatch": "都去都去"
+              "textToMatch": "都去都去",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6353,7 +6395,9 @@
               "type": "line",
               "line": "我去我去啊！",
               "lineId": "ep11-s21-l22",
-              "textToMatch": "我去我去啊"
+              "textToMatch": "我去我去啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6381,7 +6425,9 @@
               "type": "line",
               "line": "快走啊，还等着排练呢。",
               "lineId": "ep11-s21-l24",
-              "textToMatch": "快走啊 还等着排练呢"
+              "textToMatch": "快走啊 还等着排练呢",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6635,7 +6681,9 @@
               "type": "line",
               "line": "我好怕怕哦。",
               "lineId": "ep11-s23-l10",
-              "textToMatch": "我好怕怕哦"
+              "textToMatch": "我好怕怕哦",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6707,7 +6755,9 @@
               "type": "line",
               "line": "心情。",
               "lineId": "ep11-s23-l16",
-              "textToMatch": "心情"
+              "textToMatch": "心情",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6731,7 +6781,9 @@
               "type": "line",
               "line": "听好了啊。",
               "lineId": "ep11-s23-l18",
-              "textToMatch": "听好了啊"
+              "textToMatch": "听好了啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6815,7 +6867,9 @@
               "type": "line",
               "line": "咱家的账本？",
               "lineId": "ep11-s23-l25",
-              "textToMatch": "咱家的账本"
+              "textToMatch": "咱家的账本",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6851,7 +6905,9 @@
               "type": "line",
               "line": "你以为就你手快呀？",
               "lineId": "ep11-s23-l28",
-              "textToMatch": "你以为就你手快呀"
+              "textToMatch": "你以为就你手快呀",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7047,7 +7103,9 @@
               "type": "line",
               "line": "\"的哨\"",
               "lineId": "ep11-s23-l43",
-              "textToMatch": "\"的哨\""
+              "textToMatch": "\"的哨\"",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7075,7 +7133,9 @@
               "type": "line",
               "line": "\"而来\"",
               "lineId": "ep11-s23-l45",
-              "textToMatch": "\"而来\""
+              "textToMatch": "\"而来\"",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7103,7 +7163,9 @@
               "type": "line",
               "line": "\"五十两银子\"",
               "lineId": "ep11-s23-l47",
-              "textToMatch": "\"五十两银子\""
+              "textToMatch": "\"五十两银子\"",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7131,7 +7193,9 @@
               "type": "line",
               "line": "\"钱呐钱呐钱呐\"",
               "lineId": "ep11-s23-l49",
-              "textToMatch": "\"钱呐钱呐钱呐\""
+              "textToMatch": "\"钱呐钱呐钱呐\"",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7230,7 +7294,9 @@
               "type": "line",
               "line": "切，走！",
               "lineId": "ep11-s23-l57",
-              "textToMatch": "切 走"
+              "textToMatch": "切 走",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7242,7 +7308,9 @@
               "type": "line",
               "line": "哼。",
               "lineId": "ep11-s23-l58",
-              "textToMatch": "哼"
+              "textToMatch": "哼",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7476,7 +7544,9 @@
               "type": "line",
               "line": "行了行了。",
               "lineId": "ep11-s24-l18",
-              "textToMatch": "行了行了"
+              "textToMatch": "行了行了",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         }

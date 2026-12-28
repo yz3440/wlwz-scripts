@@ -954,7 +954,9 @@
               "type": "line",
               "line": "不是！",
               "lineId": "ep76-s3-l8",
-              "textToMatch": "不是"
+              "textToMatch": "不是",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -978,7 +980,9 @@
               "type": "line",
               "line": "算了算了。",
               "lineId": "ep76-s3-l10",
-              "textToMatch": "算了算了"
+              "textToMatch": "算了算了",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             },
             {
               "type": "speaker-action",
@@ -1006,7 +1010,9 @@
               "type": "line",
               "line": "湘玉。",
               "lineId": "ep76-s3-l12",
-              "textToMatch": "湘玉"
+              "textToMatch": "湘玉",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1217,7 +1223,9 @@
               "type": "line",
               "line": "小贝毕竟是个孩子，爱玩是天性，",
               "lineId": "ep76-s5-l11",
-              "textToMatch": "小贝毕竟是个孩子 爱玩是天性"
+              "textToMatch": "小贝毕竟是个孩子 爱玩是天性",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             },
             {
               "type": "reaction",
@@ -1228,7 +1236,9 @@
               "type": "line",
               "line": "就怕掉冰窟窿里……",
               "lineId": "ep76-s5-l12",
-              "textToMatch": "就怕掉冰窟窿里"
+              "textToMatch": "就怕掉冰窟窿里",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1330,7 +1340,9 @@
               "type": "line",
               "line": "人家会点穴，我哪敢抓呀！",
               "lineId": "ep76-s5-l20",
-              "textToMatch": "人家会点穴 我哪敢抓呀"
+              "textToMatch": "人家会点穴 我哪敢抓呀",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             },
             {
               "type": "reaction",
@@ -2101,7 +2113,9 @@
               "type": "line",
               "line": "耶。",
               "lineId": "ep76-s8-l5",
-              "textToMatch": "耶"
+              "textToMatch": "耶",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2413,7 +2427,9 @@
               "type": "line",
               "line": "对对对。",
               "lineId": "ep76-s9-l19",
-              "textToMatch": "对对对"
+              "textToMatch": "对对对",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4827,7 +4843,9 @@
               "type": "line",
               "line": "行了行了。",
               "lineId": "ep76-s18-l2",
-              "textToMatch": "行了行了"
+              "textToMatch": "行了行了",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6274,7 +6292,9 @@
               "type": "line",
               "line": "你凭啥抓我？",
               "lineId": "ep76-s24-l2",
-              "textToMatch": "你凭啥抓我"
+              "textToMatch": "你凭啥抓我",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6598,7 +6618,9 @@
               "type": "line",
               "line": "走走！",
               "lineId": "ep76-s24-l26",
-              "textToMatch": "走走"
+              "textToMatch": "走走",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7237,7 +7259,9 @@
               "type": "line",
               "line": "恩？",
               "lineId": "ep76-s26-l18",
-              "textToMatch": "恩"
+              "textToMatch": "恩",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7261,7 +7285,9 @@
               "type": "line",
               "line": "恩？",
               "lineId": "ep76-s26-l20",
-              "textToMatch": "恩"
+              "textToMatch": "恩",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },

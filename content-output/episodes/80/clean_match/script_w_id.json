@@ -154,7 +154,9 @@
               "type": "line",
               "line": "咋的啦？干啥呢？",
               "lineId": "ep80-s3-l1",
-              "textToMatch": "咋的啦 干啥呢"
+              "textToMatch": "咋的啦 干啥呢",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -166,7 +168,9 @@
               "type": "line",
               "line": "嘘！哎，你有没有听说一个叫凌腾云的？",
               "lineId": "ep80-s3-l2",
-              "textToMatch": "嘘 哎 你有没有听说一个叫凌腾云的"
+              "textToMatch": "嘘 哎 你有没有听说一个叫凌腾云的",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -178,7 +182,9 @@
               "type": "line",
               "line": "凌腾云？不知道，干啥的？",
               "lineId": "ep80-s3-l3",
-              "textToMatch": "凌腾云 不知道 干啥的"
+              "textToMatch": "凌腾云 不知道 干啥的",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -190,7 +196,9 @@
               "type": "line",
               "line": "哎……",
               "lineId": "ep80-s3-l4",
-              "textToMatch": "哎"
+              "textToMatch": "哎",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             },
             {
               "type": "speaker-action",
@@ -312,7 +320,9 @@
               "type": "line",
               "line": "啊？",
               "lineId": "ep80-s6-l2",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -352,7 +362,9 @@
               "type": "line",
               "line": "多大？",
               "lineId": "ep80-s6-l5",
-              "textToMatch": "多大"
+              "textToMatch": "多大",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -595,7 +607,9 @@
               "type": "line",
               "line": "呜哇呜哇，呜哇呜哇。",
               "lineId": "ep80-s6-l25",
-              "textToMatch": "呜哇呜哇 呜哇呜哇"
+              "textToMatch": "呜哇呜哇 呜哇呜哇",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -645,7 +659,9 @@
               "type": "line",
               "line": "是无双吧？",
               "lineId": "ep80-s7-l1",
-              "textToMatch": "是无双吧"
+              "textToMatch": "是无双吧",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -661,7 +677,9 @@
               "type": "line",
               "line": "你怎么知道是我啊？",
               "lineId": "ep80-s7-l2",
-              "textToMatch": "你怎么知道是我啊"
+              "textToMatch": "你怎么知道是我啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -673,7 +691,9 @@
               "type": "line",
               "line": "你是咱们店里唯一一个进门之前先敲门的人。",
               "lineId": "ep80-s7-l3",
-              "textToMatch": "你是咱们店里唯一一个进门之前先敲门的人"
+              "textToMatch": "你是咱们店里唯一一个进门之前先敲门的人",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -685,7 +705,9 @@
               "type": "line",
               "line": "哦……",
               "lineId": "ep80-s7-l4",
-              "textToMatch": "哦"
+              "textToMatch": "哦",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -697,7 +719,9 @@
               "type": "line",
               "line": "找我有事吗？",
               "lineId": "ep80-s7-l5",
-              "textToMatch": "找我有事吗"
+              "textToMatch": "找我有事吗",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -709,7 +733,9 @@
               "type": "line",
               "line": "恩……我给小六做了件袍子，你交给他，就说是你做的啊。",
               "lineId": "ep80-s7-l6",
-              "textToMatch": "恩 我给小六做了件袍子 你交给他 就说是你做的啊"
+              "textToMatch": "恩 我给小六做了件袍子 你交给他 就说是你做的啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -721,7 +747,9 @@
               "type": "line",
               "line": "你咋不自己给他呢？",
               "lineId": "ep80-s7-l7",
-              "textToMatch": "你咋不自己给他呢"
+              "textToMatch": "你咋不自己给他呢",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -733,7 +761,9 @@
               "type": "line",
               "line": "我懒得跟他说话了，说走就走。连招呼也不打，什么人嘛。",
               "lineId": "ep80-s7-l8",
-              "textToMatch": "我懒得跟他说话了 说走就走 连招呼也不打 什么人嘛"
+              "textToMatch": "我懒得跟他说话了 说走就走 连招呼也不打 什么人嘛",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -745,7 +775,9 @@
               "type": "line",
               "line": "无双，他这一走，以后大家见面的机会就少了。有啥心里话，还是当面说开了比较好吧？",
               "lineId": "ep80-s7-l9",
-              "textToMatch": "无双 他这一走 以后大家见面的机会就少了 有啥心里话 还是当面说开了比较好吧"
+              "textToMatch": "无双 他这一走 以后大家见面的机会就少了 有啥心里话 还是当面说开了比较好吧",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -757,7 +789,9 @@
               "type": "line",
               "line": "没什么话跟他说。这袍子先放你这儿，你千万别忘了给他啊！",
               "lineId": "ep80-s7-l10",
-              "textToMatch": "没什么话跟他说 这袍子先放你这儿 你千万别忘了给他啊"
+              "textToMatch": "没什么话跟他说 这袍子先放你这儿 你千万别忘了给他啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -773,7 +807,9 @@
               "type": "line",
               "line": "呀！还是无双的手巧，哎呀你说这么好的姑娘，咋就没有人要呢！",
               "lineId": "ep80-s7-l11",
-              "textToMatch": "呀 还是无双的手巧 哎呀你说这么好的姑娘 咋就没有人要呢"
+              "textToMatch": "呀 还是无双的手巧 哎呀你说这么好的姑娘 咋就没有人要呢",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -939,7 +975,9 @@
               "type": "line",
               "line": "啊。",
               "lineId": "ep80-s7-l24",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1077,7 +1115,9 @@
               "type": "line",
               "line": "不行。",
               "lineId": "ep80-s8-l8",
-              "textToMatch": "不行"
+              "textToMatch": "不行",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1251,7 +1291,9 @@
               "type": "line",
               "line": "谁追你？",
               "lineId": "ep80-s8-l20",
-              "textToMatch": "谁追你"
+              "textToMatch": "谁追你",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1427,7 +1469,9 @@
               "type": "line",
               "line": "小六，快快快。",
               "lineId": "ep80-s8-l33",
-              "textToMatch": "小六 快快快"
+              "textToMatch": "小六 快快快",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1623,7 +1667,9 @@
               "type": "line",
               "line": "你……摸……",
               "lineId": "ep80-s8-l47",
-              "textToMatch": "你 摸"
+              "textToMatch": "你 摸",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             },
             {
               "type": "speaker-action",
@@ -1827,7 +1873,9 @@
               "type": "line",
               "line": "拦住。",
               "lineId": "ep80-s8-l62",
-              "textToMatch": "拦住"
+              "textToMatch": "拦住",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2123,7 +2171,9 @@
               "type": "line",
               "line": "哎呦。",
               "lineId": "ep80-s8-l86",
-              "textToMatch": "哎呦"
+              "textToMatch": "哎呦",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2209,7 +2259,9 @@
               "type": "line",
               "line": "凌捕头……",
               "lineId": "ep80-s8-l93",
-              "textToMatch": "凌捕头"
+              "textToMatch": "凌捕头",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2285,7 +2337,9 @@
               "type": "line",
               "line": "啊，噢。",
               "lineId": "ep80-s8-l99",
-              "textToMatch": "啊 噢"
+              "textToMatch": "啊 噢",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             },
             {
               "type": "speaker-action",
@@ -2307,7 +2361,9 @@
               "type": "line",
               "line": "切。",
               "lineId": "ep80-s8-l101",
-              "textToMatch": "切"
+              "textToMatch": "切",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             },
             {
               "type": "speaker-action",
@@ -2916,7 +2972,9 @@
               "type": "line",
               "line": "耶。",
               "lineId": "ep80-s10-l8",
-              "textToMatch": "耶"
+              "textToMatch": "耶",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3399,7 +3457,9 @@
               "type": "line",
               "line": "坐到床上。",
               "lineId": "ep80-s13-l6",
-              "textToMatch": "坐到床上"
+              "textToMatch": "坐到床上",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             },
             {
               "type": "speaker-action",
@@ -4362,7 +4422,9 @@
               "type": "line",
               "line": "练刀，练刀。",
               "lineId": "ep80-s14-l59",
-              "textToMatch": "练刀 练刀"
+              "textToMatch": "练刀 练刀",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4574,7 +4636,9 @@
               "type": "line",
               "line": "葵花点穴手。",
               "lineId": "ep80-s15-l10",
-              "textToMatch": "葵花点穴手"
+              "textToMatch": "葵花点穴手",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4608,7 +4672,9 @@
               "type": "line",
               "line": "葵花点穴手。",
               "lineId": "ep80-s15-l13",
-              "textToMatch": "葵花点穴手"
+              "textToMatch": "葵花点穴手",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5127,7 +5193,9 @@
               "type": "line",
               "line": "哇噻！",
               "lineId": "ep80-s16-l22",
-              "textToMatch": "哇噻"
+              "textToMatch": "哇噻",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         }
@@ -5289,7 +5357,9 @@
               "type": "line",
               "line": "谢谢凌捕头。",
               "lineId": "ep80-s17-l12",
-              "textToMatch": "谢谢凌捕头"
+              "textToMatch": "谢谢凌捕头",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6009,7 +6079,9 @@
               "type": "line",
               "line": "耶。",
               "lineId": "ep80-s23-l11",
-              "textToMatch": "耶"
+              "textToMatch": "耶",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6532,7 +6604,9 @@
               "type": "line",
               "line": "再见。",
               "lineId": "ep80-s24-l19",
-              "textToMatch": "再见"
+              "textToMatch": "再见",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6544,7 +6618,9 @@
               "type": "line",
               "line": "再见。",
               "lineId": "ep80-s24-l20",
-              "textToMatch": "再见"
+              "textToMatch": "再见",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6556,7 +6632,9 @@
               "type": "line",
               "line": "再见。",
               "lineId": "ep80-s24-l21",
-              "textToMatch": "再见"
+              "textToMatch": "再见",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },

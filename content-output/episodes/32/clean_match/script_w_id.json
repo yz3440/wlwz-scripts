@@ -818,7 +818,9 @@
               "type": "line",
               "line": "但是……",
               "lineId": "ep32-s4-l7",
-              "textToMatch": "但是"
+              "textToMatch": "但是",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -830,7 +832,9 @@
               "type": "line",
               "line": "没啥但可是，我跟你说，今天谁要不让我干，我跟谁急！是不无双？",
               "lineId": "ep32-s4-l8",
-              "textToMatch": "没啥但可是 我跟你说 今天谁要不让我干 我跟谁急 是不无双"
+              "textToMatch": "没啥但可是 我跟你说 今天谁要不让我干 我跟谁急 是不无双",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1636,7 +1640,9 @@
               "type": "line",
               "line": "哎呀，去去去。这让大嘴知道还不跟我急了？",
               "lineId": "ep32-s7-l3",
-              "textToMatch": "哎呀 去去去 这让大嘴知道还不跟我急了"
+              "textToMatch": "哎呀 去去去 这让大嘴知道还不跟我急了",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1648,7 +1654,9 @@
               "type": "line",
               "line": "就一小会，等无双做完了给你发信号。你不是答应过的吗？",
               "lineId": "ep32-s7-l4",
-              "textToMatch": "就一小会 等无双做完了给你发信号 你不是答应过的吗"
+              "textToMatch": "就一小会 等无双做完了给你发信号 你不是答应过的吗",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1660,7 +1668,9 @@
               "type": "line",
               "line": "我是答应过，但我没想到这么危险哪！",
               "lineId": "ep32-s7-l5",
-              "textToMatch": "我是答应过 但我没想到这么危险哪"
+              "textToMatch": "我是答应过 但我没想到这么危险哪",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1672,7 +1682,9 @@
               "type": "line",
               "line": "去不去？",
               "lineId": "ep32-s7-l6",
-              "textToMatch": "去不去"
+              "textToMatch": "去不去",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1684,7 +1696,9 @@
               "type": "line",
               "line": "不去！",
               "lineId": "ep32-s7-l7",
-              "textToMatch": "不去"
+              "textToMatch": "不去",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1882,7 +1896,9 @@
               "type": "line",
               "line": "我有了！",
               "lineId": "ep32-s8-l4",
-              "textToMatch": "我有了"
+              "textToMatch": "我有了",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1894,7 +1910,9 @@
               "type": "line",
               "line": "你有啥了？",
               "lineId": "ep32-s8-l5",
-              "textToMatch": "你有啥了"
+              "textToMatch": "你有啥了",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1906,7 +1924,9 @@
               "type": "line",
               "line": "我有一身的武功——却身无分文哪！",
               "lineId": "ep32-s8-l6",
-              "textToMatch": "我有一身的武功 却身无分文哪"
+              "textToMatch": "我有一身的武功 却身无分文哪",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1918,7 +1938,9 @@
               "type": "line",
               "line": "呵，这我跟你差不多。我也是浑身上下穷的叮当响。",
               "lineId": "ep32-s8-l7",
-              "textToMatch": "呵 这我跟你差不多 我也是浑身上下穷的叮当响"
+              "textToMatch": "呵 这我跟你差不多 我也是浑身上下穷的叮当响",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             },
             {
               "type": "reaction",
@@ -2041,7 +2063,9 @@
               "type": "line",
               "line": "为啥啊？",
               "lineId": "ep32-s8-l17",
-              "textToMatch": "为啥啊"
+              "textToMatch": "为啥啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2053,7 +2077,9 @@
               "type": "line",
               "line": "你想啊，一个人心都死了，他还活着有什么意义？",
               "lineId": "ep32-s8-l18",
-              "textToMatch": "你想啊 一个人心都死了 他还活着有什么意义"
+              "textToMatch": "你想啊 一个人心都死了 他还活着有什么意义",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2483,7 +2509,9 @@
               "type": "line",
               "line": "哦？",
               "lineId": "ep32-s9-l11",
-              "textToMatch": "哦"
+              "textToMatch": "哦",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2703,7 +2731,9 @@
               "type": "line",
               "line": "啊？",
               "lineId": "ep32-s9-l29",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6047,7 +6077,9 @@
               "type": "line",
               "line": "嗯？",
               "lineId": "ep32-s17-l82",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6420,7 +6452,9 @@
               "type": "line",
               "line": "别。",
               "lineId": "ep32-s20-l12",
-              "textToMatch": "别"
+              "textToMatch": "别",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6456,7 +6490,9 @@
               "type": "line",
               "line": "别别。",
               "lineId": "ep32-s20-l15",
-              "textToMatch": "别别"
+              "textToMatch": "别别",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6800,7 +6836,9 @@
               "type": "line",
               "line": "是啊。",
               "lineId": "ep32-s21-l11",
-              "textToMatch": "是啊"
+              "textToMatch": "是啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },

@@ -522,7 +522,9 @@
               "type": "line",
               "line": "哎~莫挖坑了，你过来。",
               "lineId": "ep55-s2-l2",
-              "textToMatch": "哎 莫挖坑了 你过来"
+              "textToMatch": "哎 莫挖坑了 你过来",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -582,7 +584,9 @@
               "type": "line",
               "line": "不不不，还是你自己写吧。她又不是我的爱妻。",
               "lineId": "ep55-s2-l7",
-              "textToMatch": "不不不 还是你自己写吧 她又不是我的爱妻"
+              "textToMatch": "不不不 还是你自己写吧 她又不是我的爱妻",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -618,7 +622,9 @@
               "type": "line",
               "line": "你就写，爱妻——哎呀，她叫什么名字啊？",
               "lineId": "ep55-s2-l10",
-              "textToMatch": "你就写 爱妻 哎呀 她叫什么名字啊"
+              "textToMatch": "你就写 爱妻 哎呀 她叫什么名字啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -630,7 +636,9 @@
               "type": "line",
               "line": "佟湘玉。",
               "lineId": "ep55-s2-l11",
-              "textToMatch": "佟湘玉"
+              "textToMatch": "佟湘玉",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -642,7 +650,9 @@
               "type": "line",
               "line": "哦——你怎么知道？",
               "lineId": "ep55-s2-l12",
-              "textToMatch": "哦 你怎么知道"
+              "textToMatch": "哦 你怎么知道",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -654,7 +664,9 @@
               "type": "line",
               "line": "东厂的人，有啥不知道的？",
               "lineId": "ep55-s2-l13",
-              "textToMatch": "东厂的人 有啥不知道的"
+              "textToMatch": "东厂的人 有啥不知道的",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1365,7 +1377,9 @@
               "type": "line",
               "line": "此言差矣！",
               "lineId": "ep55-s6-l6",
-              "textToMatch": "此言差矣"
+              "textToMatch": "此言差矣",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1377,7 +1391,9 @@
               "type": "line",
               "line": "去！把你放火上烧下试试？感情烧的不是你，什么人！",
               "lineId": "ep55-s6-l7",
-              "textToMatch": "去 把你放火上烧下试试 感情烧的不是你 什么人"
+              "textToMatch": "去 把你放火上烧下试试 感情烧的不是你 什么人",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1389,7 +1405,9 @@
               "type": "line",
               "line": "是，别说拿柴火烧了，火星燎我手一下我还疼好半个月呢，你看你看……",
               "lineId": "ep55-s6-l8",
-              "textToMatch": "是 别说拿柴火烧了 火星燎我手一下我还疼好半个月呢 你看你看"
+              "textToMatch": "是 别说拿柴火烧了 火星燎我手一下我还疼好半个月呢 你看你看",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1539,7 +1557,9 @@
               "type": "line",
               "line": "啊――――",
               "lineId": "ep55-s7-l5",
-              "textToMatch": "啊――――"
+              "textToMatch": "啊――――",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1551,7 +1571,9 @@
               "type": "line",
               "line": "啊――",
               "lineId": "ep55-s7-l6",
-              "textToMatch": "啊――"
+              "textToMatch": "啊――",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1771,7 +1793,9 @@
               "type": "line",
               "line": "那么个老色狼，一路得出多少状况啊？",
               "lineId": "ep55-s8-l2",
-              "textToMatch": "那么个老色狼 一路得出多少状况啊"
+              "textToMatch": "那么个老色狼 一路得出多少状况啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1795,7 +1819,9 @@
               "type": "line",
               "line": "你白天跟，你晚上咋跟？啊？这两人晚上非睡一屋，你还能趴着窗户往里看啊？",
               "lineId": "ep55-s8-l4",
-              "textToMatch": "你白天跟 你晚上咋跟 啊 这两人晚上非睡一屋 你还能趴着窗户往里看啊"
+              "textToMatch": "你白天跟 你晚上咋跟 啊 这两人晚上非睡一屋 你还能趴着窗户往里看啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2043,7 +2069,9 @@
               "type": "line",
               "line": "扇他~",
               "lineId": "ep55-s8-l24",
-              "textToMatch": "扇他"
+              "textToMatch": "扇他",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2223,7 +2251,9 @@
               "type": "line",
               "line": "老白你。",
               "lineId": "ep55-s8-l39",
-              "textToMatch": "老白你"
+              "textToMatch": "老白你",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2382,7 +2412,9 @@
               "type": "line",
               "line": "啊！哎哎哎。",
               "lineId": "ep55-s9-l11",
-              "textToMatch": "啊 哎哎哎"
+              "textToMatch": "啊 哎哎哎",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2465,7 +2497,9 @@
               "type": "line",
               "line": "嘿嘿。",
               "lineId": "ep55-s9-l18",
-              "textToMatch": "嘿嘿"
+              "textToMatch": "嘿嘿",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2793,7 +2827,9 @@
               "type": "line",
               "line": "你确定书信在他身上吗？",
               "lineId": "ep55-s10-l11",
-              "textToMatch": "你确定书信在他身上吗"
+              "textToMatch": "你确定书信在他身上吗",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2805,7 +2841,9 @@
               "type": "line",
               "line": "确定一定以及肯定！",
               "lineId": "ep55-s10-l12",
-              "textToMatch": "确定一定以及肯定"
+              "textToMatch": "确定一定以及肯定",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2817,7 +2855,9 @@
               "type": "line",
               "line": "你确定把他身上全摸遍了吗？",
               "lineId": "ep55-s10-l13",
-              "textToMatch": "你确定把他身上全摸遍了吗"
+              "textToMatch": "你确定把他身上全摸遍了吗",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3077,7 +3117,9 @@
               "type": "line",
               "line": "嘿嘿嘿嘿。",
               "lineId": "ep55-s10-l35",
-              "textToMatch": "嘿嘿嘿嘿"
+              "textToMatch": "嘿嘿嘿嘿",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3089,7 +3131,9 @@
               "type": "line",
               "line": "你这人怎么睁眼说瞎话呢你？",
               "lineId": "ep55-s10-l36",
-              "textToMatch": "你这人怎么睁眼说瞎话呢你"
+              "textToMatch": "你这人怎么睁眼说瞎话呢你",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3101,7 +3145,9 @@
               "type": "line",
               "line": "小心天打雷劈！",
               "lineId": "ep55-s10-l37",
-              "textToMatch": "小心天打雷劈"
+              "textToMatch": "小心天打雷劈",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3245,7 +3291,9 @@
               "type": "line",
               "line": "呵呵呵呵。",
               "lineId": "ep55-s11-l5",
-              "textToMatch": "呵呵呵呵"
+              "textToMatch": "呵呵呵呵",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3706,7 +3754,9 @@
               "type": "line",
               "line": "好。",
               "lineId": "ep55-s15-l16",
-              "textToMatch": "好"
+              "textToMatch": "好",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         }
@@ -3854,7 +3904,9 @@
               "type": "line",
               "line": "呜～",
               "lineId": "ep55-s16-l11",
-              "textToMatch": "呜～"
+              "textToMatch": "呜～",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3866,7 +3918,9 @@
               "type": "line",
               "line": "咳，咳，咳，咳。",
               "lineId": "ep55-s16-l12",
-              "textToMatch": "咳 咳 咳 咳"
+              "textToMatch": "咳 咳 咳 咳",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3902,7 +3956,9 @@
               "type": "line",
               "line": "啊？",
               "lineId": "ep55-s16-l15",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4062,7 +4118,9 @@
               "type": "line",
               "line": "嘿嘿嘿嘿。",
               "lineId": "ep55-s17-l8",
-              "textToMatch": "嘿嘿嘿嘿"
+              "textToMatch": "嘿嘿嘿嘿",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4074,7 +4132,9 @@
               "type": "line",
               "line": "嗯！",
               "lineId": "ep55-s17-l9",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4102,7 +4162,9 @@
               "type": "line",
               "line": "嘿嘿嘿嘿嘿。",
               "lineId": "ep55-s17-l11",
-              "textToMatch": "嘿嘿嘿嘿嘿"
+              "textToMatch": "嘿嘿嘿嘿嘿",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4198,7 +4260,9 @@
               "type": "line",
               "line": "呃…不…我再…不…不…不…喝…",
               "lineId": "ep55-s17-l19",
-              "textToMatch": "呃 不 我再 不 不 不 喝"
+              "textToMatch": "呃 不 我再 不 不 不 喝",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4274,7 +4338,9 @@
               "type": "line",
               "line": "嘿嘿嘿嘿嘿嘿。",
               "lineId": "ep55-s17-l25",
-              "textToMatch": "嘿嘿嘿嘿嘿嘿"
+              "textToMatch": "嘿嘿嘿嘿嘿嘿",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4306,7 +4372,9 @@
               "type": "line",
               "line": "啊！",
               "lineId": "ep55-s17-l27",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4318,7 +4386,9 @@
               "type": "line",
               "line": "嘿嘿嘿。",
               "lineId": "ep55-s17-l28",
-              "textToMatch": "嘿嘿嘿"
+              "textToMatch": "嘿嘿嘿",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4330,7 +4400,9 @@
               "type": "line",
               "line": "啊！啊！",
               "lineId": "ep55-s17-l29",
-              "textToMatch": "啊 啊"
+              "textToMatch": "啊 啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4442,7 +4514,9 @@
               "type": "line",
               "line": "我我我没有。",
               "lineId": "ep55-s18-l7",
-              "textToMatch": "我我我没有"
+              "textToMatch": "我我我没有",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4506,7 +4580,9 @@
               "type": "line",
               "line": "哎呦…",
               "lineId": "ep55-s18-l12",
-              "textToMatch": "哎呦"
+              "textToMatch": "哎呦",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4542,7 +4618,9 @@
               "type": "line",
               "line": "哎呦…",
               "lineId": "ep55-s18-l15",
-              "textToMatch": "哎呦"
+              "textToMatch": "哎呦",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4566,7 +4644,9 @@
               "type": "line",
               "line": "葵花…",
               "lineId": "ep55-s18-l17",
-              "textToMatch": "葵花"
+              "textToMatch": "葵花",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4796,7 +4876,9 @@
               "type": "line",
               "line": "呜呜呜。",
               "lineId": "ep55-s19-l4",
-              "textToMatch": "呜呜呜"
+              "textToMatch": "呜呜呜",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4820,7 +4902,9 @@
               "type": "line",
               "line": "呜呜。",
               "lineId": "ep55-s19-l6",
-              "textToMatch": "呜呜"
+              "textToMatch": "呜呜",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4844,7 +4928,9 @@
               "type": "line",
               "line": "呜。",
               "lineId": "ep55-s19-l8",
-              "textToMatch": "呜"
+              "textToMatch": "呜",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4954,7 +5040,9 @@
               "type": "line",
               "line": "呃呜…",
               "lineId": "ep55-s19-l17",
-              "textToMatch": "呃呜"
+              "textToMatch": "呃呜",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5030,7 +5118,9 @@
               "type": "line",
               "line": "慢点儿啊。",
               "lineId": "ep55-s19-l23",
-              "textToMatch": "慢点儿啊"
+              "textToMatch": "慢点儿啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5042,7 +5132,9 @@
               "type": "line",
               "line": "小心。",
               "lineId": "ep55-s19-l24",
-              "textToMatch": "小心"
+              "textToMatch": "小心",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5058,7 +5150,9 @@
               "type": "line",
               "line": "哼哼哼哼，嘿嘿嘿嘿。",
               "lineId": "ep55-s19-l25",
-              "textToMatch": "哼哼哼哼 嘿嘿嘿嘿"
+              "textToMatch": "哼哼哼哼 嘿嘿嘿嘿",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5114,7 +5208,9 @@
               "type": "line",
               "line": "啊！",
               "lineId": "ep55-s19-l30",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5388,7 +5484,9 @@
               "type": "line",
               "line": "就是！",
               "lineId": "ep55-s20-l20",
-              "textToMatch": "就是"
+              "textToMatch": "就是",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5508,7 +5606,9 @@
               "type": "line",
               "line": "切！",
               "lineId": "ep55-s20-l30",
-              "textToMatch": "切"
+              "textToMatch": "切",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5808,7 +5908,9 @@
               "type": "line",
               "line": "啊？",
               "lineId": "ep55-s21-l22",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5944,7 +6046,9 @@
               "type": "line",
               "line": "嗯？",
               "lineId": "ep55-s21-l33",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },

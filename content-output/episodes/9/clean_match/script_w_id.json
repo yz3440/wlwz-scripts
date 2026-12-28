@@ -957,7 +957,9 @@
               "type": "line",
               "line": "你让我负责结帐？",
               "lineId": "ep9-s3-l3",
-              "textToMatch": "你让我负责结帐"
+              "textToMatch": "你让我负责结帐",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -969,7 +971,9 @@
               "type": "line",
               "line": "你让我帮他沏茶？",
               "lineId": "ep9-s3-l4",
-              "textToMatch": "你让我帮他沏茶"
+              "textToMatch": "你让我帮他沏茶",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -981,7 +985,9 @@
               "type": "line",
               "line": "让我收拾桌子？",
               "lineId": "ep9-s3-l5",
-              "textToMatch": "让我收拾桌子"
+              "textToMatch": "让我收拾桌子",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -993,7 +999,9 @@
               "type": "line",
               "line": "厄，你们随便吧，自己忙去吧！快快快……",
               "lineId": "ep9-s3-l6",
-              "textToMatch": "厄 你们随便吧 自己忙去吧 快快快"
+              "textToMatch": "厄 你们随便吧 自己忙去吧 快快快",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1045,7 +1053,9 @@
               "type": "line",
               "line": "去！",
               "lineId": "ep9-s3-l10",
-              "textToMatch": "去"
+              "textToMatch": "去",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1335,7 +1345,9 @@
               "type": "line",
               "line": "啊？",
               "lineId": "ep9-s4-l7",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5034,7 +5046,9 @@
               "type": "line",
               "line": "赶紧把眼镜戴上。",
               "lineId": "ep9-s16-l24",
-              "textToMatch": "赶紧把眼镜戴上"
+              "textToMatch": "赶紧把眼镜戴上",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6224,7 +6238,9 @@
               "type": "line",
               "line": "哎，什么是影视基地呀？",
               "lineId": "ep9-s19-l4",
-              "textToMatch": "哎 什么是影视基地呀"
+              "textToMatch": "哎 什么是影视基地呀",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6236,7 +6252,9 @@
               "type": "line",
               "line": "就就是拍电视剧的地儿。",
               "lineId": "ep9-s19-l5",
-              "textToMatch": "就就是拍电视剧的地儿"
+              "textToMatch": "就就是拍电视剧的地儿",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6248,7 +6266,9 @@
               "type": "line",
               "line": "什么是电视剧啊？",
               "lineId": "ep9-s19-l6",
-              "textToMatch": "什么是电视剧啊"
+              "textToMatch": "什么是电视剧啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6437,7 +6457,9 @@
               "type": "line",
               "line": "哎呦……",
               "lineId": "ep9-s20-l4",
-              "textToMatch": "哎呦"
+              "textToMatch": "哎呦",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6461,7 +6483,9 @@
               "type": "line",
               "line": "烫……",
               "lineId": "ep9-s20-l6",
-              "textToMatch": "烫"
+              "textToMatch": "烫",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6937,7 +6961,9 @@
               "type": "line",
               "line": "算了。",
               "lineId": "ep9-s20-l45",
-              "textToMatch": "算了"
+              "textToMatch": "算了",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7341,7 +7367,9 @@
               "type": "line",
               "line": "什么地方啊？",
               "lineId": "ep9-s22-l22",
-              "textToMatch": "什么地方啊"
+              "textToMatch": "什么地方啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7353,7 +7381,9 @@
               "type": "line",
               "line": "平谷飞龙影视基地……",
               "lineId": "ep9-s22-l23",
-              "textToMatch": "平谷飞龙影视基地"
+              "textToMatch": "平谷飞龙影视基地",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7499,7 +7529,9 @@
               "type": "line",
               "line": "欢迎到平谷飞龙影视基地……",
               "lineId": "ep9-s23-l9",
-              "textToMatch": "欢迎到平谷飞龙影视基地"
+              "textToMatch": "欢迎到平谷飞龙影视基地",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },

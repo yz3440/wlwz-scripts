@@ -310,7 +310,9 @@
               "type": "line",
               "line": "好咧。",
               "lineId": "ep18-s1-l25",
-              "textToMatch": "好咧"
+              "textToMatch": "好咧",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -732,7 +734,9 @@
               "type": "line",
               "line": "嗨。",
               "lineId": "ep18-s2-l32",
-              "textToMatch": "嗨"
+              "textToMatch": "嗨",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -756,7 +760,9 @@
               "type": "line",
               "line": "别紧张。",
               "lineId": "ep18-s2-l34",
-              "textToMatch": "别紧张"
+              "textToMatch": "别紧张",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -888,7 +894,9 @@
               "type": "line",
               "line": "哎。",
               "lineId": "ep18-s2-l45",
-              "textToMatch": "哎"
+              "textToMatch": "哎",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1686,7 +1694,9 @@
               "type": "line",
               "line": "闹着玩的。",
               "lineId": "ep18-s4-l38",
-              "textToMatch": "闹着玩的"
+              "textToMatch": "闹着玩的",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1770,7 +1780,9 @@
               "type": "line",
               "line": "是啊。",
               "lineId": "ep18-s4-l45",
-              "textToMatch": "是啊"
+              "textToMatch": "是啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2080,7 +2092,9 @@
               "type": "line",
               "line": "啊……",
               "lineId": "ep18-s4-l71",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2340,7 +2354,9 @@
               "type": "line",
               "line": "行动。",
               "lineId": "ep18-s5-l6",
-              "textToMatch": "行动"
+              "textToMatch": "行动",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         }
@@ -3877,7 +3893,9 @@
               "type": "line",
               "line": "我是自愿的，我没怨你，赶快砍呐！",
               "lineId": "ep18-s16-l8",
-              "textToMatch": "我是自愿的 我没怨你 赶快砍呐"
+              "textToMatch": "我是自愿的 我没怨你 赶快砍呐",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3889,7 +3907,9 @@
               "type": "line",
               "line": "不不不不，你还是换个人吧。",
               "lineId": "ep18-s16-l9",
-              "textToMatch": "不不不不 你还是换个人吧"
+              "textToMatch": "不不不不 你还是换个人吧",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3901,7 +3921,9 @@
               "type": "line",
               "line": "都这个时候了我换谁去呀！快点儿，手起刀落，照准了点砍，不会喊疼。快快快……",
               "lineId": "ep18-s16-l10",
-              "textToMatch": "都这个时候了我换谁去呀 快点儿 手起刀落 照准了点砍 不会喊疼 快快快"
+              "textToMatch": "都这个时候了我换谁去呀 快点儿 手起刀落 照准了点砍 不会喊疼 快快快",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3913,7 +3935,9 @@
               "type": "line",
               "line": "我知道，可是我下不了手。",
               "lineId": "ep18-s16-l11",
-              "textToMatch": "我知道 可是我下不了手"
+              "textToMatch": "我知道 可是我下不了手",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3973,7 +3997,9 @@
               "type": "line",
               "line": "我有嘛好陪的，烂命一条。",
               "lineId": "ep18-s16-l16",
-              "textToMatch": "我有嘛好陪的 烂命一条"
+              "textToMatch": "我有嘛好陪的 烂命一条",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3985,7 +4011,9 @@
               "type": "line",
               "line": "你命烂，我命也不金贵。",
               "lineId": "ep18-s16-l17",
-              "textToMatch": "你命烂 我命也不金贵"
+              "textToMatch": "你命烂 我命也不金贵",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4151,7 +4179,9 @@
               "type": "line",
               "line": "你为什么要抢人家的钱啊？",
               "lineId": "ep18-s17-l7",
-              "textToMatch": "你为什么要抢人家的钱啊"
+              "textToMatch": "你为什么要抢人家的钱啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4163,7 +4193,9 @@
               "type": "line",
               "line": "抢钱？",
               "lineId": "ep18-s17-l8",
-              "textToMatch": "抢钱"
+              "textToMatch": "抢钱",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4175,7 +4207,9 @@
               "type": "line",
               "line": "对啊！",
               "lineId": "ep18-s17-l9",
-              "textToMatch": "对啊"
+              "textToMatch": "对啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4187,7 +4221,9 @@
               "type": "line",
               "line": "谁抢钱了啊？",
               "lineId": "ep18-s17-l10",
-              "textToMatch": "谁抢钱了啊"
+              "textToMatch": "谁抢钱了啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4573,7 +4609,9 @@
               "type": "line",
               "line": "嗨。",
               "lineId": "ep18-s18-l23",
-              "textToMatch": "嗨"
+              "textToMatch": "嗨",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5179,7 +5217,9 @@
               "type": "line",
               "line": "对呀。",
               "lineId": "ep18-s19-l30",
-              "textToMatch": "对呀"
+              "textToMatch": "对呀",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5215,7 +5255,9 @@
               "type": "line",
               "line": "就是。他那怪脾气。",
               "lineId": "ep18-s19-l33",
-              "textToMatch": "就是 他那怪脾气"
+              "textToMatch": "就是 他那怪脾气",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5429,7 +5471,9 @@
               "type": "line",
               "line": "恩。",
               "lineId": "ep18-s20-l13",
-              "textToMatch": "恩"
+              "textToMatch": "恩",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5657,7 +5701,9 @@
               "type": "line",
               "line": "对呀对呀。",
               "lineId": "ep18-s20-l32",
-              "textToMatch": "对呀对呀"
+              "textToMatch": "对呀对呀",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5705,7 +5751,9 @@
               "type": "line",
               "line": "啊？",
               "lineId": "ep18-s20-l36",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6425,7 +6473,9 @@
               "type": "line",
               "line": "就是。",
               "lineId": "ep18-s22-l7",
-              "textToMatch": "就是"
+              "textToMatch": "就是",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6735,7 +6785,9 @@
               "type": "line",
               "line": "哎……",
               "lineId": "ep18-s22-l33",
-              "textToMatch": "哎"
+              "textToMatch": "哎",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6787,7 +6839,9 @@
               "type": "line",
               "line": "哦，",
               "lineId": "ep18-s22-l37",
-              "textToMatch": "哦"
+              "textToMatch": "哦",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             },
             {
               "type": "speaker-action",
@@ -6797,7 +6851,9 @@
               "type": "line",
               "line": "哎。",
               "lineId": "ep18-s22-l38",
-              "textToMatch": "哎"
+              "textToMatch": "哎",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6967,7 +7023,9 @@
               "type": "line",
               "line": "恩。",
               "lineId": "ep18-s23-l6",
-              "textToMatch": "恩"
+              "textToMatch": "恩",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7423,7 +7481,9 @@
               "type": "line",
               "line": "为啥呀？",
               "lineId": "ep18-s24-l20",
-              "textToMatch": "为啥呀"
+              "textToMatch": "为啥呀",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },

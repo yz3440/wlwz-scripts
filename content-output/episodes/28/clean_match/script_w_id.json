@@ -686,7 +686,9 @@
               "type": "line",
               "line": "嘿嘿哈哈……",
               "lineId": "ep28-s2-l23",
-              "textToMatch": "嘿嘿哈哈"
+              "textToMatch": "嘿嘿哈哈",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -698,7 +700,9 @@
               "type": "line",
               "line": "哇！",
               "lineId": "ep28-s2-l24",
-              "textToMatch": "哇"
+              "textToMatch": "哇",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -734,7 +738,9 @@
               "type": "line",
               "line": "咿——啊——啊——啊——啊！",
               "lineId": "ep28-s2-l27",
-              "textToMatch": "咿 啊 啊 啊 啊"
+              "textToMatch": "咿 啊 啊 啊 啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1170,7 +1176,9 @@
               "type": "line",
               "line": "佟老板……",
               "lineId": "ep28-s2-l63",
-              "textToMatch": "佟老板"
+              "textToMatch": "佟老板",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1182,7 +1190,9 @@
               "type": "line",
               "line": "你受苦了。",
               "lineId": "ep28-s2-l64",
-              "textToMatch": "你受苦了"
+              "textToMatch": "你受苦了",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1436,7 +1446,9 @@
               "type": "line",
               "line": "杀了我，那不就没人虐待你了吗？",
               "lineId": "ep28-s3-l12",
-              "textToMatch": "杀了我 那不就没人虐待你了吗"
+              "textToMatch": "杀了我 那不就没人虐待你了吗",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1448,7 +1460,9 @@
               "type": "line",
               "line": "娘子，瞧你说的。你对我那么好，那哪叫虐待呢！你干啥，都是为我好。这么跟你说吧，娘子的心，日月可鉴；娘子的情，浩如东海；娘子的胃……饿了吧？吃点呗？",
               "lineId": "ep28-s3-l13",
-              "textToMatch": "娘子 瞧你说的 你对我那么好 那哪叫虐待呢 你干啥 都是为我好 这么跟你说吧 娘子的心 日月可鉴 娘子的情 浩如东海 娘子的胃 饿了吧 吃点呗"
+              "textToMatch": "娘子 瞧你说的 你对我那么好 那哪叫虐待呢 你干啥 都是为我好 这么跟你说吧 娘子的心 日月可鉴 娘子的情 浩如东海 娘子的胃 饿了吧 吃点呗",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1508,7 +1522,9 @@
               "type": "line",
               "line": "嗯？",
               "lineId": "ep28-s3-l18",
-              "textToMatch": "嗯"
+              "textToMatch": "嗯",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1710,7 +1726,9 @@
               "type": "line",
               "line": "咋办呀，咋办呀，这可咋办呢？",
               "lineId": "ep28-s4-l1",
-              "textToMatch": "咋办呀 咋办呀 这可咋办呢"
+              "textToMatch": "咋办呀 咋办呀 这可咋办呢",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1722,7 +1740,9 @@
               "type": "line",
               "line": "皇帝不急急死太监。人家找的又不是你，你着什么急？",
               "lineId": "ep28-s4-l2",
-              "textToMatch": "皇帝不急急死太监 人家找的又不是你 你着什么急"
+              "textToMatch": "皇帝不急急死太监 人家找的又不是你 你着什么急",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2152,7 +2172,9 @@
               "type": "line",
               "line": "行行行，来来来，你先等一会啊",
               "lineId": "ep28-s6-l8",
-              "textToMatch": "行行行 来来来 你先等一会啊"
+              "textToMatch": "行行行 来来来 你先等一会啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             },
             {
               "type": "speaker-action",
@@ -2168,7 +2190,9 @@
               "type": "line",
               "line": "干什么啊？松手。",
               "lineId": "ep28-s6-l9",
-              "textToMatch": "干什么啊 松手"
+              "textToMatch": "干什么啊 松手",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4730,7 +4754,9 @@
               "type": "line",
               "line": "哎……",
               "lineId": "ep28-s9-l7",
-              "textToMatch": "哎"
+              "textToMatch": "哎",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5060,7 +5086,9 @@
               "type": "line",
               "line": "啊！",
               "lineId": "ep28-s11-l3",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5414,7 +5442,9 @@
               "type": "line",
               "line": "好。",
               "lineId": "ep28-s12-l2",
-              "textToMatch": "好"
+              "textToMatch": "好",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5598,7 +5628,9 @@
               "type": "line",
               "line": "咿！",
               "lineId": "ep28-s12-l17",
-              "textToMatch": "咿"
+              "textToMatch": "咿",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5896,7 +5928,9 @@
               "type": "line",
               "line": "是是是，不好意思啊。",
               "lineId": "ep28-s13-l21",
-              "textToMatch": "是是是 不好意思啊"
+              "textToMatch": "是是是 不好意思啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6660,7 +6694,9 @@
               "type": "line",
               "line": "咿——哈哈哈！",
               "lineId": "ep28-s15-l36",
-              "textToMatch": "咿 哈哈哈"
+              "textToMatch": "咿 哈哈哈",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6708,7 +6744,9 @@
               "type": "line",
               "line": "啊哈哈哈哈！",
               "lineId": "ep28-s15-l40",
-              "textToMatch": "啊哈哈哈哈"
+              "textToMatch": "啊哈哈哈哈",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         }

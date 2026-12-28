@@ -262,7 +262,9 @@
               "type": "line",
               "line": "恩……",
               "lineId": "ep47-s1-l21",
-              "textToMatch": "恩"
+              "textToMatch": "恩",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -592,7 +594,9 @@
               "type": "line",
               "line": "啊？",
               "lineId": "ep47-s2-l12",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -734,7 +738,9 @@
               "type": "line",
               "line": "哎，我这次出门啊，还想买几个。你这有没有合适的？",
               "lineId": "ep47-s2-l24",
-              "textToMatch": "哎 我这次出门啊 还想买几个 你这有没有合适的"
+              "textToMatch": "哎 我这次出门啊 还想买几个 你这有没有合适的",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -746,7 +752,9 @@
               "type": "line",
               "line": "没有，我就一个杂役，还没有签过卖身契。",
               "lineId": "ep47-s2-l25",
-              "textToMatch": "没有 我就一个杂役 还没有签过卖身契"
+              "textToMatch": "没有 我就一个杂役 还没有签过卖身契",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -758,7 +766,9 @@
               "type": "line",
               "line": "为啥不签呀？钱不够啊？我给你。",
               "lineId": "ep47-s2-l26",
-              "textToMatch": "为啥不签呀 钱不够啊 我给你"
+              "textToMatch": "为啥不签呀 钱不够啊 我给你",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -770,7 +780,9 @@
               "type": "line",
               "line": "不用，不是钱的问题。人家背井离乡地出来打拼，也怪不容易的嘛。",
               "lineId": "ep47-s2-l27",
-              "textToMatch": "不用 不是钱的问题 人家背井离乡地出来打拼 也怪不容易的嘛"
+              "textToMatch": "不用 不是钱的问题 人家背井离乡地出来打拼 也怪不容易的嘛",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -782,7 +794,9 @@
               "type": "line",
               "line": "都不容易啊！要不怎么说红颜薄命呢。咱们女人，苦啊！",
               "lineId": "ep47-s2-l28",
-              "textToMatch": "都不容易啊 要不怎么说红颜薄命呢 咱们女人 苦啊"
+              "textToMatch": "都不容易啊 要不怎么说红颜薄命呢 咱们女人 苦啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -854,7 +868,9 @@
               "type": "line",
               "line": "找到意中人了？",
               "lineId": "ep47-s2-l34",
-              "textToMatch": "找到意中人了"
+              "textToMatch": "找到意中人了",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             },
             {
               "type": "reaction",
@@ -937,7 +953,9 @@
               "type": "line",
               "line": "呵……",
               "lineId": "ep47-s2-l41",
-              "textToMatch": "呵"
+              "textToMatch": "呵",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         }
@@ -1199,7 +1217,9 @@
               "type": "line",
               "line": "也不知道谁一喝多了就哭。",
               "lineId": "ep47-s3-l21",
-              "textToMatch": "也不知道谁一喝多了就哭"
+              "textToMatch": "也不知道谁一喝多了就哭",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1211,7 +1231,9 @@
               "type": "line",
               "line": "我那是心里难受嘛！我以后不会哭了。",
               "lineId": "ep47-s3-l22",
-              "textToMatch": "我那是心里难受嘛 我以后不会哭了"
+              "textToMatch": "我那是心里难受嘛 我以后不会哭了",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1223,7 +1245,9 @@
               "type": "line",
               "line": "为什么啊？",
               "lineId": "ep47-s3-l23",
-              "textToMatch": "为什么啊"
+              "textToMatch": "为什么啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1235,7 +1259,9 @@
               "type": "line",
               "line": "到手了还哭啥嘛？",
               "lineId": "ep47-s3-l24",
-              "textToMatch": "到手了还哭啥嘛"
+              "textToMatch": "到手了还哭啥嘛",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1247,7 +1273,9 @@
               "type": "line",
               "line": "你就这么折腾吧，早晚煮熟的鸭子都能飞了。",
               "lineId": "ep47-s3-l25",
-              "textToMatch": "你就这么折腾吧 早晚煮熟的鸭子都能飞了"
+              "textToMatch": "你就这么折腾吧 早晚煮熟的鸭子都能飞了",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1259,7 +1287,9 @@
               "type": "line",
               "line": "飞就飞！宁为玉碎，不为瓦全。",
               "lineId": "ep47-s3-l26",
-              "textToMatch": "飞就飞 宁为玉碎 不为瓦全"
+              "textToMatch": "飞就飞 宁为玉碎 不为瓦全",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1359,7 +1389,9 @@
               "type": "line",
               "line": "底版好？",
               "lineId": "ep47-s3-l34",
-              "textToMatch": "底版好"
+              "textToMatch": "底版好",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         }
@@ -1729,7 +1761,9 @@
               "type": "line",
               "line": "哎呀，你看看人家这魄力，你看看！",
               "lineId": "ep47-s4-l29",
-              "textToMatch": "哎呀 你看看人家这魄力 你看看"
+              "textToMatch": "哎呀 你看看人家这魄力 你看看",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1741,7 +1775,9 @@
               "type": "line",
               "line": "烧两件衣裳算个啥，有本事烧真丝的去！",
               "lineId": "ep47-s4-l30",
-              "textToMatch": "烧两件衣裳算个啥 有本事烧真丝的去"
+              "textToMatch": "烧两件衣裳算个啥 有本事烧真丝的去",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1757,7 +1793,9 @@
               "type": "line",
               "line": "哎，对了，丝绸庄往哪走啊？",
               "lineId": "ep47-s4-l31",
-              "textToMatch": "哎 对了 丝绸庄往哪走啊"
+              "textToMatch": "哎 对了 丝绸庄往哪走啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1769,7 +1807,9 @@
               "type": "line",
               "line": "出了这个巷子往东拐。",
               "lineId": "ep47-s4-l32",
-              "textToMatch": "出了这个巷子往东拐"
+              "textToMatch": "出了这个巷子往东拐",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1781,7 +1821,9 @@
               "type": "line",
               "line": "哦！我走了啊！",
               "lineId": "ep47-s4-l33",
-              "textToMatch": "哦 我走了啊"
+              "textToMatch": "哦 我走了啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2219,7 +2261,9 @@
               "type": "line",
               "line": "哎呦喂。",
               "lineId": "ep47-s5-l23",
-              "textToMatch": "哎呦喂"
+              "textToMatch": "哎呦喂",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2361,7 +2405,9 @@
               "type": "line",
               "line": "恩……",
               "lineId": "ep47-s5-l35",
-              "textToMatch": "恩"
+              "textToMatch": "恩",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2421,7 +2467,9 @@
               "type": "line",
               "line": "呵呵……",
               "lineId": "ep47-s5-l40",
-              "textToMatch": "呵呵"
+              "textToMatch": "呵呵",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2569,7 +2617,9 @@
               "type": "line",
               "line": "啊……啊……",
               "lineId": "ep47-s5-l52",
-              "textToMatch": "啊 啊"
+              "textToMatch": "啊 啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             },
             {
               "type": "speaker-action",
@@ -2579,7 +2629,9 @@
               "type": "line",
               "line": "肉肉",
               "lineId": "ep47-s5-l53",
-              "textToMatch": "肉肉"
+              "textToMatch": "肉肉",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2615,7 +2667,9 @@
               "type": "line",
               "line": "啊……啊……",
               "lineId": "ep47-s5-l56",
-              "textToMatch": "啊 啊"
+              "textToMatch": "啊 啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3123,7 +3177,9 @@
               "type": "line",
               "line": "喂喂……哼！",
               "lineId": "ep47-s6-l34",
-              "textToMatch": "喂喂 哼"
+              "textToMatch": "喂喂 哼",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3369,7 +3425,9 @@
               "type": "line",
               "line": "嗝。",
               "lineId": "ep47-s7-l17",
-              "textToMatch": "嗝"
+              "textToMatch": "嗝",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -3381,7 +3439,9 @@
               "type": "line",
               "line": "嗝。",
               "lineId": "ep47-s7-l18",
-              "textToMatch": "嗝"
+              "textToMatch": "嗝",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         }
@@ -5026,7 +5086,9 @@
               "type": "line",
               "line": "哈？",
               "lineId": "ep47-s13-l20",
-              "textToMatch": "哈"
+              "textToMatch": "哈",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5388,7 +5450,9 @@
               "type": "line",
               "line": "呵……呵……",
               "lineId": "ep47-s14-l23",
-              "textToMatch": "呵 呵"
+              "textToMatch": "呵 呵",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5424,7 +5488,9 @@
               "type": "line",
               "line": "呵……呵……",
               "lineId": "ep47-s14-l26",
-              "textToMatch": "呵 呵"
+              "textToMatch": "呵 呵",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         }
@@ -5920,7 +5986,9 @@
               "type": "line",
               "line": "咦……",
               "lineId": "ep47-s15-l40",
-              "textToMatch": "咦"
+              "textToMatch": "咦",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -6278,7 +6346,9 @@
               "type": "line",
               "line": "我的夫君也不会死。",
               "lineId": "ep47-s16-l3",
-              "textToMatch": "我的夫君也不会死"
+              "textToMatch": "我的夫君也不会死",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7332,7 +7402,9 @@
               "type": "line",
               "line": "对对对……",
               "lineId": "ep47-s19-l5",
-              "textToMatch": "对对对"
+              "textToMatch": "对对对",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7356,7 +7428,9 @@
               "type": "line",
               "line": "谢谢！",
               "lineId": "ep47-s19-l7",
-              "textToMatch": "谢谢"
+              "textToMatch": "谢谢",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7416,7 +7490,9 @@
               "type": "line",
               "line": "咦……啧啧啧……",
               "lineId": "ep47-s19-l12",
-              "textToMatch": "咦 啧啧啧"
+              "textToMatch": "咦 啧啧啧",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7560,7 +7636,9 @@
               "type": "line",
               "line": "呵呵呵呵……",
               "lineId": "ep47-s19-l24",
-              "textToMatch": "呵呵呵呵"
+              "textToMatch": "呵呵呵呵",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -7612,7 +7690,9 @@
               "type": "line",
               "line": "不是不是！",
               "lineId": "ep47-s19-l28",
-              "textToMatch": "不是不是"
+              "textToMatch": "不是不是",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },

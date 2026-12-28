@@ -210,7 +210,9 @@
               "type": "line",
               "line": "哈哈哈……",
               "lineId": "ep7-s1-l17",
-              "textToMatch": "哈哈哈"
+              "textToMatch": "哈哈哈",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -1458,7 +1460,9 @@
               "type": "line",
               "line": "就是。",
               "lineId": "ep7-s6-l20",
-              "textToMatch": "就是"
+              "textToMatch": "就是",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -2898,7 +2902,9 @@
               "type": "line",
               "line": "啊……",
               "lineId": "ep7-s11-l14",
-              "textToMatch": "啊"
+              "textToMatch": "啊",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         }
@@ -3975,7 +3981,9 @@
               "type": "line",
               "line": "",
               "lineId": "ep7-s16-l22",
-              "textToMatch": ""
+              "textToMatch": "",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             },
             {
               "type": "speaker-action",
@@ -4119,7 +4127,9 @@
               "type": "line",
               "line": "Round 1，Fight！",
               "lineId": "ep7-s17-l8",
-              "textToMatch": "Round 1 Fight"
+              "textToMatch": "Round 1 Fight",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4183,7 +4193,9 @@
               "type": "line",
               "line": "round 2，Fight！",
               "lineId": "ep7-s17-l13",
-              "textToMatch": "round 2 Fight"
+              "textToMatch": "round 2 Fight",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4255,7 +4267,9 @@
               "type": "line",
               "line": "Round 3，Fight！",
               "lineId": "ep7-s17-l19",
-              "textToMatch": "Round 3 Fight"
+              "textToMatch": "Round 3 Fight",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4303,7 +4317,9 @@
               "type": "line",
               "line": "Round 4，Fight！",
               "lineId": "ep7-s17-l23",
-              "textToMatch": "Round 4 Fight"
+              "textToMatch": "Round 4 Fight",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4399,7 +4415,9 @@
               "type": "line",
               "line": "Final Round，Fight！",
               "lineId": "ep7-s17-l31",
-              "textToMatch": "Final Round Fight"
+              "textToMatch": "Final Round Fight",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4499,7 +4517,9 @@
               "type": "line",
               "line": "秀才吕 wins",
               "lineId": "ep7-s17-l39",
-              "textToMatch": "秀才吕 wins"
+              "textToMatch": "秀才吕 wins",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -4649,7 +4669,9 @@
               "type": "line",
               "line": "你请！",
               "lineId": "ep7-s18-l10",
-              "textToMatch": "你请"
+              "textToMatch": "你请",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5359,7 +5381,9 @@
               "type": "line",
               "line": "疼，疼，疼，行了，算了。",
               "lineId": "ep7-s20-l1",
-              "textToMatch": "疼 疼 疼 行了 算了"
+              "textToMatch": "疼 疼 疼 行了 算了",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5371,7 +5395,9 @@
               "type": "line",
               "line": "那你自个吹，就这样——是不是好点了？",
               "lineId": "ep7-s20-l2",
-              "textToMatch": "那你自个吹 就这样 是不是好点了"
+              "textToMatch": "那你自个吹 就这样 是不是好点了",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5383,7 +5409,9 @@
               "type": "line",
               "line": "行，好点了，我自己吹，你先忙你的吧",
               "lineId": "ep7-s20-l3",
-              "textToMatch": "行 好点了 我自己吹 你先忙你的吧"
+              "textToMatch": "行 好点了 我自己吹 你先忙你的吧",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5395,7 +5423,9 @@
               "type": "line",
               "line": "你吹吧",
               "lineId": "ep7-s20-l4",
-              "textToMatch": "你吹吧"
+              "textToMatch": "你吹吧",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5407,7 +5437,9 @@
               "type": "line",
               "line": "谢谢啊",
               "lineId": "ep7-s20-l5",
-              "textToMatch": "谢谢啊"
+              "textToMatch": "谢谢啊",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5423,7 +5455,9 @@
               "type": "line",
               "line": "HI！",
               "lineId": "ep7-s20-l6",
-              "textToMatch": "HI"
+              "textToMatch": "HI",
+              "unmatchedReason": "unsubtitled",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5447,7 +5481,9 @@
               "type": "line",
               "line": "我来参观战俘营啊！增强一下胜利之后的成就感和喜悦感。",
               "lineId": "ep7-s20-l8",
-              "textToMatch": "我来参观战俘营啊 增强一下胜利之后的成就感和喜悦感"
+              "textToMatch": "我来参观战俘营啊 增强一下胜利之后的成就感和喜悦感",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5459,7 +5495,9 @@
               "type": "line",
               "line": "出出出去出去，这是我的房间，出去。",
               "lineId": "ep7-s20-l9",
-              "textToMatch": "出出出去出去 这是我的房间 出去"
+              "textToMatch": "出出出去出去 这是我的房间 出去",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
@@ -5549,7 +5587,9 @@
               "type": "line",
               "line": "我戳死你，我扎死你，我掐死你，我咬死你！",
               "lineId": "ep7-s21-l1",
-              "textToMatch": "我戳死你 我扎死你 我掐死你 我咬死你"
+              "textToMatch": "我戳死你 我扎死你 我掐死你 我咬死你",
+              "unmatchedReason": "dvd_cut",
+              "unmatchedSource": "ai"
             }
           ]
         },
