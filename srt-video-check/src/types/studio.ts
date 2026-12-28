@@ -31,6 +31,7 @@ export interface EpisodeSummary {
   unmatched_untagged_lines: number
   unsubtitled_lines: number
   dvd_cut_lines: number
+  ai_tagged_lines: number
   status: EpisodeStatus
 }
 
@@ -98,6 +99,7 @@ export interface LinkedSubtitleRef {
 }
 
 export type UnmatchedReason = "unsubtitled" | "dvd_cut"
+export type UnmatchedSource = "human" | "ai"
 
 export interface DialogLinePerformance {
   type: "line"
@@ -113,6 +115,7 @@ export interface DialogLinePerformance {
   subtitles: LinkedSubtitleRef[]
   sandwichedUnmatched: boolean
   unmatchedReason?: UnmatchedReason | null
+  unmatchedSource?: UnmatchedSource | null
 }
 
 export interface SpeakerActionPerformance {

@@ -21,6 +21,7 @@ import type {
   DialogLinePerformance,
   EnrichedScene,
   UnmatchedReason,
+  UnmatchedSource,
 } from "@/types/studio"
 import { Icon } from "@/components/shell/Icon"
 import {
@@ -105,6 +106,26 @@ export function AlignStage({
               dp.unmatchedReason === "dvd_cut")
           ) {
             map[dp.lineId] = dp.unmatchedReason
+          }
+        }
+      }
+    }
+    return map
+  })
+  const [unmatchedSources, setUnmatchedSources] = useState<
+    Record<string, UnmatchedSource>
+  >(() => {
+    const map: Record<string, UnmatchedSource> = {}
+    for (const sc of initialData.script.scenes) {
+      for (const perf of sc.performances ?? []) {
+        if (perf.type !== "dialog") continue
+        for (const dp of perf.performances) {
+          if (
+            dp.type === "line" &&
+            (dp.unmatchedReason === "unsubtitled" ||
+              dp.unmatchedReason === "dvd_cut")
+          ) {
+            map[dp.lineId] = dp.unmatchedSource === "ai" ? "ai" : "human"
           }
         }
       }
@@ -625,6 +646,7 @@ export function AlignStage({
           lineId: s.lineId,
         })),
         unmatchedReasons,
+        unmatchedSources,
       )
       setAlignment(res.alignment)
       setSubtitles(res.alignment.subtitles)
@@ -645,12 +667,12 @@ export function AlignStage({
     } finally {
       setSaving(false)
     }
-  }, [ep, refreshEpisodes, router, subtitles, unmatchedReasons])
+  }, [ep, refreshEpisodes, router, subtitles, unmatchedReasons, unmatchedSources])
 
   const handleSetUnmatchedReason = useCallback(
     async (lineIds: string[], reason: UnmatchedReason | null) => {
       if (lineIds.length === 0) return
-      // Optimistic local update
+      // Optimistic local update (UI clicks are always human-audited)
       setUnmatchedReasons((prev) => {
         const next = { ...prev }
         for (const lid of lineIds) {
@@ -659,8 +681,17 @@ export function AlignStage({
         }
         return next
       })
+      setUnmatchedSources((prev) => {
+        const next = { ...prev }
+        for (const lid of lineIds) {
+          if (reason === null) delete next[lid]
+          else next[lid] = "human"
+        }
+        return next
+      })
       try {
-        await api.setUnmatchedReason(ep, lineIds, reason)
+        await api.setUnmatchedReason(ep, lineIds, reason, "human")
+        void refreshEpisodes()
         toast.add({
           type: "success",
           title:
@@ -1431,6 +1462,7 @@ export function AlignStage({
               dvdCutContextLineIds={live.dvdCutContextLineIds}
               splitSuggestions={live.splitSuggestions}
               unmatchedReasons={unmatchedReasons}
+              unmatchedSources={unmatchedSources}
               focusedCutLineId={focusedCutLineId}
               activeLineId={activeSub?.lineId ?? null}
               activeCueNumber={activeSub?.index ?? null}
@@ -1497,6 +1529,7 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
   dvdCutContextLineIds,
   splitSuggestions,
   unmatchedReasons,
+  unmatchedSources,
   focusedCutLineId,
   activeLineId,
   activeCueNumber,
@@ -1539,6 +1572,7 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
     }
   >
   unmatchedReasons: Record<string, UnmatchedReason>
+  unmatchedSources: Record<string, UnmatchedSource>
   focusedCutLineId: string | null
   activeLineId: string | null
   activeCueNumber: number | null
@@ -1677,6 +1711,9 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
                 const isFocusedCut = linePerf.lineId === focusedCutLineId
                 const ord = lineById.get(linePerf.lineId)?.orderIndex ?? -1
                 const savedReason = !ts ? unmatchedReasons[linePerf.lineId] ?? null : null
+                const savedSource = savedReason
+                  ? unmatchedSources[linePerf.lineId] ?? "human"
+                  : null
                 const cutCluster = !savedReason ? dvdCutByLine.get(linePerf.lineId) : undefined
                 const sandwiched =
                   !savedReason &&
@@ -1716,17 +1753,32 @@ const AlignSceneBlock = memo(function AlignSceneBlock({
                           {msToCompactTime(ts.startMs)}
                         </button>
                       ) : savedReason ? (
-                        <div className="inline-flex items-center gap-1">
+                        <div className="inline-flex flex-wrap items-center gap-1">
                           <Badge
-                            variant="outline"
+                            variant={savedSource === "ai" ? "secondary" : "outline"}
                             title={
-                              savedReason === "unsubtitled"
-                                ? "Verified: spoken in video audio, no hardcoded CCTV subtitle"
-                                : "Verified: cut from CCTV broadcast (DVD-exclusive)"
+                              savedSource === "ai"
+                                ? `AI-audited (${savedReason === "unsubtitled" ? "spoken in audio, no subtitle" : "cut from CCTV broadcast"}) — click ✓ to confirm as human-audited`
+                                : savedReason === "unsubtitled"
+                                  ? "Human-audited: spoken in video audio, no hardcoded CCTV subtitle"
+                                  : "Human-audited: cut from CCTV broadcast (DVD-exclusive)"
                             }
                           >
+                            {savedSource === "ai" ? "AI · " : ""}
                             {savedReason === "unsubtitled" ? "Unsubtitled" : "DVD Cut"}
                           </Badge>
+                          {savedSource === "ai" && (
+                            <button
+                              type="button"
+                              title="Confirm AI tag as human-audited"
+                              onClick={() =>
+                                onSetUnmatchedReason([linePerf.lineId], savedReason)
+                              }
+                              className="text-success hover:text-foreground cursor-pointer px-0.5 font-mono text-[10px] font-bold"
+                            >
+                              ✓
+                            </button>
+                          )}
                           <button
                             type="button"
                             title="Clear status tag"

@@ -85,6 +85,7 @@ export const api = {
       Pick<AlignedSubtitle, "startMs" | "endMs" | "text" | "lineId">
     >,
     unmatchedReasons?: Record<string, "unsubtitled" | "dvd_cut">,
+    unmatchedSources?: Record<string, "human" | "ai">,
   ): Promise<{
     ok: boolean
     savedFiles: string[]
@@ -93,7 +94,7 @@ export const api = {
     return jsonFetch(`/api/episodes/${ep}/match/save`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ subtitles, unmatchedReasons }),
+      body: JSON.stringify({ subtitles, unmatchedReasons, unmatchedSources }),
     })
   },
 
@@ -101,6 +102,7 @@ export const api = {
     ep: number,
     lineIds: string[],
     unmatchedReason: "unsubtitled" | "dvd_cut" | null,
+    unmatchedSource: "human" | "ai" = "human",
   ): Promise<{
     ok: boolean
     updated: number
@@ -109,7 +111,7 @@ export const api = {
     return jsonFetch(`/api/episodes/${ep}/match/status`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ lineIds, unmatchedReason }),
+      body: JSON.stringify({ lineIds, unmatchedReason, unmatchedSource }),
     })
   },
 

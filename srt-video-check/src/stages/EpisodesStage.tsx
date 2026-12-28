@@ -30,10 +30,22 @@ export function EpisodesStage() {
   const [filter, setFilter] = useState<FilterStatus>("all")
 
   const isAudited = (e: EpisodeSummary) =>
-    e.has_matched && e.missing_srt_tags === 0 && e.unmatched_untagged_lines === 0
+    e.has_matched &&
+    e.missing_srt_tags === 0 &&
+    e.unmatched_untagged_lines === 0 &&
+    (e.ai_tagged_lines || 0) === 0
+
+  const isAiAudited = (e: EpisodeSummary) =>
+    e.has_matched &&
+    e.missing_srt_tags === 0 &&
+    e.unmatched_untagged_lines === 0 &&
+    (e.ai_tagged_lines || 0) > 0
 
   const needsReview = (e: EpisodeSummary) =>
-    !e.has_matched || e.missing_srt_tags > 0 || e.unmatched_untagged_lines > 0
+    !e.has_matched ||
+    e.missing_srt_tags > 0 ||
+    e.unmatched_untagged_lines > 0 ||
+    (e.ai_tagged_lines || 0) > 0
 
   const counts = useMemo(() => {
     const c = {
@@ -45,18 +57,22 @@ export function EpisodesStage() {
       tsv: 0,
       srt: 0,
       audited: 0,
+      ai_audited: 0,
       needs_review: 0,
       total_missing_srt: 0,
       total_untagged_lines: 0,
+      total_ai_tagged: 0,
     }
     for (const e of episodes) {
       c[e.status]++
       if (e.has_tsv) c.tsv++
       if (e.has_srt) c.srt++
       if (isAudited(e)) c.audited++
+      if (isAiAudited(e)) c.ai_audited++
       if (needsReview(e)) c.needs_review++
       c.total_missing_srt += e.missing_srt_tags || 0
       c.total_untagged_lines += e.unmatched_untagged_lines || 0
+      c.total_ai_tagged += e.ai_tagged_lines || 0
     }
     return c
   }, [episodes])
@@ -197,6 +213,7 @@ export function EpisodesStage() {
               {filtered.map((ep) => {
                 const isOpen = ep.episode_number === openEp
                 const audited = isAudited(ep)
+                const aiAudited = isAiAudited(ep)
                 return (
                   <tr
                     key={ep.episode_number}
@@ -251,7 +268,7 @@ export function EpisodesStage() {
                       className="border-r px-2.5 py-1.5 font-mono text-[11px] tabular-nums"
                       title={
                         ep.has_matched
-                          ? `${ep.missing_srt_tags} untagged SRT cues, ${ep.unmatched_untagged_lines} untagged unmatched script lines (${ep.unsubtitled_lines} unsubtitled, ${ep.dvd_cut_lines} DVD cut)`
+                          ? `${ep.missing_srt_tags} untagged SRT cues, ${ep.unmatched_untagged_lines} untagged script lines, ${ep.ai_tagged_lines || 0} AI-audited tags (${ep.unsubtitled_lines} unsubtitled, ${ep.dvd_cut_lines} DVD cut)`
                           : "Not aligned yet"
                       }
                     >
@@ -271,6 +288,11 @@ export function EpisodesStage() {
                               {ep.unmatched_untagged_lines} script
                             </Badge>
                           )}
+                          {(ep.ai_tagged_lines || 0) > 0 && (
+                            <Badge variant="secondary">
+                              {ep.ai_tagged_lines} AI
+                            </Badge>
+                          )}
                         </div>
                       )}
                     </td>
@@ -281,7 +303,10 @@ export function EpisodesStage() {
                       {audited && (
                         <span className="text-success font-medium">Audited</span>
                       )}
-                      {!audited && ep.status === "matched" && (
+                      {aiAudited && (
+                        <span className="text-chart-2 font-medium">AI Audited</span>
+                      )}
+                      {!audited && !aiAudited && ep.status === "matched" && (
                         <span className="text-warning font-medium">Aligned</span>
                       )}
                       {ep.status === "srt_ready" && (

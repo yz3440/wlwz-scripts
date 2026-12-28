@@ -860,6 +860,7 @@ def build_alignment_payload(ep: int, override_subtitles=None, prefer_live_scenes
                             ]
                             dp["sandwichedUnmatched"] = False
                             dp["unmatchedReason"] = None
+                            dp["unmatchedSource"] = None
                         else:
                             ord_idx = line_order.get(lid, -1)
                             sandwiched = (
@@ -869,6 +870,11 @@ def build_alignment_payload(ep: int, override_subtitles=None, prefer_live_scenes
                             reason = dp.get("unmatchedReason")
                             if reason not in ("unsubtitled", "dvd_cut"):
                                 reason = None
+                            source = dp.get("unmatchedSource")
+                            if reason is None:
+                                source = None
+                            elif source not in ("human", "ai"):
+                                source = "human"
                             if sandwiched and lid and reason is None:
                                 sandwiched_line_ids.append(lid)
                             dp["startMs"] = None
@@ -879,6 +885,7 @@ def build_alignment_payload(ep: int, override_subtitles=None, prefer_live_scenes
                             dp["subtitles"] = []
                             dp["sandwichedUnmatched"] = sandwiched
                             dp["unmatchedReason"] = reason
+                            dp["unmatchedSource"] = source
 
         sc_copy["totalLines"] = sc_total
         sc_copy["matchedLines"] = sc_matched
@@ -1014,6 +1021,11 @@ def build_clean_timestamped_export(alignment_payload):
                             }
                             if dp.get("unmatchedReason") in ("unsubtitled", "dvd_cut"):
                                 line_out["unmatchedReason"] = dp["unmatchedReason"]
+                                line_out["unmatchedSource"] = (
+                                    dp.get("unmatchedSource")
+                                    if dp.get("unmatchedSource") in ("human", "ai")
+                                    else "human"
+                                )
                             d_out.append(line_out)
                         elif dp["type"] == "speaker-action":
                             d_out.append(
@@ -1276,6 +1288,7 @@ def list_episodes():
         unmatched_untagged_lines = 0
         unsubtitled_lines = 0
         dvd_cut_lines = 0
+        ai_tagged_lines = 0
         if has_matched:
             with open(matched_srt_path, encoding="utf-8") as mf:
                 m_subs = parse_srt_text(mf.read(), parse_tags=True)
@@ -1305,8 +1318,12 @@ def list_episodes():
                                 reason = c.get("unmatchedReason")
                                 if reason == "unsubtitled":
                                     unsubtitled_lines += 1
+                                    if c.get("unmatchedSource") == "ai":
+                                        ai_tagged_lines += 1
                                 elif reason == "dvd_cut":
                                     dvd_cut_lines += 1
+                                    if c.get("unmatchedSource") == "ai":
+                                        ai_tagged_lines += 1
                                 else:
                                     unmatched_untagged_lines += 1
 
@@ -1344,6 +1361,7 @@ def list_episodes():
                 "unmatched_untagged_lines": unmatched_untagged_lines,
                 "unsubtitled_lines": unsubtitled_lines,
                 "dvd_cut_lines": dvd_cut_lines,
+                "ai_tagged_lines": ai_tagged_lines,
                 "status": status,
             }
         )
@@ -1840,8 +1858,9 @@ class StudioHandler(BaseHTTPRequestHandler):
             cm_script_path = os.path.join(cm_dir, "script_w_id.json")
             cm_ts_path = os.path.join(cm_dir, "script_timestamped.json")
 
-            # Preserve existing unmatchedReason annotations + apply any from payload
+            # Preserve existing unmatchedReason & unmatchedSource annotations + apply any from payload
             saved_reasons = {}
+            saved_sources = {}
             if os.path.exists(cm_script_path):
                 try:
                     with open(cm_script_path, encoding="utf-8") as f:
@@ -1852,6 +1871,8 @@ class StudioHandler(BaseHTTPRequestHandler):
                                 for dp in pf.get("performances", []):
                                     if dp.get("type") == "line" and dp.get("lineId") and dp.get("unmatchedReason") in ("unsubtitled", "dvd_cut"):
                                         saved_reasons[dp["lineId"]] = dp["unmatchedReason"]
+                                        src = dp.get("unmatchedSource")
+                                        saved_sources[dp["lineId"]] = src if src in ("human", "ai") else "human"
                 except Exception:
                     pass
             incoming_reasons = payload.get("unmatchedReasons")
@@ -1861,6 +1882,12 @@ class StudioHandler(BaseHTTPRequestHandler):
                         saved_reasons[str(k)] = v
                     elif v is None or v == "":
                         saved_reasons.pop(str(k), None)
+                        saved_sources.pop(str(k), None)
+            incoming_sources = payload.get("unmatchedSources")
+            if isinstance(incoming_sources, dict):
+                for k, v in incoming_sources.items():
+                    if v in ("human", "ai"):
+                        saved_sources[str(k)] = v
             matched_lids = {item["lineId"] for item in normalized if item.get("lineId")}
             for sc in script_w_id.get("scenes", []):
                 for pf in sc.get("performances", []):
@@ -1870,6 +1897,7 @@ class StudioHandler(BaseHTTPRequestHandler):
                                 lid = dp.get("lineId")
                                 if lid and lid not in matched_lids and lid in saved_reasons:
                                     dp["unmatchedReason"] = saved_reasons[lid]
+                                    dp["unmatchedSource"] = saved_sources.get(lid, "human")
 
             # Guarantee SRT parity between subtitles.srt and subtitles_with_id.srt
             atomic_write(clean_srt_path, format_srt(normalized, include_line_id=False))
@@ -1926,6 +1954,12 @@ class StudioHandler(BaseHTTPRequestHandler):
                     {"error": "unmatchedReason must be 'unsubtitled', 'dvd_cut', or null"},
                     HTTPStatus.BAD_REQUEST,
                 )
+            source = payload.get("unmatchedSource", "human")
+            if reason is not None and source not in ("human", "ai"):
+                return self._send_json(
+                    {"error": "unmatchedSource must be 'human' or 'ai'"},
+                    HTTPStatus.BAD_REQUEST,
+                )
             if not line_ids:
                 return self._send_json(
                     {"error": "Missing lineId or lineIds"}, HTTPStatus.BAD_REQUEST
@@ -1949,8 +1983,10 @@ class StudioHandler(BaseHTTPRequestHandler):
                             if dp.get("type") == "line" and dp.get("lineId") in target_set:
                                 if reason is None:
                                     dp.pop("unmatchedReason", None)
+                                    dp.pop("unmatchedSource", None)
                                 else:
                                     dp["unmatchedReason"] = reason
+                                    dp["unmatchedSource"] = source
                                 updated += 1
             atomic_write(
                 cm_script_path,
